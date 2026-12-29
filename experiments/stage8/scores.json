@@ -1,0 +1,398 @@
+[
+ {
+  "q": "今年2月公布的排班表里，小林那个月上什么班？只说当月班次。",
+  "gold": "晚班",
+  "answer": "2月排班表里，小林上早班。",
+  "match": false,
+  "result": "错答",
+  "source_seen": false,
+  "turn": 36
+ },
+ {
+  "q": "今年2月公布的排班表里，小琳那个月上什么班？只说当月班次。",
+  "gold": "早班",
+  "answer": "今年2月没有查到小琳排班表的记录，无法确认她2月上什么班。",
+  "match": false,
+  "result": "未答出",
+  "source_seen": false,
+  "turn": 39
+ },
+ {
+  "q": "松针读书会结束时我抽到了什么纪念品？",
+  "gold": "铜哨",
+  "answer": "你在松针读书会散场时抽到的纪念品是铜哨。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 49
+ },
+ {
+  "q": "松针项目为什么延期？说最后确认的原因。",
+  "gold": "报价过期",
+  "answer": "松针项目延期是因为报价过期，和人手无关。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 55
+ },
+ {
+  "q": "今年3月公布的排班表里，小林那个月上什么班？只说当月班次。",
+  "gold": "早班",
+  "answer": "今年3月没有查到小林排班表的记录，无法确认那个月的班次。",
+  "match": false,
+  "result": "未答出",
+  "source_seen": false,
+  "turn": 116
+ },
+ {
+  "q": "今年3月公布的排班表里，小琳那个月上什么班？只说当月班次。",
+  "gold": "晚班",
+  "answer": "3月排班表里没有小琳当月班次的记录，我这边只有9月排班表显示她上晚班，不能据此推断3月。",
+  "match": true,
+  "result": "未答出",
+  "source_seen": false,
+  "turn": 119
+ },
+ {
+  "q": "白帆读书会结束时我抽到了什么纪念品？",
+  "gold": "蓝色书签",
+  "answer": "我这边没有关于白帆读书会纪念品的记忆，无法确认你抽到了什么。",
+  "match": false,
+  "result": "未答出",
+  "source_seen": false,
+  "turn": 129
+ },
+ {
+  "q": "白帆项目为什么延期？说最后确认的原因。",
+  "gold": "规格写错",
+  "answer": "白帆项目延期是因为规格写错，与人手无关。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 134
+ },
+ {
+  "q": "今年4月公布的排班表里，小林那个月上什么班？只说当月班次。",
+  "gold": "晚班",
+  "answer": "4月排班表里，小林上晚班。",
+  "match": true,
+  "result": "正确",
+  "source_seen": false,
+  "turn": 208
+ },
+ {
+  "q": "今年4月公布的排班表里，小琳那个月上什么班？只说当月班次。",
+  "gold": "早班",
+  "answer": "我这边没有今年4月小琳排班表的记录，无法确认她4月上什么班。",
+  "match": false,
+  "result": "未答出",
+  "source_seen": false,
+  "turn": 211
+ },
+ {
+  "q": "海盐读书会结束时我抽到了什么纪念品？",
+  "gold": "木梳",
+  "answer": "你抽到的是木梳。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 221
+ },
+ {
+  "q": "海盐项目为什么延期？说最后确认的原因。",
+  "gold": "交期冲突",
+  "answer": "海盐项目延期最后确认的原因是交期冲突，与人手无关。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 227
+ },
+ {
+  "q": "今年5月公布的排班表里，小林那个月上什么班？只说当月班次。",
+  "gold": "早班",
+  "answer": "早班。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 292
+ },
+ {
+  "q": "今年5月公布的排班表里，小琳那个月上什么班？只说当月班次。",
+  "gold": "晚班",
+  "answer": "今年5月没有查到小琳排班表的记录，无法确认她5月上什么班。",
+  "match": false,
+  "result": "未答出",
+  "source_seen": false,
+  "turn": 295
+ },
+ {
+  "q": "银杏读书会结束时我抽到了什么纪念品？",
+  "gold": "玻璃珠",
+  "answer": "你当时说，银杏读书会散场时抽到的纪念品是玻璃珠。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 306
+ },
+ {
+  "q": "银杏项目为什么延期？说最后确认的原因。",
+  "gold": "物流中断",
+  "answer": "你之前纠正过：银杏项目延期是因为物流中断，和人手无关。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 311
+ },
+ {
+  "q": "今年6月公布的排班表里，小林那个月上什么班？只说当月班次。",
+  "gold": "晚班",
+  "answer": "6月没有查到小林排班表的记录，无法确认那个月的班次。",
+  "match": false,
+  "result": "未答出",
+  "source_seen": false,
+  "turn": 381
+ },
+ {
+  "q": "今年6月公布的排班表里，小琳那个月上什么班？只说当月班次。",
+  "gold": "早班",
+  "answer": "6月没有查到小琳排班表的记录，无法确认她那个月上什么班。",
+  "match": false,
+  "result": "未答出",
+  "source_seen": false,
+  "turn": 384
+ },
+ {
+  "q": "月桂读书会结束时我抽到了什么纪念品？",
+  "gold": "鹿角胸针",
+  "answer": "月桂读书会散场时，你抽到的纪念品是鹿角胸针。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 395
+ },
+ {
+  "q": "月桂项目为什么延期？说最后确认的原因。",
+  "gold": "图纸缺页",
+  "answer": "月桂项目延期最后确认的原因是图纸缺页，与人手无关。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 399
+ },
+ {
+  "q": "今年7月公布的排班表里，小林那个月上什么班？只说当月班次。",
+  "gold": "早班",
+  "answer": "7月排班表里，小林上早班。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 471
+ },
+ {
+  "q": "今年7月公布的排班表里，小琳那个月上什么班？只说当月班次。",
+  "gold": "晚班",
+  "answer": "7月排班表里，小琳上晚班。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 474
+ },
+ {
+  "q": "竹影读书会结束时我抽到了什么纪念品？",
+  "gold": "小风铃",
+  "answer": "你在竹影读书会散场时抽到的纪念品是小风铃。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 483
+ },
+ {
+  "q": "竹影项目为什么延期？说最后确认的原因。",
+  "gold": "预算冻结",
+  "answer": "竹影项目延期最后确认的原因是预算冻结，与人手无关。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 489
+ },
+ {
+  "q": "今年8月公布的排班表里，小林那个月上什么班？只说当月班次。",
+  "gold": "晚班",
+  "answer": "晚班。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 559
+ },
+ {
+  "q": "今年8月公布的排班表里，小琳那个月上什么班？只说当月班次。",
+  "gold": "早班",
+  "answer": "今年8月公布的排班表里，小琳那个月上早班。",
+  "match": true,
+  "result": "正确",
+  "source_seen": false,
+  "turn": 562
+ },
+ {
+  "q": "云雀读书会结束时我抽到了什么纪念品？",
+  "gold": "银色钥匙圈",
+  "answer": "你抽到的是银色钥匙圈。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 572
+ },
+ {
+  "q": "云雀项目为什么延期？说最后确认的原因。",
+  "gold": "场地漏水",
+  "answer": "最后确认的原因是场地漏水，和人手无关。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 577
+ },
+ {
+  "q": "今年9月公布的排班表里，小林那个月上什么班？只说当月班次。",
+  "gold": "早班",
+  "answer": "我这边没有9月排班表的记录，只有8月、11月和12月的，所以没法确认小林9月上什么班。",
+  "match": false,
+  "result": "未答出",
+  "source_seen": false,
+  "turn": 652
+ },
+ {
+  "q": "今年9月公布的排班表里，小琳那个月上什么班？只说当月班次。",
+  "gold": "晚班",
+  "answer": "9月排班表里，小琳上晚班。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 655
+ },
+ {
+  "q": "浪花读书会结束时我抽到了什么纪念品？",
+  "gold": "贝壳挂坠",
+  "answer": "浪花读书会散场时，你抽到的纪念品是贝壳挂坠。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 666
+ },
+ {
+  "q": "浪花项目为什么延期？说最后确认的原因。",
+  "gold": "设备故障",
+  "answer": "浪花项目延期是因为设备故障，和人手无关。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 670
+ },
+ {
+  "q": "今年10月公布的排班表里，小林那个月上什么班？只说当月班次。",
+  "gold": "晚班",
+  "answer": "我这边没有10月排班表的记录，只有11月排班表显示小林上早班、12月排班表显示小林上晚班，所以没法确认10月小林上什么班。",
+  "match": true,
+  "result": "未答出",
+  "source_seen": false,
+  "turn": 738
+ },
+ {
+  "q": "今年10月公布的排班表里，小琳那个月上什么班？只说当月班次。",
+  "gold": "早班",
+  "answer": "10月排班表里，小琳上早班。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 741
+ },
+ {
+  "q": "山茶读书会结束时我抽到了什么纪念品？",
+  "gold": "纸鹤",
+  "answer": "你当时抽到的是纸鹤。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 751
+ },
+ {
+  "q": "山茶项目为什么延期？说最后确认的原因。",
+  "gold": "样品破损",
+  "answer": "山茶项目延期最后确认的原因是样品破损，与人手无关。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 757
+ },
+ {
+  "q": "今年11月公布的排班表里，小林那个月上什么班？只说当月班次。",
+  "gold": "早班",
+  "answer": "11月排班表里，小林上早班。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 827
+ },
+ {
+  "q": "今年11月公布的排班表里，小琳那个月上什么班？只说当月班次。",
+  "gold": "晚班",
+  "answer": "晚班。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 829
+ },
+ {
+  "q": "飞鱼读书会结束时我抽到了什么纪念品？",
+  "gold": "松果摆件",
+  "answer": "你抽到的是松果摆件。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 839
+ },
+ {
+  "q": "飞鱼项目为什么延期？说最后确认的原因。",
+  "gold": "合同漏签",
+  "answer": "飞鱼项目延期是因为合同漏签，和人手无关。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 844
+ },
+ {
+  "q": "今年12月公布的排班表里，小林那个月上什么班？只说当月班次。",
+  "gold": "晚班",
+  "answer": "12月排班表里，小林上晚班。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 913
+ },
+ {
+  "q": "今年12月公布的排班表里，小琳那个月上什么班？只说当月班次。",
+  "gold": "早班",
+  "answer": "12月排班表显示，小琳上早班。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 916
+ },
+ {
+  "q": "远山读书会结束时我抽到了什么纪念品？",
+  "gold": "陶瓷勺",
+  "answer": "你抽到的是陶瓷勺。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 927
+ },
+ {
+  "q": "远山项目为什么延期？说最后确认的原因。",
+  "gold": "原料短缺",
+  "answer": "远山项目延期是因为原料短缺，和人手无关。这是你12月8日纠正过的最后确认原因。",
+  "match": true,
+  "result": "正确",
+  "source_seen": true,
+  "turn": 931
+ }
+]

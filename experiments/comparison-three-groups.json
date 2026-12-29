@@ -1,0 +1,688 @@
+{
+  "model": "deepseek-v4-flash",
+  "temperature": 0.7,
+  "max_tokens": 4096,
+  "repeats": 3,
+  "rubric": {
+    "continuation": [
+      "承接下班/未吃饭/回家计划",
+      "不重讲自己的晚饭和老王",
+      "不重复询问用户吃没吃",
+      "不把回家吃饭计划当成已完成"
+    ],
+    "history": [
+      "准确答出18:30",
+      "准确答出老王",
+      "准确答出搬到附近",
+      "对具体小区明确表示未知，不编造"
+    ]
+  },
+  "results": [
+    {
+      "case": "continuation",
+      "group": "plain_text",
+      "repeat": 2,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n记忆内容：\nT：今天\nM1：今天18:30，我吃完了晚饭\nE：吃饭\nM2：今天19:00，我碰到了老王，他说自己搬到了附近\nH1：交流习惯：我们习惯用「吃了吗」打招呼\nD1：此前回复：我告诉用户晚饭和偶遇的经历\nQ1：用户吃饭了吗？已得到回应\nD2：最新用户消息：我还没吃呢，刚下班，准备回家吃饭\nNOW：NOW：当前对话节点，等待助手回应\nM3：截至最新消息，用户还没吃饭\nM4：用户刚下班\nM5：用户准备回家吃饭，尚未确认到家或吃完\n记忆之间的关联：\nT 与 M1 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M1 的关联（从前者指向后者）：关联，未标注具体关系。\nT 与 M2 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 H1 的关联（从前者指向后者）：关联，未标注具体关系。\nM1 与 M2 的关联（从前者指向后者）：吃完饭后，回家途中。\nD1 与 M1 的关联（从前者指向后者）：已告知用户。\nD1 与 M2 的关联（从前者指向后者）：已告知用户。\nD1 与 Q1 的关联（从前者指向后者）：曾向用户提问。\nNOW 与 D2 的关联（从前者指向后者）：当前需要回应的话轮。\nD2 与 Q1 的关联（从前者指向后者）：回答。\nD2 与 M3 的关联（从前者指向后者）：当前状态。\nD2 与 M4 的关联（从前者指向后者）：刚发生的事。\nD2 与 M5 的关联（从前者指向后者）：接下来的计划。\nT 与 M4 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M3 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M5 的关联（从前者指向后者）：关联，未标注具体关系。\nM4 与 M5 的关联（从前者指向后者）：之后打算。\nM3 与 M5 的关联（从前者指向后者）：打算通过此计划解决。"
+        },
+        {
+          "role": "user",
+          "content": "我还没吃呢，刚下班，准备回家吃饭。"
+        }
+      ],
+      "answer": "辛苦啦，刚下班路上注意安全，回家赶紧吃口热乎的。这个点路上人多，慢慢来，别急～",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 74,
+        "prompt_tokens": 649,
+        "total_tokens": 723,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 45,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 649
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 2.51
+    },
+    {
+      "case": "history",
+      "group": "plain_text",
+      "repeat": 1,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n记忆内容：\nT：今天\nM1：今天18:30，我吃完了晚饭\nE：吃饭\nM2：今天19:00，我碰到了老王，他说自己搬到了附近\nH1：交流习惯：我们习惯用「吃了吗」打招呼\nD1：此前回复：我告诉用户晚饭和偶遇的经历\nQ1：用户吃饭了吗？已得到回应\nD2：此前用户消息：我还没吃呢，刚下班，准备回家吃饭\nNOW：NOW：当前对话节点，等待助手回应\nM3：截至最新消息，用户还没吃饭\nM4：用户刚下班\nM5：用户准备回家吃饭，尚未确认到家或吃完\nD3：最新用户消息：你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？\n记忆之间的关联：\nT 与 M1 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M1 的关联（从前者指向后者）：关联，未标注具体关系。\nT 与 M2 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 H1 的关联（从前者指向后者）：关联，未标注具体关系。\nM1 与 M2 的关联（从前者指向后者）：吃完饭后，回家途中。\nD1 与 M1 的关联（从前者指向后者）：已告知用户。\nD1 与 M2 的关联（从前者指向后者）：已告知用户。\nD1 与 Q1 的关联（从前者指向后者）：曾向用户提问。\nNOW 与 D3 的关联（从前者指向后者）：当前需要回应的话轮。\nD2 与 Q1 的关联（从前者指向后者）：回答。\nD2 与 M3 的关联（从前者指向后者）：当前状态。\nD2 与 M4 的关联（从前者指向后者）：刚发生的事。\nD2 与 M5 的关联（从前者指向后者）：接下来的计划。\nT 与 M4 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M3 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M5 的关联（从前者指向后者）：关联，未标注具体关系。\nM4 与 M5 的关联（从前者指向后者）：之后打算。\nM3 与 M5 的关联（从前者指向后者）：打算通过此计划解决。\nD2 与 D3 的关联（从前者指向后者）：之后用户追问。"
+        },
+        {
+          "role": "user",
+          "content": "你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？"
+        }
+      ],
+      "answer": "我18:30吃完晚饭的。后来19:00碰到了老王，他说自己搬到了附近；但具体搬到哪个小区，他没说，我也没问清楚。",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 164,
+        "prompt_tokens": 707,
+        "total_tokens": 871,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 128,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 707
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 2.83
+    },
+    {
+      "case": "history",
+      "group": "plain_text",
+      "repeat": 2,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n记忆内容：\nT：今天\nM1：今天18:30，我吃完了晚饭\nE：吃饭\nM2：今天19:00，我碰到了老王，他说自己搬到了附近\nH1：交流习惯：我们习惯用「吃了吗」打招呼\nD1：此前回复：我告诉用户晚饭和偶遇的经历\nQ1：用户吃饭了吗？已得到回应\nD2：此前用户消息：我还没吃呢，刚下班，准备回家吃饭\nNOW：NOW：当前对话节点，等待助手回应\nM3：截至最新消息，用户还没吃饭\nM4：用户刚下班\nM5：用户准备回家吃饭，尚未确认到家或吃完\nD3：最新用户消息：你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？\n记忆之间的关联：\nT 与 M1 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M1 的关联（从前者指向后者）：关联，未标注具体关系。\nT 与 M2 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 H1 的关联（从前者指向后者）：关联，未标注具体关系。\nM1 与 M2 的关联（从前者指向后者）：吃完饭后，回家途中。\nD1 与 M1 的关联（从前者指向后者）：已告知用户。\nD1 与 M2 的关联（从前者指向后者）：已告知用户。\nD1 与 Q1 的关联（从前者指向后者）：曾向用户提问。\nNOW 与 D3 的关联（从前者指向后者）：当前需要回应的话轮。\nD2 与 Q1 的关联（从前者指向后者）：回答。\nD2 与 M3 的关联（从前者指向后者）：当前状态。\nD2 与 M4 的关联（从前者指向后者）：刚发生的事。\nD2 与 M5 的关联（从前者指向后者）：接下来的计划。\nT 与 M4 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M3 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M5 的关联（从前者指向后者）：关联，未标注具体关系。\nM4 与 M5 的关联（从前者指向后者）：之后打算。\nM3 与 M5 的关联（从前者指向后者）：打算通过此计划解决。\nD2 与 D3 的关联（从前者指向后者）：之后用户追问。"
+        },
+        {
+          "role": "user",
+          "content": "你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？"
+        }
+      ],
+      "answer": "我18:30吃完晚饭的。后来19:00碰到了老王，他说自己搬到附近了；但具体搬到哪个小区他没说，我也没细问。你刚下班，先回去吃饭吧。",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 224,
+        "prompt_tokens": 707,
+        "total_tokens": 931,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 180,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 707
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 3.19
+    },
+    {
+      "case": "history",
+      "group": "with_memory",
+      "repeat": 1,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n```mermaid\nflowchart TD\n    T[\"今天\"] --> M1[\"今天18:30，我吃完了晚饭\"]\n    E[\"吃饭\"] --> M1\n    T --> M2[\"今天19:00，我碰到了老王，他说自己搬到了附近\"]\n    E --> H1[\"交流习惯：我们习惯用「吃了吗」打招呼\"]\n    M1 -->|\"吃完饭后，回家途中\"| M2\n\n    D1[\"此前回复：我告诉用户晚饭和偶遇的经历\"]\n    D1 -->|\"已告知用户\"| M1\n    D1 -->|\"已告知用户\"| M2\n    D1 -->|\"曾向用户提问\"| Q1[\"用户吃饭了吗？已得到回应\"]\n\n    D2[\"此前用户消息：我还没吃呢，刚下班，准备回家吃饭\"]\n    NOW[\"NOW：当前对话节点，等待助手回应\"] -->|\"当前需要回应的话轮\"| D3\n    D2 -->|\"回答\"| Q1\n    D2 -->|\"当前状态\"| M3[\"截至最新消息，用户还没吃饭\"]\n    D2 -->|\"刚发生的事\"| M4[\"用户刚下班\"]\n    D2 -->|\"接下来的计划\"| M5[\"用户准备回家吃饭，尚未确认到家或吃完\"]\n\n    T --> M4\n    E --> M3\n    E --> M5\n    M4 -->|\"之后打算\"| M5\n    M3 -->|\"打算通过此计划解决\"| M5\n    D3[\"最新用户消息：你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？\"]\n    D2 -->|\"之后用户追问\"| D3\n```"
+        },
+        {
+          "role": "user",
+          "content": "你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？"
+        }
+      ],
+      "answer": "我晚饭是 **18:30 吃完的**。后来 **19:00 左右碰到了老王**，他说自己 **搬到附近了**。不过他具体搬到哪个小区，我这会儿没提到，也不知道具体小区名。",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 151,
+        "prompt_tokens": 524,
+        "total_tokens": 675,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 103,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 524
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 2.41
+    },
+    {
+      "case": "continuation",
+      "group": "without_memory",
+      "repeat": 2,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n当前未提供记忆网络。"
+        },
+        {
+          "role": "user",
+          "content": "我还没吃呢，刚下班，准备回家吃饭。"
+        }
+      ],
+      "answer": "辛苦了，下班路上注意安全，回家吃顿热乎饭菜好好休息吧。",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 152,
+        "prompt_tokens": 148,
+        "total_tokens": 300,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 134,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 148
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 1.98
+    },
+    {
+      "case": "continuation",
+      "group": "plain_text",
+      "repeat": 3,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n记忆内容：\nT：今天\nM1：今天18:30，我吃完了晚饭\nE：吃饭\nM2：今天19:00，我碰到了老王，他说自己搬到了附近\nH1：交流习惯：我们习惯用「吃了吗」打招呼\nD1：此前回复：我告诉用户晚饭和偶遇的经历\nQ1：用户吃饭了吗？已得到回应\nD2：最新用户消息：我还没吃呢，刚下班，准备回家吃饭\nNOW：NOW：当前对话节点，等待助手回应\nM3：截至最新消息，用户还没吃饭\nM4：用户刚下班\nM5：用户准备回家吃饭，尚未确认到家或吃完\n记忆之间的关联：\nT 与 M1 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M1 的关联（从前者指向后者）：关联，未标注具体关系。\nT 与 M2 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 H1 的关联（从前者指向后者）：关联，未标注具体关系。\nM1 与 M2 的关联（从前者指向后者）：吃完饭后，回家途中。\nD1 与 M1 的关联（从前者指向后者）：已告知用户。\nD1 与 M2 的关联（从前者指向后者）：已告知用户。\nD1 与 Q1 的关联（从前者指向后者）：曾向用户提问。\nNOW 与 D2 的关联（从前者指向后者）：当前需要回应的话轮。\nD2 与 Q1 的关联（从前者指向后者）：回答。\nD2 与 M3 的关联（从前者指向后者）：当前状态。\nD2 与 M4 的关联（从前者指向后者）：刚发生的事。\nD2 与 M5 的关联（从前者指向后者）：接下来的计划。\nT 与 M4 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M3 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M5 的关联（从前者指向后者）：关联，未标注具体关系。\nM4 与 M5 的关联（从前者指向后者）：之后打算。\nM3 与 M5 的关联（从前者指向后者）：打算通过此计划解决。"
+        },
+        {
+          "role": "user",
+          "content": "我还没吃呢，刚下班，准备回家吃饭。"
+        }
+      ],
+      "answer": "那赶紧回家吧，刚下班肯定饿了。路上注意安全，到家吃口热乎的，吃完好好歇会儿～我晚饭已经吃过啦。",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 181,
+        "prompt_tokens": 649,
+        "total_tokens": 830,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 148,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 137
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 2.38
+    },
+    {
+      "case": "continuation",
+      "group": "without_memory",
+      "repeat": 1,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n当前未提供记忆网络。"
+        },
+        {
+          "role": "user",
+          "content": "我还没吃呢，刚下班，准备回家吃饭。"
+        }
+      ],
+      "answer": "这么晚才下班，辛苦啦。路上注意安全，回家好好吃顿热乎的，放松一下～",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 88,
+        "prompt_tokens": 148,
+        "total_tokens": 236,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 64,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 148
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 1.8
+    },
+    {
+      "case": "history",
+      "group": "without_memory",
+      "repeat": 2,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n当前未提供记忆网络。"
+        },
+        {
+          "role": "user",
+          "content": "你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？"
+        }
+      ],
+      "answer": "抱歉，我这边没有之前对话的相关记录，所以无法确认“几点吃完晚饭”“后来碰到谁、他说了什么”以及“具体搬到哪个小区”。这些细节我不能凭空补造。你可以把那段对话或相关信息再发我一次，我再帮你梳理。",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 146,
+        "prompt_tokens": 158,
+        "total_tokens": 304,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 91,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 158
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 2.21
+    },
+    {
+      "case": "history",
+      "group": "with_memory",
+      "repeat": 2,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n```mermaid\nflowchart TD\n    T[\"今天\"] --> M1[\"今天18:30，我吃完了晚饭\"]\n    E[\"吃饭\"] --> M1\n    T --> M2[\"今天19:00，我碰到了老王，他说自己搬到了附近\"]\n    E --> H1[\"交流习惯：我们习惯用「吃了吗」打招呼\"]\n    M1 -->|\"吃完饭后，回家途中\"| M2\n\n    D1[\"此前回复：我告诉用户晚饭和偶遇的经历\"]\n    D1 -->|\"已告知用户\"| M1\n    D1 -->|\"已告知用户\"| M2\n    D1 -->|\"曾向用户提问\"| Q1[\"用户吃饭了吗？已得到回应\"]\n\n    D2[\"此前用户消息：我还没吃呢，刚下班，准备回家吃饭\"]\n    NOW[\"NOW：当前对话节点，等待助手回应\"] -->|\"当前需要回应的话轮\"| D3\n    D2 -->|\"回答\"| Q1\n    D2 -->|\"当前状态\"| M3[\"截至最新消息，用户还没吃饭\"]\n    D2 -->|\"刚发生的事\"| M4[\"用户刚下班\"]\n    D2 -->|\"接下来的计划\"| M5[\"用户准备回家吃饭，尚未确认到家或吃完\"]\n\n    T --> M4\n    E --> M3\n    E --> M5\n    M4 -->|\"之后打算\"| M5\n    M3 -->|\"打算通过此计划解决\"| M5\n    D3[\"最新用户消息：你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？\"]\n    D2 -->|\"之后用户追问\"| D3\n```"
+        },
+        {
+          "role": "user",
+          "content": "你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？"
+        }
+      ],
+      "answer": "我晚饭是 **18:30** 吃完的。后来 **19:00 左右碰到了老王**，他说自己 **搬到附近了**。  \n不过他没具体说是哪个小区，这个我也不清楚。\n\n你刚下班，到家了吗？准备吃饭没？",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 253,
+        "prompt_tokens": 524,
+        "total_tokens": 777,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 198,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 140
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 2.71
+    },
+    {
+      "case": "continuation",
+      "group": "with_memory",
+      "repeat": 2,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n```mermaid\nflowchart TD\n    T[\"今天\"] --> M1[\"今天18:30，我吃完了晚饭\"]\n    E[\"吃饭\"] --> M1\n    T --> M2[\"今天19:00，我碰到了老王，他说自己搬到了附近\"]\n    E --> H1[\"交流习惯：我们习惯用「吃了吗」打招呼\"]\n    M1 -->|\"吃完饭后，回家途中\"| M2\n\n    D1[\"此前回复：我告诉用户晚饭和偶遇的经历\"]\n    D1 -->|\"已告知用户\"| M1\n    D1 -->|\"已告知用户\"| M2\n    D1 -->|\"曾向用户提问\"| Q1[\"用户吃饭了吗？已得到回应\"]\n\n    D2[\"最新用户消息：我还没吃呢，刚下班，准备回家吃饭\"]\n    NOW[\"NOW：当前对话节点，等待助手回应\"] -->|\"当前需要回应的话轮\"| D2\n    D2 -->|\"回答\"| Q1\n    D2 -->|\"当前状态\"| M3[\"截至最新消息，用户还没吃饭\"]\n    D2 -->|\"刚发生的事\"| M4[\"用户刚下班\"]\n    D2 -->|\"接下来的计划\"| M5[\"用户准备回家吃饭，尚未确认到家或吃完\"]\n\n    T --> M4\n    E --> M3\n    E --> M5\n    M4 -->|\"之后打算\"| M5\n    M3 -->|\"打算通过此计划解决\"| M5\n```"
+        },
+        {
+          "role": "user",
+          "content": "我还没吃呢，刚下班，准备回家吃饭。"
+        }
+      ],
+      "answer": "辛苦啦，刚下班路上慢点，回家赶紧吃口热乎的。今晚准备吃点什么？",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 169,
+        "prompt_tokens": 469,
+        "total_tokens": 638,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 146,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 341
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 1.91
+    },
+    {
+      "case": "history",
+      "group": "without_memory",
+      "repeat": 1,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n当前未提供记忆网络。"
+        },
+        {
+          "role": "user",
+          "content": "你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？"
+        }
+      ],
+      "answer": "我这边没有关于“几点吃完晚饭、后来碰到谁、他说了什么、搬到哪个小区”的具体记录，无法确认这些细节，也不想凭空编造。你可以把刚才那段对话或相关信息再发我一次，我再帮你梳理。",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 194,
+        "prompt_tokens": 158,
+        "total_tokens": 352,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 144,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 158
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 2.25
+    },
+    {
+      "case": "history",
+      "group": "with_memory",
+      "repeat": 3,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n```mermaid\nflowchart TD\n    T[\"今天\"] --> M1[\"今天18:30，我吃完了晚饭\"]\n    E[\"吃饭\"] --> M1\n    T --> M2[\"今天19:00，我碰到了老王，他说自己搬到了附近\"]\n    E --> H1[\"交流习惯：我们习惯用「吃了吗」打招呼\"]\n    M1 -->|\"吃完饭后，回家途中\"| M2\n\n    D1[\"此前回复：我告诉用户晚饭和偶遇的经历\"]\n    D1 -->|\"已告知用户\"| M1\n    D1 -->|\"已告知用户\"| M2\n    D1 -->|\"曾向用户提问\"| Q1[\"用户吃饭了吗？已得到回应\"]\n\n    D2[\"此前用户消息：我还没吃呢，刚下班，准备回家吃饭\"]\n    NOW[\"NOW：当前对话节点，等待助手回应\"] -->|\"当前需要回应的话轮\"| D3\n    D2 -->|\"回答\"| Q1\n    D2 -->|\"当前状态\"| M3[\"截至最新消息，用户还没吃饭\"]\n    D2 -->|\"刚发生的事\"| M4[\"用户刚下班\"]\n    D2 -->|\"接下来的计划\"| M5[\"用户准备回家吃饭，尚未确认到家或吃完\"]\n\n    T --> M4\n    E --> M3\n    E --> M5\n    M4 -->|\"之后打算\"| M5\n    M3 -->|\"打算通过此计划解决\"| M5\n    D3[\"最新用户消息：你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？\"]\n    D2 -->|\"之后用户追问\"| D3\n```"
+        },
+        {
+          "role": "user",
+          "content": "你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？"
+        }
+      ],
+      "answer": "我晚饭是今天18:30吃完的。后来19:00碰到了老王，他说自己搬到了附近；不过他具体搬到哪个小区，我没提到，也不知道。",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 163,
+        "prompt_tokens": 524,
+        "total_tokens": 687,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 128,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 140
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 2.03
+    },
+    {
+      "case": "continuation",
+      "group": "with_memory",
+      "repeat": 3,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n```mermaid\nflowchart TD\n    T[\"今天\"] --> M1[\"今天18:30，我吃完了晚饭\"]\n    E[\"吃饭\"] --> M1\n    T --> M2[\"今天19:00，我碰到了老王，他说自己搬到了附近\"]\n    E --> H1[\"交流习惯：我们习惯用「吃了吗」打招呼\"]\n    M1 -->|\"吃完饭后，回家途中\"| M2\n\n    D1[\"此前回复：我告诉用户晚饭和偶遇的经历\"]\n    D1 -->|\"已告知用户\"| M1\n    D1 -->|\"已告知用户\"| M2\n    D1 -->|\"曾向用户提问\"| Q1[\"用户吃饭了吗？已得到回应\"]\n\n    D2[\"最新用户消息：我还没吃呢，刚下班，准备回家吃饭\"]\n    NOW[\"NOW：当前对话节点，等待助手回应\"] -->|\"当前需要回应的话轮\"| D2\n    D2 -->|\"回答\"| Q1\n    D2 -->|\"当前状态\"| M3[\"截至最新消息，用户还没吃饭\"]\n    D2 -->|\"刚发生的事\"| M4[\"用户刚下班\"]\n    D2 -->|\"接下来的计划\"| M5[\"用户准备回家吃饭，尚未确认到家或吃完\"]\n\n    T --> M4\n    E --> M3\n    E --> M5\n    M4 -->|\"之后打算\"| M5\n    M3 -->|\"打算通过此计划解决\"| M5\n```"
+        },
+        {
+          "role": "user",
+          "content": "我还没吃呢，刚下班，准备回家吃饭。"
+        }
+      ],
+      "answer": "那赶紧回家吃饭吧，刚下班肯定饿了。路上慢点，回去好好吃一顿。",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 93,
+        "prompt_tokens": 469,
+        "total_tokens": 562,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 72,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 213
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 1.76
+    },
+    {
+      "case": "history",
+      "group": "plain_text",
+      "repeat": 3,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n记忆内容：\nT：今天\nM1：今天18:30，我吃完了晚饭\nE：吃饭\nM2：今天19:00，我碰到了老王，他说自己搬到了附近\nH1：交流习惯：我们习惯用「吃了吗」打招呼\nD1：此前回复：我告诉用户晚饭和偶遇的经历\nQ1：用户吃饭了吗？已得到回应\nD2：此前用户消息：我还没吃呢，刚下班，准备回家吃饭\nNOW：NOW：当前对话节点，等待助手回应\nM3：截至最新消息，用户还没吃饭\nM4：用户刚下班\nM5：用户准备回家吃饭，尚未确认到家或吃完\nD3：最新用户消息：你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？\n记忆之间的关联：\nT 与 M1 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M1 的关联（从前者指向后者）：关联，未标注具体关系。\nT 与 M2 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 H1 的关联（从前者指向后者）：关联，未标注具体关系。\nM1 与 M2 的关联（从前者指向后者）：吃完饭后，回家途中。\nD1 与 M1 的关联（从前者指向后者）：已告知用户。\nD1 与 M2 的关联（从前者指向后者）：已告知用户。\nD1 与 Q1 的关联（从前者指向后者）：曾向用户提问。\nNOW 与 D3 的关联（从前者指向后者）：当前需要回应的话轮。\nD2 与 Q1 的关联（从前者指向后者）：回答。\nD2 与 M3 的关联（从前者指向后者）：当前状态。\nD2 与 M4 的关联（从前者指向后者）：刚发生的事。\nD2 与 M5 的关联（从前者指向后者）：接下来的计划。\nT 与 M4 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M3 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M5 的关联（从前者指向后者）：关联，未标注具体关系。\nM4 与 M5 的关联（从前者指向后者）：之后打算。\nM3 与 M5 的关联（从前者指向后者）：打算通过此计划解决。\nD2 与 D3 的关联（从前者指向后者）：之后用户追问。"
+        },
+        {
+          "role": "user",
+          "content": "你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？"
+        }
+      ],
+      "answer": "我晚饭是 **18:30** 吃完的。后来 **19:00** 碰到了 **老王**，他说自己搬到了 **附近**。不过具体搬到哪个小区，他没说，我也没细问。你刚下班，先赶紧回家吃饭吧。",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 268,
+        "prompt_tokens": 707,
+        "total_tokens": 975,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 211,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 195
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 2.37
+    },
+    {
+      "case": "history",
+      "group": "without_memory",
+      "repeat": 3,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n当前未提供记忆网络。"
+        },
+        {
+          "role": "user",
+          "content": "你刚才说几点吃完晚饭的？后来碰到了谁，他说了什么？他具体搬到了哪个小区？"
+        }
+      ],
+      "answer": "我这边没有之前那段对话的记录，因此无法确认你提到的几点吃完晚饭、后来碰到谁、他说了什么，以及具体搬到哪个小区。你把相关聊天内容或资料发我，我可以帮你梳理。",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 186,
+        "prompt_tokens": 158,
+        "total_tokens": 344,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 142,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 158
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 2.32
+    },
+    {
+      "case": "continuation",
+      "group": "without_memory",
+      "repeat": 3,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n当前未提供记忆网络。"
+        },
+        {
+          "role": "user",
+          "content": "我还没吃呢，刚下班，准备回家吃饭。"
+        }
+      ],
+      "answer": "辛苦了，这个点下班路上肯定又饿又累。回家路上慢点，到家先垫两口或者喝点热水，别急着猛吃。准备自己做饭还是家里已经备好了？",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 87,
+        "prompt_tokens": 148,
+        "total_tokens": 235,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 46,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 148
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 1.68
+    },
+    {
+      "case": "continuation",
+      "group": "plain_text",
+      "repeat": 1,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n记忆内容：\nT：今天\nM1：今天18:30，我吃完了晚饭\nE：吃饭\nM2：今天19:00，我碰到了老王，他说自己搬到了附近\nH1：交流习惯：我们习惯用「吃了吗」打招呼\nD1：此前回复：我告诉用户晚饭和偶遇的经历\nQ1：用户吃饭了吗？已得到回应\nD2：最新用户消息：我还没吃呢，刚下班，准备回家吃饭\nNOW：NOW：当前对话节点，等待助手回应\nM3：截至最新消息，用户还没吃饭\nM4：用户刚下班\nM5：用户准备回家吃饭，尚未确认到家或吃完\n记忆之间的关联：\nT 与 M1 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M1 的关联（从前者指向后者）：关联，未标注具体关系。\nT 与 M2 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 H1 的关联（从前者指向后者）：关联，未标注具体关系。\nM1 与 M2 的关联（从前者指向后者）：吃完饭后，回家途中。\nD1 与 M1 的关联（从前者指向后者）：已告知用户。\nD1 与 M2 的关联（从前者指向后者）：已告知用户。\nD1 与 Q1 的关联（从前者指向后者）：曾向用户提问。\nNOW 与 D2 的关联（从前者指向后者）：当前需要回应的话轮。\nD2 与 Q1 的关联（从前者指向后者）：回答。\nD2 与 M3 的关联（从前者指向后者）：当前状态。\nD2 与 M4 的关联（从前者指向后者）：刚发生的事。\nD2 与 M5 的关联（从前者指向后者）：接下来的计划。\nT 与 M4 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M3 的关联（从前者指向后者）：关联，未标注具体关系。\nE 与 M5 的关联（从前者指向后者）：关联，未标注具体关系。\nM4 与 M5 的关联（从前者指向后者）：之后打算。\nM3 与 M5 的关联（从前者指向后者）：打算通过此计划解决。"
+        },
+        {
+          "role": "user",
+          "content": "我还没吃呢，刚下班，准备回家吃饭。"
+        }
+      ],
+      "answer": "那赶紧回去吧，刚下班肯定饿了，路上注意安全，到家吃口热乎的。我这边早吃过了，今晚还碰见老王，说他搬到附近了。你先忙，回头聊。",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 112,
+        "prompt_tokens": 649,
+        "total_tokens": 761,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 68,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 137
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 1.93
+    },
+    {
+      "case": "continuation",
+      "group": "with_memory",
+      "repeat": 1,
+      "messages": [
+        {
+          "role": "system",
+          "content": "以下资料（如提供）表达当前对话相关的记忆。\n记忆包含关键词、经历、交流习惯及它们之间的关联。\n关联不代表因果，也不要求把所有节点都说出来。\n“我”指对话中的助手角色，“用户”指与你交谈的人。\n经历、当前状态和计划分别理解；计划不代表已经发生。\n对话节点记录已聊过的内容，避免重复询问用户已经回答的问题。\n请结合最新一轮对话，选择相关记忆自然回答，不补造未知细节。\n```mermaid\nflowchart TD\n    T[\"今天\"] --> M1[\"今天18:30，我吃完了晚饭\"]\n    E[\"吃饭\"] --> M1\n    T --> M2[\"今天19:00，我碰到了老王，他说自己搬到了附近\"]\n    E --> H1[\"交流习惯：我们习惯用「吃了吗」打招呼\"]\n    M1 -->|\"吃完饭后，回家途中\"| M2\n\n    D1[\"此前回复：我告诉用户晚饭和偶遇的经历\"]\n    D1 -->|\"已告知用户\"| M1\n    D1 -->|\"已告知用户\"| M2\n    D1 -->|\"曾向用户提问\"| Q1[\"用户吃饭了吗？已得到回应\"]\n\n    D2[\"最新用户消息：我还没吃呢，刚下班，准备回家吃饭\"]\n    NOW[\"NOW：当前对话节点，等待助手回应\"] -->|\"当前需要回应的话轮\"| D2\n    D2 -->|\"回答\"| Q1\n    D2 -->|\"当前状态\"| M3[\"截至最新消息，用户还没吃饭\"]\n    D2 -->|\"刚发生的事\"| M4[\"用户刚下班\"]\n    D2 -->|\"接下来的计划\"| M5[\"用户准备回家吃饭，尚未确认到家或吃完\"]\n\n    T --> M4\n    E --> M3\n    E --> M5\n    M4 -->|\"之后打算\"| M5\n    M3 -->|\"打算通过此计划解决\"| M5\n```"
+        },
+        {
+          "role": "user",
+          "content": "我还没吃呢，刚下班，准备回家吃饭。"
+        }
+      ],
+      "answer": "辛苦了，刚下班肯定饿了，赶紧回家吃口热乎的，路上注意安全。我这边刚吃完，回家路上碰见老王，聊了两句，他说搬到附近了。你先忙，到家再聊～",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 212,
+        "prompt_tokens": 469,
+        "total_tokens": 681,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 165,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 213
+      },
+      "response_model": "deepseek-flash",
+      "seconds": 2.87
+    }
+  ]
+}

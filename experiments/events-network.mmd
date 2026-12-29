@@ -1,0 +1,20 @@
+flowchart TD
+    E1["E1 · 工作累，想安静"]
+    E3["E3 · 加班后，只想吐槽"]
+    E5["E5 · 小林累得不想说话"]
+    E4["E4 · 交稿前，请帮忙排序"]
+    E2["E2 · 周六拍鸟，记得带相机"]
+    E1 ---|0.7858| E3
+    E1 ---|0.7496| E5
+    E3 ---|0.7208| E4
+    E1 ---|0.7113| E4
+    E3 ---|0.6860| E5
+    E5 ---|0.6506| E4
+    E1 ---|0.4779| E2
+    E4 ---|0.4742| E2
+    E3 ---|0.4566| E2
+    E5 ---|0.4566| E2
+    linkStyle 0 stroke:#087f70,stroke-width:5px
+    linkStyle 1,2,3 stroke:#168a81,stroke-width:3px
+    linkStyle 4,5 stroke:#598497,stroke-width:2px
+    linkStyle 6,7,8,9 stroke:#94a3b8,stroke-width:1px,stroke-dasharray:4 4

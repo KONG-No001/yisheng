@@ -1,0 +1,87 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "search_library",
+      "description": "搜索当前本地资料库。返回文字、出处和观察编号。",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "语义查询"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "recall",
+      "description": "检索活跃和沉睡的历史记忆，包括对应的原始证据。",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "想起的内容"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "open_observation",
+      "description": "读取曾经保存的工具观察及当时出处。",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "观察编号"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "make_card",
+      "description": "按要求制作并保存一张本地摘录卡。",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "front": {
+            "type": "string",
+            "description": "正面文字"
+          },
+          "back": {
+            "type": "string",
+            "description": "背面文字"
+          }
+        },
+        "required": [
+          "front",
+          "back"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+]

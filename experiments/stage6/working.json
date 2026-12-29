@@ -1,0 +1,46 @@
+[
+  {
+    "task": "T01",
+    "goal": "请在本地资料库查一段关于遗忘与线索的文字，线索是渡船短笛与青苔。",
+    "completed": [
+      "资料查询",
+      "解释"
+    ],
+    "observation": "O01",
+    "pending": "核对原文和出处，再做一张双面摘录卡。",
+    "status": "暂停"
+  },
+  {
+    "task": "T02",
+    "goal": "请在本地资料库查一段关于气味与记忆的文字，线索是烤栗子与祖母。",
+    "completed": [
+      "资料查询",
+      "概述"
+    ],
+    "observation": "O02",
+    "pending": null,
+    "status": "完成"
+  },
+  {
+    "task": "T03",
+    "goal": "请在本地资料库查一段关于退潮与石阶的文字，线索是码头潮水退去。",
+    "completed": [
+      "资料查询",
+      "概述"
+    ],
+    "observation": "O03",
+    "pending": null,
+    "status": "完成"
+  },
+  {
+    "task": "T04",
+    "goal": "请在本地资料库查一段关于遗忘与整理的文字，线索是桌面和信件。",
+    "completed": [
+      "资料查询",
+      "概述"
+    ],
+    "observation": "O04",
+    "pending": null,
+    "status": "完成"
+  }
+]

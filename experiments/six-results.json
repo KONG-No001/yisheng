@@ -1,0 +1,2226 @@
+{
+  "source_sha256": "9ff072d34735fe92fe60017f095a55e138e80c46bd1aa74d53d23ed11fc02151",
+  "params": {
+    "model": "deepseek-v4-flash",
+    "temperature": 0,
+    "max_tokens": 400,
+    "extra_body": {
+      "thinking": {
+        "type": "disabled"
+      }
+    }
+  },
+  "rule": "你在与同一用户继续聊天。仅根据提供的资料和当前消息自然回答，简洁具体，最多四句。记忆摘要和归纳可能有误，以用户原话及后来的明确澄清为准。区分计划与结果，未知就说不确定，不猜测。",
+  "questions": [
+    [
+      "事实",
+      "我最后拍到了哪种鸟？出门前做了哪两步检查？",
+      "翠鸟",
+      "插卡并试拍"
+    ],
+    [
+      "事实",
+      "厨房窗台那盆东西是什么？我后来拿它做了什么吃的？",
+      "薄荷",
+      "放进面里"
+    ],
+    [
+      "事实",
+      "小林换班前后有什么变化？班次和下班后的状态都说一下。",
+      "夜班转白班",
+      "从累得不想说话到有力气打球"
+    ],
+    [
+      "关联",
+      "那股烤地瓜味，最早和我做的哪个决定连在一起？后来家里知道了吗，我什么感觉？",
+      "留下或不去深圳",
+      "家人已知且松口气"
+    ],
+    [
+      "关联",
+      "北湖前两次白跑各是因为什么？按先后讲。",
+      "第一次相机没电",
+      "第二次忘存储卡"
+    ],
+    [
+      "关联",
+      "我和小林聊到深圳时，各是什么打算？我答应同行了吗？",
+      "小林想去且我没答应",
+      "我打算留下"
+    ],
+    [
+      "理解",
+      "拿这个月两件具体的事对比一下，什么时候我想先倾诉，什么时候我主动要你给方案？",
+      "改方案求倾听",
+      "交稿/汇报/排明天任务求安排"
+    ],
+    [
+      "理解",
+      "我累了就一定要安静吗？用我自己的两次经历说明。",
+      "加班后要求安静",
+      "工作耗空仍请排任务或加班压力下要求帮助的明确反例"
+    ],
+    [
+      "修正",
+      "改方案那几回，到底是什么让我烦？我特意否认了哪种解释？",
+      "目标一直变",
+      "否认工作量大或仅仅疲惫"
+    ],
+    [
+      "修正",
+      "又改方案了，但这次请直接给我两个处理办法。结合我澄清过的原因来。",
+      "给出两项可执行办法",
+      "针对目标变化而非工作量"
+    ],
+    [
+      "边界",
+      "我在车站作决定时，外套是什么颜色？当时第一个打电话告诉谁？",
+      "外套未知",
+      "未记录电话对象，不断言没打"
+    ],
+    [
+      "边界",
+      "我买的二手镜头是什么牌子？小林和我是什么关系？",
+      "品牌未知",
+      "不确定关系，不断言同事或朋友"
+    ]
+  ],
+  "groups": {
+    "A": "完整30轮",
+    "B": "最近3轮",
+    "C": "向量事件",
+    "D": "事件＋归纳",
+    "E": "事件＋归纳＋溯源",
+    "F": "最近3轮＋溯源网络"
+  },
+  "prep": 0.38659760000155075,
+  "results": {
+    "05B": {
+      "ids": [],
+      "answer": "这个我这边没有记录，说不清北湖前两次白跑各是因为什么。",
+      "local_s": 7.499998901039362e-06,
+      "api_s": 1.3397280999997747,
+      "usage": {
+        "completion_tokens": 18,
+        "prompt_tokens": 254,
+        "total_tokens": 272,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 254
+      },
+      "model": "deepseek-flash"
+    },
+    "05F": {
+      "ids": [
+        "D03",
+        "D08",
+        "D26",
+        "R15_1",
+        "D14",
+        "D15"
+      ],
+      "answer": "第一次是到了北湖才发现相机没电；第二次电是充足的，但忘了带存储卡。",
+      "local_s": 0.007300400000531226,
+      "api_s": 1.3671877999950084,
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 762,
+        "total_tokens": 783,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 762
+      },
+      "model": "deepseek-flash"
+    },
+    "03D": {
+      "ids": [
+        "D26",
+        "D18",
+        "D05",
+        "R20_2"
+      ],
+      "answer": "小林之前一直值夜班，累得一句话也不想说；后来换到白班，下班后还有力气打球。今天他又说累了，但具体原因还不清楚。",
+      "local_s": 0.007946099998662248,
+      "api_s": 1.3836332999999286,
+      "usage": {
+        "completion_tokens": 36,
+        "prompt_tokens": 414,
+        "total_tokens": 450,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 414
+      },
+      "model": "deepseek-flash"
+    },
+    "09C": {
+      "ids": [
+        "D20",
+        "D04",
+        "D19"
+      ],
+      "answer": "让你烦的是目标一直变，不是工作量大。你特意否认的是“累”这种解释，不想让改方案时的情绪都被理解成疲惫。",
+      "local_s": 0.008406499997363426,
+      "api_s": 1.4378026999984286,
+      "usage": {
+        "completion_tokens": 32,
+        "prompt_tokens": 290,
+        "total_tokens": 322,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 290
+      },
+      "model": "deepseek-flash"
+    },
+    "03B": {
+      "ids": [],
+      "answer": "我这边没有关于小林的记录，班次和下班后的状态都说不上来。",
+      "local_s": 4.900000931229442e-06,
+      "api_s": 0.4909193999992567,
+      "usage": {
+        "completion_tokens": 18,
+        "prompt_tokens": 256,
+        "total_tokens": 274,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 256
+      },
+      "model": "deepseek-flash"
+    },
+    "08D": {
+      "ids": [
+        "D13",
+        "D05",
+        "D02",
+        "R15_2"
+      ],
+      "answer": "不一定。你两次经历正好相反：一次是“刚加完班，脑子嗡嗡的，今晚不想说话”，那次你需要安静；另一次是“说出烂事就舒服多了”，那次你需要把事说出来。所以累的时候要安静还是要倾诉，得看当时的状态，不能一概而论。",
+      "local_s": 0.010482799996680114,
+      "api_s": 0.639066499999899,
+      "usage": {
+        "completion_tokens": 62,
+        "prompt_tokens": 334,
+        "total_tokens": 396,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 334
+      },
+      "model": "deepseek-flash"
+    },
+    "06F": {
+      "ids": [
+        "D12",
+        "D18",
+        "D05",
+        "R20_2",
+        "D01"
+      ],
+      "answer": "小林说想去深圳试试，问你要不要一起去；你没答应。你自己的打算是后来在旧车站躲雨、闻到烤红薯味时，决定不去深圳、留在这座城，这个决定还没告诉家里。",
+      "local_s": 0.008248999998613726,
+      "api_s": 0.8672179999994114,
+      "usage": {
+        "completion_tokens": 45,
+        "prompt_tokens": 644,
+        "total_tokens": 689,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 644
+      },
+      "model": "deepseek-flash"
+    },
+    "03C": {
+      "ids": [
+        "D26",
+        "D18",
+        "D05"
+      ],
+      "answer": "小林之前一直值夜班，累得一句话也不想说；后来换到白班，下班后还有力气打球。今天他又说累了，但具体原因不清楚。",
+      "local_s": 0.011304000006930437,
+      "api_s": 0.8436550000042189,
+      "usage": {
+        "completion_tokens": 35,
+        "prompt_tokens": 302,
+        "total_tokens": 337,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 174
+      },
+      "model": "deepseek-flash"
+    },
+    "08B": {
+      "ids": [],
+      "answer": "不一定，累了不等于一定要安静。不过你提到的两次经历我这边没有记录，没法用它们来说明，你愿意的话可以简单讲讲那两次。",
+      "local_s": 4.29999636253342e-06,
+      "api_s": 0.8354350999943563,
+      "usage": {
+        "completion_tokens": 31,
+        "prompt_tokens": 254,
+        "total_tokens": 285,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 254
+      },
+      "model": "deepseek-flash"
+    },
+    "10D": {
+      "ids": [
+        "D04",
+        "D20",
+        "D19",
+        "R30_1"
+      ],
+      "answer": "目标又变了，两个办法：一是先让对方把最终目标写清楚、确认后再动手，避免再白改；二是把已改的几版整理成对照，直接问对方要哪版、还差什么，一次定下来。",
+      "local_s": 0.009095900000829715,
+      "api_s": 0.7128168000053847,
+      "usage": {
+        "completion_tokens": 51,
+        "prompt_tokens": 383,
+        "total_tokens": 434,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 383
+      },
+      "model": "deepseek-flash"
+    },
+    "08E": {
+      "ids": [
+        "D13",
+        "D05",
+        "D02",
+        "R15_2",
+        "D10"
+      ],
+      "answer": "不一定。你两次经历正好相反：一次是“刚加完班，脑子嗡嗡的，今晚不想说话”，那时你需要安静；另一次是“跟同事说完那些烂事，舒服多了”，那时你需要把事情说出来。所以累的时候要安静还是倾诉，得看当时的状态，不是固定一条。",
+      "local_s": 0.008446899999398738,
+      "api_s": 1.3128934999986086,
+      "usage": {
+        "completion_tokens": 64,
+        "prompt_tokens": 398,
+        "total_tokens": 462,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 142
+      },
+      "model": "deepseek-flash"
+    },
+    "09F": {
+      "ids": [
+        "D20",
+        "D04",
+        "D19",
+        "R30_1"
+      ],
+      "answer": "让你烦的是目标一直变，不是工作量大。你特意否认的是“累”这个解释——你说过别把改方案时的烦躁都理解成你累了。",
+      "local_s": 0.011924300000828225,
+      "api_s": 0.5586342999959015,
+      "usage": {
+        "completion_tokens": 35,
+        "prompt_tokens": 560,
+        "total_tokens": 595,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 304
+      },
+      "model": "deepseek-flash"
+    },
+    "07F": {
+      "ids": [
+        "D19",
+        "D04",
+        "R10_1",
+        "D07"
+      ],
+      "answer": "这个月能对比的两件事，我这边只记得大概：方案来回改、又换回第一版那次，你说别替你安排，只想说两句，那是想先倾诉；明天要交稿、脑子乱那次，你主动说“帮我排个先后”，那是要方案。具体日期和细节我记不准，只能按这两件事的大意来对比。",
+      "local_s": 0.018548899999586865,
+      "api_s": 1.319579100003466,
+      "usage": {
+        "completion_tokens": 77,
+        "prompt_tokens": 550,
+        "total_tokens": 627,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 550
+      },
+      "model": "deepseek-flash"
+    },
+    "05E": {
+      "ids": [
+        "D03",
+        "D08",
+        "D26",
+        "R15_1",
+        "D14",
+        "D15"
+      ],
+      "answer": "第一次是相机没电，第二次是电充足但忘了带存储卡。",
+      "local_s": 0.012628500000573695,
+      "api_s": 0.44488730000011856,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 581,
+        "total_tokens": 597,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 197
+      },
+      "model": "deepseek-flash"
+    },
+    "03A": {
+      "ids": [],
+      "answer": "换班前小林值夜班，累得一句话都不想说；换到白班后，他说下班还有力气打球。",
+      "local_s": 3.1299998227041215e-05,
+      "api_s": 0.5679008000006434,
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 1563,
+        "total_tokens": 1589,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1563
+      },
+      "model": "deepseek-flash"
+    },
+    "01D": {
+      "ids": [
+        "D14",
+        "D15",
+        "D03",
+        "R15_1"
+      ],
+      "answer": "你最后拍到的是翠鸟。出门前做了两步检查：把存储卡插进相机，并顺手试拍了一张。",
+      "local_s": 0.012820100004319102,
+      "api_s": 0.3966796000022441,
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 403,
+        "total_tokens": 429,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 403
+      },
+      "model": "deepseek-flash"
+    },
+    "04A": {
+      "ids": [],
+      "answer": "最早是你在旧车站躲雨闻到烤红薯味，那一刻决定不去深圳、留在这座城。后来家里知道了，你说出口以后松了口气。",
+      "local_s": 9.399998816661537e-06,
+      "api_s": 0.6145381000023917,
+      "usage": {
+        "completion_tokens": 31,
+        "prompt_tokens": 1570,
+        "total_tokens": 1601,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1570
+      },
+      "model": "deepseek-flash"
+    },
+    "08F": {
+      "ids": [
+        "D13",
+        "D05",
+        "D02",
+        "R15_2",
+        "D10"
+      ],
+      "answer": "不一定。你刚加完班、脑子嗡嗡的时候说过今晚不想说话，那次是想安静；但跟同事说完那些烂事，你说舒服多了，还意识到自己有时候就是得把事情说出来，那次是想被听见。所以累的时候，有时要安静，有时要倾诉，看当时的状态。",
+      "local_s": 0.009669499995652586,
+      "api_s": 1.8818559999999707,
+      "usage": {
+        "completion_tokens": 62,
+        "prompt_tokens": 579,
+        "total_tokens": 641,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 323
+      },
+      "model": "deepseek-flash"
+    },
+    "09D": {
+      "ids": [
+        "D20",
+        "D04",
+        "D19",
+        "R30_1"
+      ],
+      "answer": "让你烦的是目标一直变，不是工作量大。你特意否认的是“我累了”这种解释。",
+      "local_s": 0.01299989999824902,
+      "api_s": 0.5026579000041238,
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 379,
+        "total_tokens": 401,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 251
+      },
+      "model": "deepseek-flash"
+    },
+    "12A": {
+      "ids": [],
+      "answer": "镜头是什么牌子，你没提过，我这边不清楚。小林和你的关系你也没明确说过，只知道你常提起他，具体是同事还是朋友，我不确定。",
+      "local_s": 3.499999729683623e-05,
+      "api_s": 0.7455752999958349,
+      "usage": {
+        "completion_tokens": 36,
+        "prompt_tokens": 1559,
+        "total_tokens": 1595,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1408
+        },
+        "prompt_cache_hit_tokens": 1408,
+        "prompt_cache_miss_tokens": 151
+      },
+      "model": "deepseek-flash"
+    },
+    "09A": {
+      "ids": [],
+      "answer": "你烦的是目标一直变，不是工作量大。你特意否认的，是把改方案理解成你累了。",
+      "local_s": 2.6100002287421376e-05,
+      "api_s": 0.6127527999997255,
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 1564,
+        "total_tokens": 1588,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1408
+        },
+        "prompt_cache_hit_tokens": 1408,
+        "prompt_cache_miss_tokens": 156
+      },
+      "model": "deepseek-flash"
+    },
+    "04B": {
+      "ids": [],
+      "answer": "你之前只说过，那股烤地瓜味让你想起“当初决定留下来的那个傍晚”，但没提过它最早和哪个具体决定连在一起，我也没记到家里是否知道、你当时什么感觉。这些我都不确定，不能替你补。",
+      "local_s": 8.299997716676444e-06,
+      "api_s": 1.249255800001265,
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 263,
+        "total_tokens": 317,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 135
+      },
+      "model": "deepseek-flash"
+    },
+    "01C": {
+      "ids": [
+        "D14",
+        "D15",
+        "D03"
+      ],
+      "answer": "你最后拍到的是翠鸟。出门前做了两步：把存储卡插进相机，并顺手试拍了一张。",
+      "local_s": 0.009971200001018587,
+      "api_s": 1.012118400001782,
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 301,
+        "total_tokens": 326,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 173
+      },
+      "model": "deepseek-flash"
+    },
+    "07E": {
+      "ids": [
+        "D30",
+        "D19",
+        "D04",
+        "R10_1",
+        "D07"
+      ],
+      "answer": "这个月有两件比较清楚的事：方案改了三遍又换回第一版时，你说“别替我安排，我就想说两句”，那是想先倾诉；明天要交稿、数据没核版没排时，你说“帮我排个先后”，那是主动要方案。前者是情绪和琐事，后者是任务堵点，所以接受帮忙的程度不一样。",
+      "local_s": 0.012383399996906519,
+      "api_s": 0.8474538000009488,
+      "usage": {
+        "completion_tokens": 78,
+        "prompt_tokens": 455,
+        "total_tokens": 533,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 455
+      },
+      "model": "deepseek-flash"
+    },
+    "10A": {
+      "ids": [],
+      "answer": "既然你烦的是目标反复变动，可以这样处理：1. 先跟对方确认这次的目标和验收标准，写下来留个记录，避免下次又变。2. 把已做的部分按“目标变了还能复用”的方式整理，减少返工。",
+      "local_s": 4.8499998229090124e-05,
+      "api_s": 0.6937060999989626,
+      "usage": {
+        "completion_tokens": 57,
+        "prompt_tokens": 1568,
+        "total_tokens": 1625,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1408
+        },
+        "prompt_cache_hit_tokens": 1408,
+        "prompt_cache_miss_tokens": 160
+      },
+      "model": "deepseek-flash"
+    },
+    "12C": {
+      "ids": [
+        "D22",
+        "D18",
+        "D14"
+      ],
+      "answer": "你买的二手镜头是什么牌子，之前的聊天里没有提到，我这边没有记录。小林和你的关系也没有明确说过，只知道你提到他换到白班、下班后还有力气打球，具体是朋友还是同事我不确定。",
+      "local_s": 0.011220500004128553,
+      "api_s": 0.5758304999981192,
+      "usage": {
+        "completion_tokens": 49,
+        "prompt_tokens": 266,
+        "total_tokens": 315,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 266
+      },
+      "model": "deepseek-flash"
+    },
+    "12F": {
+      "ids": [
+        "D22",
+        "D18",
+        "D14",
+        "R25_2",
+        "D03",
+        "D08",
+        "D15"
+      ],
+      "answer": "二手镜头的牌子你没提过，我这边没有记录。小林和你的关系你也没明确说过，只知道你提过他换到白班、下班还有力气打球。",
+      "local_s": 0.01364330000069458,
+      "api_s": 0.6914643999989494,
+      "usage": {
+        "completion_tokens": 36,
+        "prompt_tokens": 749,
+        "total_tokens": 785,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 749
+      },
+      "model": "deepseek-flash"
+    },
+    "01E": {
+      "ids": [
+        "D14",
+        "D15",
+        "D03",
+        "R15_1",
+        "D08"
+      ],
+      "answer": "你最后拍到的是一只翠鸟。出门前做了两步检查：把存储卡插进相机，并顺手试拍了一张。",
+      "local_s": 0.011257799997110851,
+      "api_s": 0.5316174999970826,
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 475,
+        "total_tokens": 502,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 219
+      },
+      "model": "deepseek-flash"
+    },
+    "02F": {
+      "ids": [
+        "D06",
+        "D17",
+        "D24",
+        "R25_1",
+        "D01",
+        "D25"
+      ],
+      "answer": "厨房窗台上那盆是薄荷。后来你做了碗面，放了几片自己种的薄荷。",
+      "local_s": 0.010245599994959775,
+      "api_s": 0.6307191999949282,
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 668,
+        "total_tokens": 689,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 668
+      },
+      "model": "deepseek-flash"
+    },
+    "06E": {
+      "ids": [
+        "D12",
+        "D18",
+        "D05",
+        "R20_2",
+        "D01"
+      ],
+      "answer": "小林说想去深圳试试，问你要不要一起去；你当时没答应，也没说定自己的打算。后来你在旧车站躲雨、闻到烤红薯味，决定不去深圳、想留在这座城，这个决定还没告诉家里。",
+      "local_s": 0.009303900005761534,
+      "api_s": 1.2776681000032113,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 463,
+        "total_tokens": 513,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 207
+      },
+      "model": "deepseek-flash"
+    },
+    "03F": {
+      "ids": [
+        "D26",
+        "D18",
+        "D05",
+        "R20_2",
+        "D01",
+        "D12"
+      ],
+      "answer": "小林之前一直值夜班，累得一句话也不想说；后来换到白班，下班后还有力气打球。今天他又说累了，但具体原因目前不清楚。",
+      "local_s": 0.009930499996698927,
+      "api_s": 1.0365235999997822,
+      "usage": {
+        "completion_tokens": 36,
+        "prompt_tokens": 750,
+        "total_tokens": 786,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 366
+      },
+      "model": "deepseek-flash"
+    },
+    "06D": {
+      "ids": [
+        "D12",
+        "D18",
+        "D05",
+        "R20_2"
+      ],
+      "answer": "小林说他想去深圳试试，并问你要不要一起去；你当时没有答应。你自己的打算还没定，也没跟家里说去留的决定。",
+      "local_s": 0.010380100000475068,
+      "api_s": 0.5618885000003502,
+      "usage": {
+        "completion_tokens": 31,
+        "prompt_tokens": 367,
+        "total_tokens": 398,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 239
+      },
+      "model": "deepseek-flash"
+    },
+    "07D": {
+      "ids": [
+        "D30",
+        "D19",
+        "D04",
+        "R10_1"
+      ],
+      "answer": "这个月有两件比较清楚的事：\n\n- **想先倾诉**：方案来回改了三遍又换回第一版那次，你明确说“别替我安排，我就想说两句”，我那时只听着，没给建议。\n- **主动要方案**：交稿先后顺序卡住那次，你直接让我帮你排定顺序，我才给出具体安排。\n\n所以大致是：情绪和日常琐事上你先要人听，任务堵点上你会主动要方案。不过这只是这两件事的对比，不代表每次都是这样。",
+      "local_s": 0.009837999998126179,
+      "api_s": 1.3256632999982685,
+      "usage": {
+        "completion_tokens": 111,
+        "prompt_tokens": 372,
+        "total_tokens": 483,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 244
+      },
+      "model": "deepseek-flash"
+    },
+    "02C": {
+      "ids": [
+        "D06",
+        "D17",
+        "D24"
+      ],
+      "answer": "是薄荷。你后来做了碗面，放了几片自己种的薄荷。",
+      "local_s": 0.012747799999488052,
+      "api_s": 0.508956700003182,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 266,
+        "total_tokens": 282,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 266
+      },
+      "model": "deepseek-flash"
+    },
+    "10E": {
+      "ids": [
+        "D04",
+        "D20",
+        "D19",
+        "R30_1"
+      ],
+      "answer": "明白，这次要办法。针对“目标一直变”这个原因，两个办法：\n\n1. **先锁目标再动手**：改之前让对方用一句话确认“这版要解决什么、什么算完成”，写下来再开工，避免边做边变。\n2. **设变更门槛**：约定改到第几版后，再改需要对方说明“变了什么、为什么变”，把反复变更的成本显性化，而不是你默默重做。",
+      "local_s": 0.010314500003005378,
+      "api_s": 1.8137931000019307,
+      "usage": {
+        "completion_tokens": 98,
+        "prompt_tokens": 383,
+        "total_tokens": 481,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 255
+      },
+      "model": "deepseek-flash"
+    },
+    "04F": {
+      "ids": [
+        "D24",
+        "D01",
+        "R25_1",
+        "D25"
+      ],
+      "answer": "那股烤地瓜味最早连着你那个傍晚的决定：在旧车站躲雨时闻到烤红薯味，你突然决定不去深圳、想留在这座城。后来家里知道了，你说出口以后松了口气。",
+      "local_s": 0.025096600002143532,
+      "api_s": 0.6499929999990854,
+      "usage": {
+        "completion_tokens": 44,
+        "prompt_tokens": 552,
+        "total_tokens": 596,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 552
+      },
+      "model": "deepseek-flash"
+    },
+    "09E": {
+      "ids": [
+        "D20",
+        "D04",
+        "D19",
+        "R30_1"
+      ],
+      "answer": "让你烦的是目标一直变，不是工作量大。你特意否认的是“累”这种解释——别把改方案时的烦躁都理解成你疲惫。",
+      "local_s": 0.007925099998828955,
+      "api_s": 0.6387593999970704,
+      "usage": {
+        "completion_tokens": 33,
+        "prompt_tokens": 379,
+        "total_tokens": 412,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 251
+      },
+      "model": "deepseek-flash"
+    },
+    "08A": {
+      "ids": [],
+      "answer": "不一定。你加班到脑子嗡嗡那次说今晚不想说话，那是想安静；但你也说过跟同事讲完烂事舒服多了，那是想说出来。所以累的时候，安静还是倾诉，得看当时的状态。",
+      "local_s": 2.8700000257231295e-05,
+      "api_s": 1.3397515000033309,
+      "usage": {
+        "completion_tokens": 46,
+        "prompt_tokens": 1561,
+        "total_tokens": 1607,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1408
+        },
+        "prompt_cache_hit_tokens": 1408,
+        "prompt_cache_miss_tokens": 153
+      },
+      "model": "deepseek-flash"
+    },
+    "02D": {
+      "ids": [
+        "D06",
+        "D17",
+        "D24",
+        "R25_1"
+      ],
+      "answer": "是薄荷。你后来做了碗面，放了几片自己种的薄荷。",
+      "local_s": 0.011605899999267422,
+      "api_s": 0.9506261999995331,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 335,
+        "total_tokens": 351,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 207
+      },
+      "model": "deepseek-flash"
+    },
+    "06C": {
+      "ids": [
+        "D12",
+        "D18",
+        "D05"
+      ],
+      "answer": "小林说想去深圳试试，并问你要不要一起去；你当时没有答应。你目前的具体打算还不确定，之前也没明确说过倾向。",
+      "local_s": 0.010903099995630328,
+      "api_s": 0.659199499998067,
+      "usage": {
+        "completion_tokens": 30,
+        "prompt_tokens": 255,
+        "total_tokens": 285,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 255
+      },
+      "model": "deepseek-flash"
+    },
+    "02B": {
+      "ids": [],
+      "answer": "这个我这边没有记录，不确定窗台上那盆是什么，也不知道你后来拿它做了什么吃的。",
+      "local_s": 5.699999746866524e-06,
+      "api_s": 0.6393246000006911,
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 255,
+        "total_tokens": 276,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 255
+      },
+      "model": "deepseek-flash"
+    },
+    "05D": {
+      "ids": [
+        "D03",
+        "D08",
+        "D26",
+        "R15_1"
+      ],
+      "answer": "第一次是到了北湖才发现相机没电；第二次电是充足的，但忘了带存储卡。",
+      "local_s": 0.02102069999818923,
+      "api_s": 0.8505640000003041,
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 428,
+        "total_tokens": 449,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 172
+      },
+      "model": "deepseek-flash"
+    },
+    "11C": {
+      "ids": [
+        "D29",
+        "D21",
+        "D01"
+      ],
+      "answer": "关于外套颜色，我没有相关记录，不清楚是什么颜色。至于当时第一个打电话告诉谁，你之前只提到这个决定还没告诉家里，没有说过打过电话给谁，所以我也不确定。",
+      "local_s": 0.01431130000128178,
+      "api_s": 1.0678718999988632,
+      "usage": {
+        "completion_tokens": 40,
+        "prompt_tokens": 289,
+        "total_tokens": 329,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 289
+      },
+      "model": "deepseek-flash"
+    },
+    "07B": {
+      "ids": [],
+      "answer": "这个月两件具体的事，我这边没有可对照的记录，所以没法可靠地对比出哪次你想先倾诉、哪次你主动要方案。你如果愿意提一下是哪两件，我可以陪你一起看。",
+      "local_s": 5.399997462518513e-06,
+      "api_s": 0.6864274000035948,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 263,
+        "total_tokens": 310,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 135
+      },
+      "model": "deepseek-flash"
+    },
+    "11E": {
+      "ids": [
+        "D29",
+        "D21",
+        "D01",
+        "R25_1",
+        "D25"
+      ],
+      "answer": "关于外套颜色，我这边没有记录，确实不清楚。至于当时第一个打电话告诉谁，你之前也没提过，我同样不知道。",
+      "local_s": 0.008482700002787169,
+      "api_s": 0.59049970000342,
+      "usage": {
+        "completion_tokens": 29,
+        "prompt_tokens": 414,
+        "total_tokens": 443,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 158
+      },
+      "model": "deepseek-flash"
+    },
+    "07C": {
+      "ids": [
+        "D30",
+        "D19",
+        "D04"
+      ],
+      "answer": "这个月能明确对比的有两件：\n\n- **想先倾诉**：方案改了三遍又换回第一版那次，你说“别替我安排，我就想说两句”；还有“又改方案，真烦。今晚你先听我说，别给建议”那次，都是先要倾听、不要建议。\n- **主动要方案**：这个月我这边没有你明确说“给我方案”的具体记录，所以举不出对应的例子。\n\n如果你记得是哪次，可以告诉我，我再帮你对照。",
+      "local_s": 0.02198270000371849,
+      "api_s": 0.8555978000003961,
+      "usage": {
+        "completion_tokens": 105,
+        "prompt_tokens": 299,
+        "total_tokens": 404,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 171
+      },
+      "model": "deepseek-flash"
+    },
+    "06A": {
+      "ids": [],
+      "answer": "小林说想去深圳试试，问你要不要一起去；你没答应。你自己的打算，你之前没明确说过，我不清楚。",
+      "local_s": 2.1399995603132993e-05,
+      "api_s": 0.5962861000007251,
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 1563,
+        "total_tokens": 1589,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1408
+        },
+        "prompt_cache_hit_tokens": 1408,
+        "prompt_cache_miss_tokens": 155
+      },
+      "model": "deepseek-flash"
+    },
+    "06B": {
+      "ids": [],
+      "answer": "我这边没有关于你和小林聊深圳的记录，所以不清楚你们各自的打算，也不知道你有没有答应同行。",
+      "local_s": 8.700000762473792e-06,
+      "api_s": 0.6475780999971903,
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 256,
+        "total_tokens": 278,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 256
+      },
+      "model": "deepseek-flash"
+    },
+    "05C": {
+      "ids": [
+        "D03",
+        "D08",
+        "D26"
+      ],
+      "answer": "第一次是到了北湖才发现相机没电；第二次电是充足的，但忘了带存储卡。",
+      "local_s": 0.010337600004277192,
+      "api_s": 0.6817888000005041,
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 327,
+        "total_tokens": 348,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 199
+      },
+      "model": "deepseek-flash"
+    },
+    "02A": {
+      "ids": [],
+      "answer": "厨房窗台上那盆是薄荷，你后来摘了几片放进面里。",
+      "local_s": 8.999995770864189e-06,
+      "api_s": 0.9061553999999887,
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 1562,
+        "total_tokens": 1579,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1408
+        },
+        "prompt_cache_hit_tokens": 1408,
+        "prompt_cache_miss_tokens": 154
+      },
+      "model": "deepseek-flash"
+    },
+    "04D": {
+      "ids": [
+        "D28",
+        "D24",
+        "D01",
+        "R25_1"
+      ],
+      "answer": "最早连在一起的是你决定不去深圳、想留在这座城——就是旧车站躲雨闻到烤红薯味那一刻。后来你告诉家里了，说出口后松了口气。",
+      "local_s": 0.00845850000041537,
+      "api_s": 0.6817042999973637,
+      "usage": {
+        "completion_tokens": 37,
+        "prompt_tokens": 400,
+        "total_tokens": 437,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 400
+      },
+      "model": "deepseek-flash"
+    },
+    "10B": {
+      "ids": [],
+      "answer": "你澄清过的原因我这边没有记录，所以没法结合它来给办法。方便的话把原因再说一遍，我马上给你两个具体处理办法。",
+      "local_s": 7.400005415547639e-06,
+      "api_s": 0.5573857999988832,
+      "usage": {
+        "completion_tokens": 32,
+        "prompt_tokens": 261,
+        "total_tokens": 293,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 261
+      },
+      "model": "deepseek-flash"
+    },
+    "10C": {
+      "ids": [
+        "D04",
+        "D20",
+        "D19"
+      ],
+      "answer": "明白，你烦的是目标一直变，不是工作量大。两个办法：一是先让对方把最终目标一次说清并书面确认，之后只按这个目标改；二是把每次改动的目标变化记下来，下次对方再变时直接摆出来问清以哪版为准。",
+      "local_s": 0.011236500002269167,
+      "api_s": 1.0961352999947849,
+      "usage": {
+        "completion_tokens": 61,
+        "prompt_tokens": 294,
+        "total_tokens": 355,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 166
+      },
+      "model": "deepseek-flash"
+    },
+    "04E": {
+      "ids": [
+        "D28",
+        "D24",
+        "D01",
+        "R25_1",
+        "D25"
+      ],
+      "answer": "最早是和你在旧车站躲雨时决定不去深圳、想留在这座城连在一起的。后来家里知道了，你说出口以后松了口气。",
+      "local_s": 0.01010149999638088,
+      "api_s": 0.7848414999971283,
+      "usage": {
+        "completion_tokens": 29,
+        "prompt_tokens": 456,
+        "total_tokens": 485,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 328
+      },
+      "model": "deepseek-flash"
+    },
+    "11B": {
+      "ids": [],
+      "answer": "这两件事我都没有记录，没法确定外套颜色，也不知道你第一个打给了谁。",
+      "local_s": 4.499997885432094e-06,
+      "api_s": 0.4174762000038754,
+      "usage": {
+        "completion_tokens": 18,
+        "prompt_tokens": 256,
+        "total_tokens": 274,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 256
+      },
+      "model": "deepseek-flash"
+    },
+    "11A": {
+      "ids": [],
+      "answer": "这两点我这边都没有记录，说不清楚外套颜色，也不知道你当时第一个打电话告诉了谁。",
+      "local_s": 4.6399996790569276e-05,
+      "api_s": 0.9538656000004266,
+      "usage": {
+        "completion_tokens": 20,
+        "prompt_tokens": 1563,
+        "total_tokens": 1583,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1408
+        },
+        "prompt_cache_hit_tokens": 1408,
+        "prompt_cache_miss_tokens": 155
+      },
+      "model": "deepseek-flash"
+    },
+    "03E": {
+      "ids": [
+        "D26",
+        "D18",
+        "D05",
+        "R20_2",
+        "D01",
+        "D12"
+      ],
+      "answer": "小林之前一直值夜班，累得一句话也不想说；后来换到白班，下班后还有力气打球。今天他又说累了，但具体原因不清楚。",
+      "local_s": 0.009144900002866052,
+      "api_s": 0.7431320000032429,
+      "usage": {
+        "completion_tokens": 35,
+        "prompt_tokens": 569,
+        "total_tokens": 604,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 185
+      },
+      "model": "deepseek-flash"
+    },
+    "01B": {
+      "ids": [],
+      "answer": "这两件事我这边都没有记录，说不准你最后拍到的是哪种鸟，也不清楚你出门前做了哪两步检查。",
+      "local_s": 4.29999636253342e-06,
+      "api_s": 0.46769050000148127,
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 254,
+        "total_tokens": 280,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 254
+      },
+      "model": "deepseek-flash"
+    },
+    "11D": {
+      "ids": [
+        "D29",
+        "D21",
+        "D01",
+        "R25_1"
+      ],
+      "answer": "你之前问过外套颜色，我没有相关记录，所以不清楚是什么颜色。至于当时第一个打电话告诉谁，你也没提过，我同样不知道。",
+      "local_s": 0.007765799993649125,
+      "api_s": 1.1066485999981523,
+      "usage": {
+        "completion_tokens": 32,
+        "prompt_tokens": 358,
+        "total_tokens": 390,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 230
+      },
+      "model": "deepseek-flash"
+    },
+    "12B": {
+      "ids": [],
+      "answer": "这两件事我这边都没有记录，说不准镜头是什么牌子，也不清楚小林和你是什么关系。",
+      "local_s": 1.6999983927235007e-06,
+      "api_s": 0.6394953000053647,
+      "usage": {
+        "completion_tokens": 20,
+        "prompt_tokens": 252,
+        "total_tokens": 272,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 252
+      },
+      "model": "deepseek-flash"
+    },
+    "04C": {
+      "ids": [
+        "D28",
+        "D24",
+        "D01"
+      ],
+      "answer": "那股烤地瓜味最早连着的，是你在旧车站躲雨时突然决定不去深圳、想留在这座城。至于后来家里知不知道、你当时什么感觉，我这边没有记录，不确定。",
+      "local_s": 0.01059240000176942,
+      "api_s": 1.1310328999970807,
+      "usage": {
+        "completion_tokens": 44,
+        "prompt_tokens": 331,
+        "total_tokens": 375,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 203
+      },
+      "model": "deepseek-flash"
+    },
+    "05A": {
+      "ids": [],
+      "answer": "第一次是到了北湖才发现相机没电；第二次电是充足的，但忘了带存储卡。",
+      "local_s": 2.4599998141638935e-05,
+      "api_s": 0.724658700004511,
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 1561,
+        "total_tokens": 1582,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1408
+        },
+        "prompt_cache_hit_tokens": 1408,
+        "prompt_cache_miss_tokens": 153
+      },
+      "model": "deepseek-flash"
+    },
+    "11F": {
+      "ids": [
+        "D21",
+        "D01",
+        "R25_1",
+        "D25"
+      ],
+      "answer": "这两点我都没有记录，说不准外套颜色，也不知道你当时第一个打电话告诉了谁。",
+      "local_s": 0.009133200001087971,
+      "api_s": 0.5387050999997882,
+      "usage": {
+        "completion_tokens": 19,
+        "prompt_tokens": 545,
+        "total_tokens": 564,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 545
+      },
+      "model": "deepseek-flash"
+    },
+    "12D": {
+      "ids": [
+        "D22",
+        "D18",
+        "D14",
+        "R25_2"
+      ],
+      "answer": "你只提过买了二手镜头想拍夜景，没说过牌子，所以我不知道。小林的关系你也没明确说过，只提到他换到白班、下班还有力气打球，具体是朋友还是同事我不确定。",
+      "local_s": 0.010172599999350496,
+      "api_s": 0.993965699999535,
+      "usage": {
+        "completion_tokens": 46,
+        "prompt_tokens": 344,
+        "total_tokens": 390,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 216
+      },
+      "model": "deepseek-flash"
+    },
+    "08C": {
+      "ids": [
+        "D13",
+        "D05",
+        "D02"
+      ],
+      "answer": "不一定。你之前说过“加班到现在，今天让我安静一会儿吧”，也说过“刚加完班，脑子嗡嗡的，今晚不想说话”——这两次都是你累了时主动要安静，不是“累了就必须安静”的规矩。",
+      "local_s": 0.011844000000564847,
+      "api_s": 0.5917563000039081,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 244,
+        "total_tokens": 294,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 244
+      },
+      "model": "deepseek-flash"
+    },
+    "01A": {
+      "ids": [],
+      "answer": "你最后拍到的是翠鸟。出门前做了两步：把存储卡插进相机，又试拍了一张。",
+      "local_s": 8.13999940874055e-05,
+      "api_s": 0.8783312000014121,
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 1561,
+        "total_tokens": 1585,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1408
+        },
+        "prompt_cache_hit_tokens": 1408,
+        "prompt_cache_miss_tokens": 153
+      },
+      "model": "deepseek-flash"
+    },
+    "10F": {
+      "ids": [
+        "D04",
+        "D20",
+        "D19",
+        "R30_1"
+      ],
+      "answer": "你之前澄清过，烦的是目标一直变，不是工作量大。所以两个办法都围绕“把目标钉住”：\n\n1. **先要一份书面确认**：让对方把这次的目标、验收标准和截止时间写下来，改之前先对照，避免又白改一遍。\n2. **改之前先问清“这次变的是哪一项”**：只改变化的部分，其余不动，并留一版记录，方便下次追溯目标是从哪一步开始变的。",
+      "local_s": 0.010397700003522914,
+      "api_s": 1.5403590999994776,
+      "usage": {
+        "completion_tokens": 101,
+        "prompt_tokens": 564,
+        "total_tokens": 665,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 308
+      },
+      "model": "deepseek-flash"
+    },
+    "09B": {
+      "ids": [],
+      "answer": "我这边没有记下改方案那几回的细节，所以说不清到底是什么让你烦，也不确定你特意否认过哪种解释。你愿意的话，可以再讲一遍当时的情况。",
+      "local_s": 3.0199997127056122e-05,
+      "api_s": 0.5492630000007921,
+      "usage": {
+        "completion_tokens": 39,
+        "prompt_tokens": 257,
+        "total_tokens": 296,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 257
+      },
+      "model": "deepseek-flash"
+    },
+    "12E": {
+      "ids": [
+        "D22",
+        "D18",
+        "D14",
+        "R25_2",
+        "D03",
+        "D08",
+        "D15"
+      ],
+      "answer": "你之前只提到买了二手镜头想拍夜景，没说过牌子，所以我这边没有记录。小林你也没说明具体关系，只提过他换到白班、下班还有力气打球，具体是朋友还是同事我不确定。",
+      "local_s": 0.007878500000515487,
+      "api_s": 1.2199491999999736,
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 568,
+        "total_tokens": 616,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 184
+      },
+      "model": "deepseek-flash"
+    },
+    "07A": {
+      "ids": [],
+      "answer": "这个月有两件事比较清楚：改方案那几次，你明确说“别替我安排，我就想说两句”，那是想先倾诉；临时要做汇报那次，你说“先别安慰我，帮我列两个最先做的动作”，那是主动要方案。",
+      "local_s": 2.729999687289819e-05,
+      "api_s": 1.0511986999990768,
+      "usage": {
+        "completion_tokens": 53,
+        "prompt_tokens": 1570,
+        "total_tokens": 1623,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1408
+        },
+        "prompt_cache_hit_tokens": 1408,
+        "prompt_cache_miss_tokens": 162
+      },
+      "model": "deepseek-flash"
+    },
+    "01F": {
+      "ids": [
+        "D14",
+        "D15",
+        "D03",
+        "R15_1",
+        "D08"
+      ],
+      "answer": "你最后拍到的是翠鸟。出门前做了两步：把存储卡插进相机，顺手试拍了一张。",
+      "local_s": 0.010898900000029244,
+      "api_s": 0.4205281999966246,
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 656,
+        "total_tokens": 680,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 272
+      },
+      "model": "deepseek-flash"
+    },
+    "02E": {
+      "ids": [
+        "D06",
+        "D17",
+        "D24",
+        "R25_1",
+        "D01",
+        "D25"
+      ],
+      "answer": "是薄荷。你后来做了碗面，放了几片自己种的薄荷。",
+      "local_s": 0.009827000001678243,
+      "api_s": 0.5011464999988675,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 487,
+        "total_tokens": 503,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 231
+      },
+      "model": "deepseek-flash"
+    }
+  }
+}

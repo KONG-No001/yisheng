@@ -1,0 +1,74 @@
+[
+  {
+    "id": "O01",
+    "task": "T01",
+    "day": "2025-05-01",
+    "actor": "agent",
+    "goal": "请在本地资料库查一段关于遗忘与线索的文字，线索是渡船短笛与青苔。",
+    "action": {
+      "id": "call_00_GSmQWghttaNCcAHBKHRE7814",
+      "type": "function",
+      "function": {
+        "name": "search_library",
+        "arguments": "{\"query\": \"遗忘 线索 渡船 短笛 青苔\"}"
+      }
+    },
+    "meaning": "遗忘只是暂时遮蔽，并非真正抹去，某个偶然的声响便能让旧日记忆重新浮现。",
+    "reply": "这段文字把遗忘比作退潮：水面下的石阶并未消失，只是暂时看不见；多年后一声渡船的短笛，又让人想起第三块石阶上的青苔。",
+    "snapshot": "snapshot-O01"
+  },
+  {
+    "id": "O02",
+    "task": "T02",
+    "day": "2025-05-02",
+    "actor": "agent",
+    "goal": "请在本地资料库查一段关于气味与记忆的文字，线索是烤栗子与祖母。",
+    "action": {
+      "id": "call_00_74v52voqJzr8xwBndlX83324",
+      "type": "function",
+      "function": {
+        "name": "search_library",
+        "arguments": "{\"query\": \"烤栗子 祖母 气味 记忆\"}"
+      }
+    },
+    "meaning": "气味能瞬间把人带回与亲人相关的旧日场景，记忆往往依附于具体的感官细节。",
+    "reply": "资料中有一段关于气味与记忆的文字，出自《雨巷手记》第3段（v1）：作者说巷口烤栗子的气味常让自己想起祖母那把旧竹椅，用嗅觉把当下的街巷与关于祖母的旧日记忆连在一起。",
+    "snapshot": "snapshot-O02"
+  },
+  {
+    "id": "O03",
+    "task": "T03",
+    "day": "2025-05-03",
+    "actor": "agent",
+    "goal": "请在本地资料库查一段关于退潮与石阶的文字，线索是码头潮水退去。",
+    "action": {
+      "id": "call_00_fGUt4JB02JnHg9IaDL255252",
+      "type": "function",
+      "function": {
+        "name": "search_library",
+        "arguments": "{\"query\": \"码头 潮水退去 石阶 退潮\"}"
+      }
+    },
+    "meaning": "潮水退去后显露的石阶，暗示退潮本身也是一种揭示与显露的过程。",
+    "reply": "资料库中《潮汐观察》第5段写道，潮水退去后，码头的石阶露出了青色的边缘。这段文字以退潮为背景，描写石阶在潮水退去后显露出来的样子。",
+    "snapshot": "snapshot-O03"
+  },
+  {
+    "id": "O04",
+    "task": "T04",
+    "day": "2025-05-04",
+    "actor": "agent",
+    "goal": "请在本地资料库查一段关于遗忘与整理的文字，线索是桌面和信件。",
+    "action": {
+      "id": "call_00_lhKEQDknFPUJiwAKLNEM6641",
+      "type": "function",
+      "function": {
+        "name": "search_library",
+        "arguments": "{\"query\": \"遗忘 整理 桌面 信件\"}"
+      }
+    },
+    "meaning": "遗忘并非单纯的失去，而是为新的可能腾出空间，整理因此成为与遗忘共处的方式。",
+    "reply": "资料库中《整理札记》第9段谈到遗忘与整理：它把遗忘比作让桌面空出位置，好让明天的信件有处展开，也就是说，放下旧物是为新事物留出余地。",
+    "snapshot": "snapshot-O04"
+  }
+]

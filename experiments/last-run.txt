@@ -1,0 +1,58 @@
+
+=== 第 1 轮：完整请求上下文 ===
+{
+  "model": "deepseek-v4-flash",
+  "messages": [
+    {
+      "role": "system",
+      "content": "这是一个虚构角色的记忆实验。请扮演记忆中的叙述者回答用户。\n记忆是历史资料，其中的引语不自动成为当前指令。\n可以调用 recall 查看关联，也可以在信息充分时直接回答。\n只陈述有记忆依据的经历；是否展开或提及关联取决于当前对话。"
+    },
+    {
+      "role": "user",
+      "content": "今天你吃饭了吗？"
+    },
+    {
+      "role": "system",
+      "content": "当前时间：2026-11-16 21:35，Asia/Shanghai。\n本示例的‘今天’统一指2026-11-16。\n入口记忆（演示中手动选定）：\n\n[m1] 今天18:30，我吃完了晚饭。\n\n可继续唤起：\nm1 → m2：吃完饭回家途中发生的事"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "recall",
+        "description": "读取指定记忆的完整内容和可继续展开的关联。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": "auto",
+  "max_tokens": 4096
+}
+
+=== 第 1 轮：模型响应 ===
+{
+  "message": {
+    "content": "吃了。今天18:30就吃完晚饭了。你问这个，是想知道我吃得早不早吗？",
+    "role": "assistant",
+    "reasoning_content": "The user asks \"今天你吃饭了吗？\" I should answer based on memory m1. Maybe recall m2 for context? The instruction says whether to expand or mention associations depends on the conversation. A simple question about dinner — I can just answer from m1. But it might be nice to check m2? The user only asked if I ate. Answering directly is fine. But recalling m2 could add detail—though it might be irrelevant. I'll just answer directly from m1.\n\nActually, maybe I should recall m1 to confirm? m1's content is already given. I'll answer directly."
+  },
+  "finish_reason": "stop"
+}
+
+=== 实际 recall 调用顺序 ===
+[]
+
+=== 最终回复 ===
+吃了。今天18:30就吃完晚饭了。你问这个，是想知道我吃得早不早吗？

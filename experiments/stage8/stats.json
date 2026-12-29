@@ -1,0 +1,42 @@
+{
+ "turns": 1000,
+ "days": 365,
+ "last": "2025-12-31",
+ "calls": 1057,
+ "input": 7775631,
+ "output": 93705,
+ "elapsed_s": 858.3,
+ "operations": {
+  "事件": 1075,
+  "替代": 80,
+  "被替代": 80,
+  "沉睡": 404,
+  "归纳": 50
+ },
+ "status": {
+  "cold": 379,
+  "superseded": 80,
+  "active": 666
+ },
+ "nodes": 1125,
+ "edges": 298,
+ "work": {
+  "done": 3,
+  "paused": 82,
+  "active": 132
+ },
+ "tool_data": {
+  "T": 217,
+  "O": 4,
+  "C": 3
+ },
+ "rejected": {
+  "m": 7,
+  "replace": 2,
+  "idea": 74,
+  "task": 1,
+  "sleep": 15
+ },
+ "vectors": 2304000,
+ "empty": 6
+}

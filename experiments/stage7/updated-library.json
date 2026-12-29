@@ -1,0 +1,42 @@
+[
+  {
+    "source": {
+      "title": "渡口笔记",
+      "path": "library/ferry.md",
+      "paragraph": 7,
+      "version": "v2"
+    },
+    "subject": "遗忘与线索",
+    "quote": "遗忘像一条改道的河。多年后，渡船上的一声长笛，让人想起岸边那棵柳树。"
+  },
+  {
+    "source": {
+      "title": "雨巷手记",
+      "path": "library/alley.md",
+      "paragraph": 3,
+      "version": "v2"
+    },
+    "subject": "气味与记忆",
+    "quote": "巷口的桂花糕，让我想起舅舅家的蓝色铁门。"
+  },
+  {
+    "source": {
+      "title": "潮汐观察",
+      "path": "library/tide.md",
+      "paragraph": 5,
+      "version": "v1"
+    },
+    "subject": "退潮与石阶",
+    "quote": "潮水退去后，码头的石阶露出了青色的边缘。"
+  },
+  {
+    "source": {
+      "title": "整理札记",
+      "path": "library/desk.md",
+      "paragraph": 9,
+      "version": "v1"
+    },
+    "subject": "遗忘与整理",
+    "quote": "遗忘让桌面腾出空位，明天的信件才有地方展开。"
+  }
+]

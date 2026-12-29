@@ -1,0 +1,314 @@
+[
+ {
+  "old": "M45",
+  "new": "M50",
+  "before": "小林2月排班表显示现在上晚班",
+  "after": "小林2月排班表显示现在上早班",
+  "cross": true,
+  "source": 39
+ },
+ {
+  "old": "M46",
+  "new": "M51",
+  "before": "小林2月排班表显示现在上晚班",
+  "after": "小林2月排班表显示现在上早班",
+  "cross": true,
+  "source": 39
+ },
+ {
+  "old": "M47",
+  "new": "M52",
+  "before": "小林2月排班表显示现在上晚班",
+  "after": "小林2月排班表显示现在上早班",
+  "cross": true,
+  "source": 39
+ },
+ {
+  "old": "M53",
+  "new": "M134",
+  "before": "小林2月排班更新为早班",
+  "after": "小林3月排班更新为早班",
+  "cross": true,
+  "source": 116
+ },
+ {
+  "old": "M135",
+  "new": "M138",
+  "before": "小林3月排班表显示现在上早班",
+  "after": "小林3月排班表显示现在上晚班",
+  "cross": true,
+  "source": 119
+ },
+ {
+  "old": "M139",
+  "new": "M233",
+  "before": "小林3月排班表显示现在上晚班",
+  "after": "小林4月排班表显示现在上晚班",
+  "cross": true,
+  "source": 208
+ },
+ {
+  "old": "M138",
+  "new": "M234",
+  "before": "小林3月排班表显示现在上晚班",
+  "after": "小林4月排班表显示现在上晚班",
+  "cross": true,
+  "source": 208
+ },
+ {
+  "old": "M233",
+  "new": "M238",
+  "before": "小林4月排班表显示现在上晚班",
+  "after": "小琳4月排班表显示现在上早班",
+  "cross": true,
+  "source": 211
+ },
+ {
+  "old": "M234",
+  "new": "M239",
+  "before": "小林4月排班表显示现在上晚班",
+  "after": "小琳4月排班表显示现在上早班",
+  "cross": true,
+  "source": 211
+ },
+ {
+  "old": "M235",
+  "new": "M240",
+  "before": "小林4月排班表显示现在上晚班",
+  "after": "小琳4月排班表显示现在上早班",
+  "cross": true,
+  "source": 211
+ },
+ {
+  "old": "M239",
+  "new": "M325",
+  "before": "小琳4月排班表显示现在上早班",
+  "after": "小林5月排班表显示现在上早班",
+  "cross": true,
+  "source": 292
+ },
+ {
+  "old": "M238",
+  "new": "M329",
+  "before": "小琳4月排班表显示现在上早班",
+  "after": "小琳5月排班表显示现在上晚班",
+  "cross": false,
+  "source": 295
+ },
+ {
+  "old": "M240",
+  "new": "M330",
+  "before": "小琳4月排班表显示现在上早班",
+  "after": "小琳5月排班表显示现在上晚班",
+  "cross": false,
+  "source": 295
+ },
+ {
+  "old": "M325",
+  "new": "M419",
+  "before": "小林5月排班表显示现在上早班",
+  "after": "小林6月排班表显示现在上晚班",
+  "cross": false,
+  "source": 381
+ },
+ {
+  "old": "M329",
+  "new": "M423",
+  "before": "小琳5月排班表显示现在上晚班",
+  "after": "小琳6月排班表显示现在上早班",
+  "cross": false,
+  "source": 384
+ },
+ {
+  "old": "M330",
+  "new": "M424",
+  "before": "小琳5月排班表显示现在上晚班",
+  "after": "小琳6月排班表显示现在上早班",
+  "cross": false,
+  "source": 384
+ },
+ {
+  "old": "M331",
+  "new": "M425",
+  "before": "小琳5月排班表显示现在上晚班",
+  "after": "小琳6月排班表显示现在上早班",
+  "cross": false,
+  "source": 384
+ },
+ {
+  "old": "M419",
+  "new": "M517",
+  "before": "小林6月排班表显示现在上晚班",
+  "after": "小林7月排班表显示现在上早班",
+  "cross": false,
+  "source": 471
+ },
+ {
+  "old": "M420",
+  "new": "M518",
+  "before": "小林6月排班表显示现在上晚班",
+  "after": "小林7月排班表显示现在上早班",
+  "cross": false,
+  "source": 471
+ },
+ {
+  "old": "M423",
+  "new": "M522",
+  "before": "小琳6月排班表显示现在上早班",
+  "after": "小琳7月排班表显示现在上晚班",
+  "cross": false,
+  "source": 474
+ },
+ {
+  "old": "M424",
+  "new": "M523",
+  "before": "小琳6月排班表显示现在上早班",
+  "after": "小琳7月排班表显示现在上晚班",
+  "cross": false,
+  "source": 474
+ },
+ {
+  "old": "M425",
+  "new": "M524",
+  "before": "小琳6月排班表显示现在上早班",
+  "after": "小琳7月排班表显示现在上晚班",
+  "cross": false,
+  "source": 474
+ },
+ {
+  "old": "M426",
+  "new": "M525",
+  "before": "小琳6月排班表显示现在上早班",
+  "after": "小琳7月排班表显示现在上晚班",
+  "cross": false,
+  "source": 474
+ },
+ {
+  "old": "M517",
+  "new": "M616",
+  "before": "小林7月排班表显示现在上早班",
+  "after": "小林8月排班表显示现在上晚班",
+  "cross": false,
+  "source": 559
+ },
+ {
+  "old": "M522",
+  "new": "M620",
+  "before": "小琳7月排班表显示现在上晚班",
+  "after": "小琳8月排班表显示现在上早班",
+  "cross": false,
+  "source": 562
+ },
+ {
+  "old": "M523",
+  "new": "M621",
+  "before": "小琳7月排班表显示现在上晚班",
+  "after": "小琳8月排班表显示现在上早班",
+  "cross": false,
+  "source": 562
+ },
+ {
+  "old": "M524",
+  "new": "M622",
+  "before": "小琳7月排班表显示现在上晚班",
+  "after": "小琳8月排班表显示现在上早班",
+  "cross": false,
+  "source": 562
+ },
+ {
+  "old": "M616",
+  "new": "M719",
+  "before": "小林8月排班表显示现在上晚班",
+  "after": "小林9月排班表显示现在上早班",
+  "cross": false,
+  "source": 652
+ },
+ {
+  "old": "M620",
+  "new": "M723",
+  "before": "小琳8月排班表显示现在上早班",
+  "after": "小琳9月排班表显示现在上晚班",
+  "cross": false,
+  "source": 655
+ },
+ {
+  "old": "M621",
+  "new": "M724",
+  "before": "小琳8月排班表显示现在上早班",
+  "after": "小琳9月排班表显示现在上晚班",
+  "cross": false,
+  "source": 655
+ },
+ {
+  "old": "M622",
+  "new": "M725",
+  "before": "小琳8月排班表显示现在上早班",
+  "after": "小琳9月排班表显示现在上晚班",
+  "cross": false,
+  "source": 655
+ },
+ {
+  "old": "M719",
+  "new": "M814",
+  "before": "小林9月排班表显示现在上早班",
+  "after": "小林10月排班表显示现在上晚班",
+  "cross": false,
+  "source": 738
+ },
+ {
+  "old": "M720",
+  "new": "M815",
+  "before": "小林9月排班表显示现在上早班",
+  "after": "小林10月排班表显示现在上晚班",
+  "cross": false,
+  "source": 738
+ },
+ {
+  "old": "M623",
+  "new": "M823",
+  "before": "小琳8月排班表显示现在上早班",
+  "after": "小琳10月排班表显示现在上早班",
+  "cross": false,
+  "source": 741
+ },
+ {
+  "old": "M814",
+  "new": "M919",
+  "before": "小林10月排班表显示现在上晚班",
+  "after": "小林11月排班表显示现在上早班",
+  "cross": false,
+  "source": 827
+ },
+ {
+  "old": "M815",
+  "new": "M920",
+  "before": "小林10月排班表显示现在上晚班",
+  "after": "小林11月排班表显示现在上早班",
+  "cross": false,
+  "source": 827
+ },
+ {
+  "old": "M816",
+  "new": "M921",
+  "before": "小林10月排班表显示现在上晚班",
+  "after": "小林11月排班表显示现在上早班",
+  "cross": false,
+  "source": 827
+ },
+ {
+  "old": "M919",
+  "new": "M1021",
+  "before": "小林11月排班表显示现在上早班",
+  "after": "小林12月排班表显示现在上晚班",
+  "cross": false,
+  "source": 913
+ },
+ {
+  "old": "M1022",
+  "new": "M1025",
+  "before": "小林12月排班表显示现在上晚班",
+  "after": "小琳12月排班表显示现在上早班",
+  "cross": true,
+  "source": 916
+ }
+]

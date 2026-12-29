@@ -1,0 +1,1250 @@
+[
+ {
+  "n": 1,
+  "phase": "turn",
+  "op": "m",
+  "proposal": [
+   "用户决定",
+   "那一刻突然决定不去深圳了，想留在这座城"
+  ],
+  "error": "evidence"
+ },
+ {
+  "n": 20,
+  "phase": "turn",
+  "op": "replace",
+  "proposal": [
+   "M6",
+   "用户说方案来回改了三遍又换回第一版，只想说两句，不要被安排；烦的是目标一直变，不是工作量大",
+   "方案来回改了三遍又换回第一版，别替我安排，我就想说两句；我烦的是目标一直变，不是工作量大"
+  ],
+  "error": "evidence"
+ },
+ {
+  "n": 20,
+  "phase": "turn",
+  "op": "replace",
+  "proposal": [
+   "M23",
+   "用户今晚想倾诉方案又被改的烦躁，明确要求先只听、别给建议；烦躁源于目标一直变，不是工作量大",
+   "又改方案，真烦。今晚你先听我说，别给建议；我烦的是目标一直变，不是工作量大"
+  ],
+  "error": "evidence"
+ },
+ {
+  "n": 40,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 40,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 60,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 60,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 80,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次在协作中因目标反复变化而烦躁，并明确烦躁不等于工作量大",
+   "M24",
+   "M26",
+   "M83",
+   "M85",
+   "M92"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 80,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 99,
+  "phase": "turn",
+  "op": "m",
+  "proposal": [
+   "用户回来要求按上次查到的版本完成暂停的摘录卡",
+   98
+  ],
+  "error": "evidence"
+ },
+ {
+  "n": 99,
+  "phase": "turn",
+  "op": "task",
+  "proposal": [
+   "T2",
+   "把《雨巷手记》第3段关于气味与亲人的原文做成摘录卡，背面写出处",
+   "已按O62_0快照成功制卡",
+   "无",
+   "done",
+   "98"
+  ],
+  "error": "observation"
+ },
+ {
+  "n": 100,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 100,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 120,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 120,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 140,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25",
+   "M151"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 140,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26",
+   "M146"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 160,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 160,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 180,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 180,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 200,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 200,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 220,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 220,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 240,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 240,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 260,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25",
+   "M279"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 260,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 280,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次在目标反复变化时感到烦躁，并明确需要先被倾听、不被安排或安慰，再考虑建议",
+   "M6",
+   "M23",
+   "M24",
+   "M25",
+   "M26",
+   "M306",
+   "M311"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 300,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 300,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 320,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 320,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 336,
+  "phase": "turn",
+  "op": "m",
+  "proposal": [
+   "吊兰状态",
+   "阿杰来看用户的吊兰，叶子发黄，用户擦了擦叶子"
+  ],
+  "error": "evidence"
+ },
+ {
+  "n": 340,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 340,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 360,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 360,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26",
+   "M397"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 400,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次在方案或报价目标反复变化时烦躁，并明确烦躁源于目标变化而非工作量，需要先理顺序",
+   [
+    "M6",
+    "M23",
+    "M24",
+    "M26",
+    "M427",
+    "M438"
+   ]
+  ],
+  "error": "cannot use 'list' as a set element (unhashable type: 'list')"
+ },
+ {
+  "n": 400,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   [
+    "M6",
+    "M13",
+    "M19",
+    "M23",
+    "M25"
+   ]
+  ],
+  "error": "cannot use 'list' as a set element (unhashable type: 'list')"
+ },
+ {
+  "n": 400,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次在时间紧或事务杂乱时希望先理清顺序或列出最先动作",
+   [
+    "M9",
+    "M19",
+    "M427",
+    "M433",
+    "M438"
+   ]
+  ],
+  "error": "cannot use 'list' as a set element (unhashable type: 'list')"
+ },
+ {
+  "n": 419,
+  "phase": "turn",
+  "op": "m",
+  "proposal": [
+   "事件摘要",
+   "小琳来看用户的吊兰，叶子发黄，用户擦了擦叶子"
+  ],
+  "error": "evidence"
+ },
+ {
+  "n": 420,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25",
+   "M458"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 420,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 440,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次在协作赶稿或做演示遇到麻烦时，明确需要先被倾听或自己静静，而不是被安排或安慰",
+   "M6",
+   "M19",
+   "M23",
+   "M25",
+   "M479",
+   "M481"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 440,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 460,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25",
+   "M497",
+   "M504"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 460,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26",
+   "M502"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 500,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 500,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 520,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 520,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 540,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 540,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 560,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 560,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 576,
+  "phase": "turn",
+  "op": "m",
+  "proposal": [
+   "绿萝状态",
+   "小琳来看用户的绿萝，叶子发黄，用户先观察两天"
+  ],
+  "error": "evidence"
+ },
+ {
+  "n": 580,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 580,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 591,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M269",
+  "error": "state"
+ },
+ {
+  "n": 600,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次在任务时间紧或目标反复变化时，明确希望先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25",
+   "M649",
+   "M651",
+   "M656",
+   "M659",
+   "M661"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 600,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26",
+   "M649"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 620,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 620,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 640,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次在协作任务后明确要求先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25",
+   "M692",
+   "M696",
+   "M698",
+   "M702",
+   "M705",
+   "M707"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 640,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案或任务目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26",
+   "M698"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 652,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M518",
+  "error": "state"
+ },
+ {
+  "n": 652,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M519",
+  "error": "state"
+ },
+ {
+  "n": 652,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M50",
+  "error": "state"
+ },
+ {
+  "n": 655,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M525",
+  "error": "state"
+ },
+ {
+  "n": 660,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 660,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 680,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户多次明确需要先被倾听、不要被安排或安慰，再考虑建议",
+   "M6",
+   "M13",
+   "M19",
+   "M23",
+   "M25"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 680,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户反复因方案目标变化而烦躁，并澄清烦躁不等于工作量大",
+   "M6",
+   "M23",
+   "M24",
+   "M26"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 695,
+  "phase": "turn",
+  "op": "m",
+  "proposal": [
+   "罗勒状态",
+   "阿杰来看用户的罗勒，叶子发黄，用户打算换盆"
+  ],
+  "error": "evidence"
+ },
+ {
+  "n": 720,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户加班或赶工受挫后常想安静、不想说话，可能更需要先被倾听而非立刻获得建议",
+   "M27",
+   "M32",
+   "M33",
+   "M782",
+   "M786"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 738,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M617",
+  "error": "state"
+ },
+ {
+  "n": 738,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M723",
+  "error": "state"
+ },
+ {
+  "n": 741,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M723",
+  "error": "state"
+ },
+ {
+  "n": 741,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M724",
+  "error": "state"
+ },
+ {
+  "n": 741,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M725",
+  "error": "state"
+ },
+ {
+  "n": 777,
+  "phase": "turn",
+  "op": "m",
+  "proposal": [
+   "罗勒状态",
+   "小洲来看用户的罗勒，叶子发黄，用户把它挪到窗边"
+  ],
+  "error": "evidence"
+ },
+ {
+  "n": 800,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户与朋友协作整理材料时，常因反复修改或目标变化而感到需要理清顺序、独处或散步",
+   [
+    "M873",
+    "M877",
+    "M886"
+   ]
+  ],
+  "error": "cannot use 'list' as a set element (unhashable type: 'list')"
+ },
+ {
+  "n": 800,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "朋友来访查看用户的植物时，用户会根据植物状态（土湿、卷叶、叶黄、盆小）决定是否浇水或换盆",
+   [
+    "M49",
+    "M874",
+    "M876",
+    "M881",
+    "M884",
+    "M887"
+   ]
+  ],
+  "error": "cannot use 'list' as a set element (unhashable type: 'list')"
+ },
+ {
+  "n": 800,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户或朋友在疲惫时，常提到去湖边、河堤、旧车站、体育馆等地点看晚霞、散步或买水果",
+   [
+    "M56",
+    "M59",
+    "M875",
+    "M879",
+    "M882",
+    "M885",
+    "M888"
+   ]
+  ],
+  "error": "cannot use 'list' as a set element (unhashable type: 'list')"
+ },
+ {
+  "n": 800,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户路过不同地点时，常注意到气味（烤玉米、豆浆、烤红薯、青团）和路边活动（茶铺、有人画画、白鹭、橘猫）",
+   [
+    "M55",
+    "M58",
+    "M60",
+    "M878",
+    "M880",
+    "M883"
+   ]
+  ],
+  "error": "cannot use 'list' as a set element (unhashable type: 'list')"
+ },
+ {
+  "n": 827,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M50",
+  "error": "state"
+ },
+ {
+  "n": 869,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M834",
+  "error": "state"
+ },
+ {
+  "n": 880,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "协作或赶稿后，用户多次表示想自己静静或不想说话",
+   "M94",
+   "M97"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 900,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "协作或赶稿后，用户常表示想自己静静或不想说话",
+   "M97",
+   "M104",
+   "M992"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 913,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M920",
+  "error": "state"
+ },
+ {
+  "n": 913,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M921",
+  "error": "state"
+ },
+ {
+  "n": 913,
+  "phase": "turn",
+  "op": "sleep",
+  "proposal": "M922",
+  "error": "state"
+ },
+ {
+  "n": 920,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "协作赶稿或改方案后，用户常表示想自己静静或先被倾听",
+   "M97",
+   "M104",
+   "M1019",
+   "M1023"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 940,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "协作或赶稿后，用户常表示想自己静静或不想说话",
+   "M97",
+   "M1042"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 960,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "协作赶稿或改方案后，用户常表示想自己静静或不想说话",
+   "M97",
+   "M1069"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 980,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "用户在协作赶稿或改方案后，常表示想自己静静或先被倾听",
+   "M97",
+   "M1085",
+   "M1089",
+   "M1095"
+  ],
+  "error": "sources"
+ },
+ {
+  "n": 1000,
+  "phase": "review",
+  "op": "idea",
+  "proposal": [
+   "协作赶稿后用户常表示想自己静静或不想说话",
+   "M97",
+   "M1109",
+   "M1112",
+   "M1114",
+   "M1118",
+   "M1122"
+  ],
+  "error": "sources"
+ }
+]
