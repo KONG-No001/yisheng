@@ -60,6 +60,19 @@
 
 [年度代码](stage8.py) · [复现说明](STAGE8.md) · [输入](stage8/inputs.json) · [数据库](stage8/year.db) · [评测](stage8_eval.py) · [完整报告](stage8/report.md)
 
+## 09　固定写入历史，改变读取方式
+
+[脚本](stage9.py) · [报告](stage9/report.md) · [逐题结果](stage9/queries.json) · [工作区](stage9/work.json)
+
+在仓库根目录安装实验依赖，指定本机已有的 BAAI/bge-small-zh-v1.5 模型目录。
+
+```bash
+python -m pip install -e ".[experiments]"
+python experiments/stage9.py --model /path/to/bge-small-zh-v1.5
+```
+
+程序只读打开第八阶段快照并复制到临时目录，覆盖 stage9 下的三份结果。每轮先选择任务，再应用原轨迹增量。历史题统一使用年末状态。检索过程中不调用对话模型。
+
 ## 归档说明
 
 原始模型结果和失败样本按原文件保存。发布副本对入口做了可移植性调整，包括移除硬编码凭据、切换包导入、允许读取本地模型或按名称加载，以及修复最初 memories.json 末尾多余的“询问”两字。不同阶段的原始提示、状态结构、窗口和评分规则均有变化。

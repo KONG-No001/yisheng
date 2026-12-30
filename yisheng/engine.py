@@ -19,6 +19,8 @@ POLICY = """你和同一人持续交谈，自己维护记忆。只输出紧凑 J
 class Engine:
     """A single-writer memory store with injectable embedding and generation functions."""
 
+    policy = POLICY
+
     def close(self):
         self.db.close()
 
@@ -82,6 +84,12 @@ class Engine:
             for ref in self.nodes[k].get("refs", []):
                 if ref not in ids and len(ids) < 10:
                     ids.append(ref)
+        work = self.working(day, q)
+        return dict(
+            today=day, history={k: self.nodes[k].copy() for k in ids}, work=work, user=q
+        )
+
+    def working(self, day, q):
         work = {
             k: t
             for k, t in self.data.items()
@@ -94,9 +102,7 @@ class Engine:
         ]
         for k in done[-1:]:
             work[k] = self.data[k]
-        return dict(
-            today=day, history={k: self.nodes[k].copy() for k in ids}, work=work, user=q
-        )
+        return work
 
     def consolidate(self, decision, day, user, visible, observed, cards):
         changed, errors = {}, []
@@ -223,6 +229,9 @@ class Engine:
         prompt = """现在进行空闲整理。每条自行决定是否需要常驻。沉睡仍可通过语义检索找回。仅在多条经历支持时归纳有限认识，不重复，不推断人格。只输出 JSON {"sleep":["待归档的M编号"],"idea":[["归纳内容","来源M编号","来源M编号"]]}。可无操作。"""
         return self.generate(prompt, dict(day=day, nodes=rows))
 
+    def find(self, day, user, arg):
+        return self.recall(arg, 6)
+
     def observe(self, day, user):
         """Handle one ISO-dated user turn. Reopen the store after a failed write."""
         started = time.perf_counter()
@@ -231,7 +240,7 @@ class Engine:
         obs, cards = {}, {}
         calls = []
         for i in range(5):
-            decision, usage = self.generate(POLICY, ctx)
+            decision, usage = self.generate(self.policy, ctx)
             calls.append(dict(output=decision, usage=usage))
             name = decision.get("tool")
             if not name:
@@ -239,7 +248,7 @@ class Engine:
             arg = str(decision.get("arg", ""))
             value = {"error": "invalid tool"}
             if name == "find":
-                keys = self.recall(arg, 6)
+                keys = self.find(day, user, arg)
                 visible.update(keys)
                 value = {k: self.nodes[k].copy() for k in keys}
             if name == "lookup":
