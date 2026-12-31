@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="678" viewBox="0 0 1140 678" role="img" aria-labelledby="vision-title vision-desc" id="vision-root"><title id="vision-title">忆生的设计愿景</title><desc id="vision-desc">从已经实现的经历与记忆出发，探索认知、性格与情绪如何随时间演变，并追问自我能否延续。</desc>
+<defs><marker id="vision-arr" viewBox="0 0 10 8" refX="10" refY="4" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 4L0 8Z" fill="#202935"/></marker></defs><rect width="1140" height="678" fill="#f5f5f1"/>
+<rect x="338" y="30" width="464" height="92" rx="7" stroke-dasharray="11 7" fill="#eee69e" stroke="#202935" stroke-width="1.8"/>
+<g transform="translate(353 59.0) scale(1.41667)"><path d="M12 2Q13 11 22 12Q13 13 12 22Q11 13 2 12Q11 11 12 2Z M19 2V7M16.5 4.5H21.5" stroke="#202935" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="593.0" y="70.4" font-size="24" font-weight="700" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">灵魂  Soul</text>
+<text x="593.0" y="98.65" font-size="19" font-weight="400" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">经历这一切之后，我是谁？</text>
+<rect x="228" y="166" width="298" height="92" rx="7" stroke-dasharray="11 7" fill="#d7c6e6" stroke="#202935" stroke-width="1.8"/>
+<g transform="translate(243 195.0) scale(1.41667)"><path d="M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12 M16 7L14 14L7 17L10 10Z" stroke="#202935" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="400.0" y="206.4" font-size="24" font-weight="700" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">性格  Personality</text>
+<text x="400.0" y="234.65" font-size="19" font-weight="400" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">我倾向于怎么看待它？</text>
+<rect x="614" y="166" width="298" height="92" rx="7" stroke-dasharray="11 7" fill="#ebc5bd" stroke="#202935" stroke-width="1.8"/>
+<g transform="translate(629 195.0) scale(1.41667)"><path d="M12 21L3 12C-2 5 7 0 12 7C17 0 26 5 21 12Z" stroke="#202935" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="786.0" y="206.4" font-size="24" font-weight="700" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">情绪  Emotion</text>
+<text x="786.0" y="234.65" font-size="19" font-weight="400" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">此刻我有什么感受？</text>
+<rect x="338" y="302" width="464" height="92" rx="7" stroke-dasharray="4 4" fill="#bcd1e8" stroke="#202935" stroke-width="1.8"/>
+<g transform="translate(353 331.0) scale(1.41667)"><path d="M9 18C9 14 5 14 5 9A7 7 0 1 1 19 9C19 14 15 14 15 18Z M10 22H14 M12 18V12 M9 9L12 12L15 9" stroke="#202935" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="593.0" y="342.4" font-size="24" font-weight="700" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">认知  Cognition</text>
+<text x="593.0" y="370.65" font-size="19" font-weight="400" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">我从这些经历中理解了什么？</text>
+<rect x="338" y="430" width="464" height="92" rx="7" fill="#beddbb" stroke="#202935" stroke-width="1.8"/>
+<g transform="translate(353 459.0) scale(1.41667)"><path d="M2 7L12 2L22 7L12 12Z M2 12L12 17L22 12 M2 17L12 22L22 17" stroke="#202935" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="593.0" y="470.4" font-size="24" font-weight="700" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">记忆  Memory</text>
+<text x="593.0" y="498.65" font-size="19" font-weight="400" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">我记住了什么，又如何想起？</text>
+<rect x="338" y="558" width="464" height="92" rx="7" fill="#dce3eb" stroke="#202935" stroke-width="1.8"/>
+<g transform="translate(353 587.0) scale(1.41667)"><path d="M3 4H21V17H10L5 21V17H3Z M7 9H17 M7 13H13" stroke="#202935" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="593.0" y="598.4" font-size="24" font-weight="700" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">经历  Experience</text>
+<text x="593.0" y="626.65" font-size="19" font-weight="400" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">我经历了什么？</text>
+<text x="98" y="83.35" font-size="21" font-weight="700" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">长期愿景</text>
+<text x="1026" y="82.3" font-size="18" font-weight="400" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">自我的连续性</text>
+<text x="98" y="219.35" font-size="21" font-weight="700" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">未来探索</text>
+<text x="1026" y="218.3" font-size="18" font-weight="400" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">长期倾向与即时反应</text>
+<text x="98" y="355.35" font-size="21" font-weight="700" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">实验阶段</text>
+<text x="1026" y="354.3" font-size="18" font-weight="400" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">归纳、推理与修正</text>
+<text x="98" y="483.35" font-size="21" font-weight="700" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">已实现</text>
+<text x="1026" y="482.3" font-size="18" font-weight="400" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">关联、检索与唤醒</text>
+<text x="98" y="611.35" font-size="21" font-weight="700" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">已实现</text>
+<text x="1026" y="610.3" font-size="18" font-weight="400" fill="#202935" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">对话原文与工具快照</text>
+<polyline points="570.0,558 570.0,522" stroke="#202935" stroke-width="1.9" fill="none" marker-end="url(#vision-arr)"/>
+<polyline points="570.0,430 570.0,394" stroke="#202935" stroke-width="1.9" fill="none" marker-end="url(#vision-arr)"/>
+<polyline points="454.0,302 454.0,280 377,280 377.0,258" stroke="#202935" stroke-width="1.9" fill="none" marker-end="url(#vision-arr)"/>
+<polyline points="377.0,166 377,144 454.0,144 454.0,122" stroke="#202935" stroke-width="1.9" fill="none" marker-end="url(#vision-arr)"/>
+<polyline points="686.0,302 686.0,280 763,280 763.0,258" stroke="#202935" stroke-width="1.9" fill="none" marker-end="url(#vision-arr)"/>
+<polyline points="763.0,166 763,144 686.0,144 686.0,122" stroke="#202935" stroke-width="1.9" fill="none" marker-end="url(#vision-arr)"/>
+<polyline points="526,212.0 614,212.0" stroke="#202935" stroke-width="1.9" fill="none" marker-start="url(#vision-arr)" marker-end="url(#vision-arr)"/>
+</svg>
