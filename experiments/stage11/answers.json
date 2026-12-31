@@ -1,0 +1,838 @@
+{
+  "system": "只按提供的材料回答。题中“第N轮”指原话轮号，问当时只按截至当时可知的内容作答，不把后来的信息提前使用。若材料没有足够依据，选未知。只返回JSON {\"answer\":\"选项原词\",\"source\":最直接支撑答案的一个原话轮号整数，无依据填0}。不要填认知版本号。",
+  "model": "deepseek-v4-flash",
+  "results": [
+    {
+      "mode": "raw",
+      "i": 0,
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "是",
+        "source": 4
+      },
+      "usage": [
+        291,
+        9
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 0,
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "是",
+        "source": 4
+      },
+      "usage": [
+        260,
+        9
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 0,
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "是",
+        "source": 4
+      },
+      "usage": [
+        785,
+        9
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 1,
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 6
+      },
+      "usage": [
+        287,
+        10
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 1,
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 6
+      },
+      "usage": [
+        256,
+        10
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 1,
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 6
+      },
+      "usage": [
+        781,
+        10
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 2,
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "玩笑",
+        "source": 4
+      },
+      "usage": [
+        287,
+        9
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 2,
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "未知",
+        "source": 0
+      },
+      "usage": [
+        256,
+        9
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 2,
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "玩笑",
+        "source": 4
+      },
+      "usage": [
+        781,
+        9
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 3,
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 6
+      },
+      "usage": [
+        285,
+        10
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 3,
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 6
+      },
+      "usage": [
+        254,
+        10
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 3,
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 6
+      },
+      "usage": [
+        779,
+        10
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 4,
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "小何",
+        "source": 3
+      },
+      "usage": [
+        254,
+        10
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 4,
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "小何",
+        "source": 3
+      },
+      "usage": [
+        302,
+        10
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 4,
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "小何",
+        "source": 3
+      },
+      "usage": [
+        793,
+        10
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 5,
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        250,
+        9
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 5,
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        298,
+        9
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 5,
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        789,
+        9
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 6,
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 3
+      },
+      "usage": [
+        250,
+        9
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 6,
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        298,
+        9
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 6,
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        789,
+        9
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 7,
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        248,
+        10
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 7,
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        296,
+        10
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 7,
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        787,
+        10
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 8,
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        273,
+        9
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 8,
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        284,
+        9
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 8,
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        877,
+        9
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 9,
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 4
+      },
+      "usage": [
+        277,
+        11
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 9,
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 4
+      },
+      "usage": [
+        288,
+        11
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 9,
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 4
+      },
+      "usage": [
+        881,
+        11
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 10,
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        275,
+        10
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 10,
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        286,
+        10
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 10,
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        879,
+        10
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 11,
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 3
+      },
+      "usage": [
+        271,
+        9
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 11,
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 6
+      },
+      "usage": [
+        282,
+        9
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 11,
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 3
+      },
+      "usage": [
+        875,
+        9
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 12,
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "安排顺序",
+        "source": 3
+      },
+      "usage": [
+        250,
+        10
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 12,
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "未知",
+        "source": 0
+      },
+      "usage": [
+        229,
+        9
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 12,
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "安排顺序",
+        "source": 3
+      },
+      "usage": [
+        709,
+        10
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 13,
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "先倾听",
+        "source": 4
+      },
+      "usage": [
+        254,
+        10
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 13,
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "未知",
+        "source": 0
+      },
+      "usage": [
+        233,
+        9
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 13,
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "先倾听",
+        "source": 4
+      },
+      "usage": [
+        713,
+        10
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 14,
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "帮拆步骤",
+        "source": 4
+      },
+      "usage": [
+        252,
+        11
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 14,
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "未知",
+        "source": 0
+      },
+      "usage": [
+        231,
+        9
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 14,
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "帮拆步骤",
+        "source": 4
+      },
+      "usage": [
+        711,
+        11
+      ]
+    },
+    {
+      "mode": "raw",
+      "i": 15,
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        253,
+        10
+      ]
+    },
+    {
+      "mode": "current",
+      "i": 15,
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        232,
+        10
+      ]
+    },
+    {
+      "mode": "versions",
+      "i": 15,
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        712,
+        10
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 0,
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "否",
+        "source": 4
+      },
+      "usage": [
+        417,
+        9
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 1,
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 6
+      },
+      "usage": [
+        413,
+        10
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 2,
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "玩笑",
+        "source": 4
+      },
+      "usage": [
+        413,
+        9
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 3,
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 6
+      },
+      "usage": [
+        411,
+        10
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 4,
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "小何",
+        "source": 3
+      },
+      "usage": [
+        423,
+        10
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 5,
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        419,
+        9
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 6,
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 3
+      },
+      "usage": [
+        419,
+        9
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 7,
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        417,
+        10
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 8,
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        425,
+        9
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 9,
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 4
+      },
+      "usage": [
+        429,
+        11
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 10,
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        427,
+        10
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 11,
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 3
+      },
+      "usage": [
+        423,
+        9
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 12,
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "安排顺序",
+        "source": 3
+      },
+      "usage": [
+        348,
+        10
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 13,
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "先倾听",
+        "source": 4
+      },
+      "usage": [
+        352,
+        10
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 14,
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "帮拆步骤",
+        "source": 4
+      },
+      "usage": [
+        350,
+        11
+      ]
+    },
+    {
+      "mode": "both",
+      "i": 15,
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        351,
+        10
+      ]
+    }
+  ]
+}

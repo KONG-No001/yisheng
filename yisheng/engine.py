@@ -70,6 +70,9 @@ class Engine:
                 break
         return ranked
 
+    def _history(self, ids):
+        return {k: self.nodes[k].copy() for k in ids}
+
     def context(self, day, q):
         """Assemble retrieved memory and outstanding tasks without modifying them."""
         hit = self.recall(q)
@@ -86,7 +89,7 @@ class Engine:
                     ids.append(ref)
         work = self.working(day, q)
         return dict(
-            today=day, history={k: self.nodes[k].copy() for k in ids}, work=work, user=q
+            today=day, history=self._history(ids), work=work, user=q
         )
 
     def working(self, day, q):
@@ -250,7 +253,7 @@ class Engine:
             if name == "find":
                 keys = self.find(day, user, arg)
                 visible.update(keys)
-                value = {k: self.nodes[k].copy() for k in keys}
+                value = self._history(keys)
             if name == "lookup":
                 docs = self.library(day)
                 if not docs:

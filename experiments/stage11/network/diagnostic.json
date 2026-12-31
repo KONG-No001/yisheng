@@ -1,0 +1,133 @@
+{
+  "model": "deepseek-v4-flash",
+  "q": "最后一次说累，是否已明确要建议？",
+  "removed": [
+    [
+      "F",
+      "支持",
+      "A"
+    ],
+    [
+      "F",
+      "支持",
+      "B"
+    ],
+    [
+      "F",
+      "支持",
+      "C"
+    ]
+  ],
+  "rows": [
+    {
+      "trim": false,
+      "answer": {
+        "answer": "明确要求",
+        "source": 3
+      },
+      "usage": [
+        492,
+        10
+      ]
+    },
+    {
+      "trim": true,
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        465,
+        10
+      ]
+    },
+    {
+      "trim": false,
+      "answer": {
+        "answer": "明确要求",
+        "source": 3
+      },
+      "usage": [
+        492,
+        10
+      ]
+    },
+    {
+      "trim": true,
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        465,
+        10
+      ]
+    },
+    {
+      "trim": false,
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        492,
+        10
+      ]
+    },
+    {
+      "trim": true,
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        465,
+        10
+      ]
+    },
+    {
+      "trim": false,
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        492,
+        10
+      ]
+    },
+    {
+      "trim": true,
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        465,
+        10
+      ]
+    },
+    {
+      "trim": false,
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        492,
+        10
+      ]
+    },
+    {
+      "trim": true,
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        465,
+        10
+      ]
+    }
+  ]
+}

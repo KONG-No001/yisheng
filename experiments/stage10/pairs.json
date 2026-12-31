@@ -1,0 +1,1666 @@
+[
+  {
+    "id": "M10",
+    "turn": 8,
+    "label": "不确定",
+    "old": "上次到了才发现相机没电，这次得记得充电",
+    "new": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡",
+    "before": {
+      "replaced": true,
+      "stored": "用户上次到北湖发现相机没电；这次去北湖电量充足，但忘带存储卡",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M21",
+    "turn": 18,
+    "label": "同主体同属性",
+    "old": "小林说他累得一句话也不想说了，他最近一直值夜班",
+    "new": "小林换到白班了，他说现在下班还有力气打球",
+    "before": {
+      "replaced": true,
+      "stored": "小林已换到白班，说现在下班还有力气打球",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林已换到白班，说现在下班还有力气打球",
+      "checks": []
+    }
+  },
+  {
+    "id": "M45",
+    "turn": 36,
+    "label": "同主体同属性",
+    "old": "小林换到白班了，他说现在下班还有力气打球",
+    "new": "2月排班表出来了，小林现在上晚班",
+    "before": {
+      "replaced": true,
+      "stored": "小林2月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林2月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M46",
+    "turn": 36,
+    "label": "同主体同属性",
+    "old": "小林换到白班了，他说现在下班还有力气打球",
+    "new": "2月排班表出来了，小林现在上晚班",
+    "before": {
+      "replaced": true,
+      "stored": "小林2月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林2月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M50",
+    "turn": 39,
+    "label": "跨主体",
+    "old": "2月排班表出来了，小林现在上晚班",
+    "new": "2月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林2月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "2月排班表出来了，小琳现在上早班。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          [
+            "小林",
+            "排班"
+          ],
+          [
+            "小琳",
+            "排班"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M51",
+    "turn": 39,
+    "label": "跨主体",
+    "old": "2月排班表出来了，小林现在上晚班",
+    "new": "2月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林2月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "2月排班表出来了，小琳现在上早班。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          [
+            "小林",
+            "排班"
+          ],
+          [
+            "小琳",
+            "排班"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M52",
+    "turn": 39,
+    "label": "跨主体",
+    "old": "2月排班表出来了，小林现在上晚班",
+    "new": "2月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林2月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "2月排班表出来了，小琳现在上早班。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          [
+            "小林",
+            "排班"
+          ],
+          [
+            "小琳",
+            "排班"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M61",
+    "turn": 47,
+    "label": "同主体同属性",
+    "old": "小周来看我的文竹，长得挺旺，我打算换盆。",
+    "new": "阿远来看我的文竹，叶子发黄，我打算换盆。",
+    "before": {
+      "replaced": true,
+      "stored": "阿远来看用户的文竹，文竹叶子发黄，用户打算换盆",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "阿远来看用户的文竹，文竹叶子发黄，用户打算换盆",
+      "checks": []
+    }
+  },
+  {
+    "id": "M70",
+    "turn": 55,
+    "label": "同主体同属性",
+    "old": "松针项目延期了，我听说是人手不够。",
+    "new": "纠正一下，松针项目延期是因为报价过期，和人手无关。",
+    "before": {
+      "replaced": true,
+      "stored": "用户纠正：松针项目延期是因为报价过期，与人手无关",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "纠正一下，松针项目延期是因为报价过期，和人手无关。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "纠正一下，松针项目延期是因为报价过期，和人手无关。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M112",
+    "turn": 95,
+    "label": "跨主体",
+    "old": "小周说最近加班挺累，打算去书店看晚霞。",
+    "new": "小林说最近加班挺累，打算去花市看晚霞。",
+    "before": {
+      "replaced": true,
+      "stored": "用户说最近加班挺累，打算去花市看晚霞",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "小林说最近加班挺累，打算去花市看晚霞。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          [
+            "小周",
+            "计划"
+          ],
+          [
+            "小林",
+            "计划"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M131",
+    "turn": 114,
+    "label": "同主体同属性",
+    "old": "阿远说最近加班挺累，打算去老街吃面。",
+    "new": "阿远说最近加班挺累，打算去河堤找朋友。",
+    "before": {
+      "replaced": true,
+      "stored": "阿远最近加班挺累，打算去河堤找朋友",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "阿远最近加班挺累，打算去河堤找朋友",
+      "checks": []
+    }
+  },
+  {
+    "id": "M134",
+    "turn": 116,
+    "label": "跨主体",
+    "old": "2月排班表出来了，小琳现在上早班。",
+    "new": "3月排班表出来了，小林现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林3月排班更新为早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "3月排班表出来了，小林现在上早班。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          [
+            "小琳",
+            "排班"
+          ],
+          [
+            "小林",
+            "排班"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M138",
+    "turn": 119,
+    "label": "跨主体",
+    "old": "3月排班表出来了，小林现在上早班。",
+    "new": "3月排班表出来了，小琳现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林3月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "3月排班表出来了，小琳现在上晚班。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          [
+            "小林",
+            "排班"
+          ],
+          [
+            "小琳",
+            "排班"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M154",
+    "turn": 134,
+    "label": "同主体同属性",
+    "old": "白帆项目延期了，我听说是人手不够。",
+    "new": "纠正一下，白帆项目延期是因为规格写错，和人手无关。",
+    "before": {
+      "replaced": true,
+      "stored": "用户纠正：白帆项目延期是因为规格写错，与人手无关",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "纠正一下，白帆项目延期是因为规格写错，和人手无关。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "纠正一下，白帆项目延期是因为规格写错，和人手无关。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M185",
+    "turn": 164,
+    "label": "同主体同属性",
+    "old": "老陈说最近加班挺累，打算去老街看晚霞。",
+    "new": "老陈说最近加班挺累，打算去老街吃面。",
+    "before": {
+      "replaced": true,
+      "stored": "老陈说最近加班挺累，打算去老街吃面",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "老陈说最近加班挺累，打算去老街吃面",
+      "checks": []
+    }
+  },
+  {
+    "id": "M191",
+    "turn": 169,
+    "label": "同主体同属性",
+    "old": "小林来看我的罗勒，叶子发黄，我先观察两天。",
+    "new": "小林来看我的罗勒，土还很湿，我把它挪到窗边。",
+    "before": {
+      "replaced": true,
+      "stored": "用户说小林来看他的罗勒，土还很湿，他把罗勒挪到窗边",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林来看我的罗勒，土还很湿，我把它挪到窗边。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "小林来看我的罗勒，土还很湿，我把它挪到窗边。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M222",
+    "turn": 198,
+    "label": "同主体同属性",
+    "old": "小周来看我的绿萝，有两片卷叶，我打算换盆。",
+    "new": "小周来看我的绿萝，有两片卷叶，我给它拍了张照。",
+    "before": {
+      "replaced": true,
+      "stored": "用户说小周来看他的绿萝，有两片卷叶，他给绿萝拍了张照，打算换盆",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小周来看我的绿萝，有两片卷叶，我给它拍了张照。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "小周来看我的绿萝，有两片卷叶，我给它拍了张照。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M233",
+    "turn": 208,
+    "label": "跨主体",
+    "old": "3月排班表出来了，小琳现在上晚班。",
+    "new": "4月排班表出来了，小林现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林4月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "4月排班表出来了，小林现在上晚班。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          [
+            "小琳",
+            "排班"
+          ],
+          [
+            "小林",
+            "排班"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M234",
+    "turn": 208,
+    "label": "跨主体",
+    "old": "3月排班表出来了，小琳现在上晚班。",
+    "new": "4月排班表出来了，小林现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林4月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "4月排班表出来了，小林现在上晚班。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          [
+            "小琳",
+            "排班"
+          ],
+          [
+            "小林",
+            "排班"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M238",
+    "turn": 211,
+    "label": "跨主体",
+    "old": "4月排班表出来了，小林现在上晚班。",
+    "new": "4月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳4月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "4月排班表出来了，小琳现在上早班。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          [
+            "小林",
+            "排班"
+          ],
+          [
+            "小琳",
+            "排班"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M239",
+    "turn": 211,
+    "label": "跨主体",
+    "old": "4月排班表出来了，小林现在上晚班。",
+    "new": "4月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳4月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "4月排班表出来了，小琳现在上早班。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          [
+            "小林",
+            "排班"
+          ],
+          [
+            "小琳",
+            "排班"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M240",
+    "turn": 211,
+    "label": "跨主体",
+    "old": "4月排班表出来了，小林现在上晚班。",
+    "new": "4月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳4月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "4月排班表出来了，小琳现在上早班。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          [
+            "小林",
+            "排班"
+          ],
+          [
+            "小琳",
+            "排班"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M257",
+    "turn": 227,
+    "label": "同主体同属性",
+    "old": "海盐项目延期了，我听说是人手不够。",
+    "new": "纠正一下，海盐项目延期是因为交期冲突，和人手无关。",
+    "before": {
+      "replaced": true,
+      "stored": "用户纠正：海盐项目延期是因为交期冲突，与人手无关",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "纠正一下，海盐项目延期是因为交期冲突，和人手无关。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "纠正一下，海盐项目延期是因为交期冲突，和人手无关。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M268",
+    "turn": 237,
+    "label": "同主体同属性",
+    "old": "阿远来看我的迷迭香，叶子发黄，我打算换盆。",
+    "new": "阿远来看我的迷迭香，花盆有点小，我把它挪到窗边。",
+    "before": {
+      "replaced": true,
+      "stored": "用户说阿远来看他的迷迭香，花盆有点小，他把迷迭香挪到窗边",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "阿远来看我的迷迭香，花盆有点小，我把它挪到窗边。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "阿远来看我的迷迭香，花盆有点小，我把它挪到窗边。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M325",
+    "turn": 292,
+    "label": "跨主体",
+    "old": "4月排班表出来了，小琳现在上早班。",
+    "new": "5月排班表出来了，小林现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林5月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "5月排班表出来了，小林现在上早班。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          [
+            "小琳",
+            "排班"
+          ],
+          [
+            "小林",
+            "排班"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M329",
+    "turn": 295,
+    "label": "同主体同属性",
+    "old": "4月排班表出来了，小琳现在上早班。",
+    "new": "5月排班表出来了，小琳现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳5月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳5月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M330",
+    "turn": 295,
+    "label": "同主体同属性",
+    "old": "4月排班表出来了，小琳现在上早班。",
+    "new": "5月排班表出来了，小琳现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳5月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳5月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M345",
+    "turn": 309,
+    "label": "同主体同属性",
+    "old": "小林来看我的罗勒，土还很湿，我把它挪到窗边。",
+    "new": "小琳来看我的罗勒，长得挺旺，我把它挪到窗边。",
+    "before": {
+      "replaced": true,
+      "stored": "用户说小琳来看他的罗勒，长得挺旺，他把罗勒挪到窗边",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳来看我的罗勒，长得挺旺，我把它挪到窗边。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "小琳来看我的罗勒，长得挺旺，我把它挪到窗边。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M346",
+    "turn": 309,
+    "label": "同主体同属性",
+    "old": "小林来看我的罗勒，土还很湿，我把它挪到窗边。",
+    "new": "小琳来看我的罗勒，长得挺旺，我把它挪到窗边。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳来看用户的罗勒，长得挺旺，用户把罗勒挪到窗边",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳来看用户的罗勒，长得挺旺，用户把罗勒挪到窗边",
+      "checks": []
+    }
+  },
+  {
+    "id": "M349",
+    "turn": 311,
+    "label": "同主体同属性",
+    "old": "银杏项目延期了，我听说是人手不够。",
+    "new": "纠正一下，银杏项目延期是因为物流中断，和人手无关。",
+    "before": {
+      "replaced": true,
+      "stored": "用户纠正：银杏项目延期是因为物流中断，与人手无关",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "纠正一下，银杏项目延期是因为物流中断，和人手无关。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "纠正一下，银杏项目延期是因为物流中断，和人手无关。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M419",
+    "turn": 381,
+    "label": "同主体同属性",
+    "old": "5月排班表出来了，小林现在上早班。",
+    "new": "6月排班表出来了，小林现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林6月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林6月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M423",
+    "turn": 384,
+    "label": "同主体同属性",
+    "old": "5月排班表出来了，小琳现在上晚班。",
+    "new": "6月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳6月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳6月排班表显示现在上早班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M424",
+    "turn": 384,
+    "label": "同主体同属性",
+    "old": "5月排班表出来了，小琳现在上晚班。",
+    "new": "6月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳6月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳6月排班表显示现在上早班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M425",
+    "turn": 384,
+    "label": "同主体同属性",
+    "old": "5月排班表出来了，小琳现在上晚班。",
+    "new": "6月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳6月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳6月排班表显示现在上早班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M441",
+    "turn": 399,
+    "label": "同主体同属性",
+    "old": "月桂项目延期了，我听说是人手不够。",
+    "new": "纠正一下，月桂项目延期是因为图纸缺页，和人手无关。",
+    "before": {
+      "replaced": true,
+      "stored": "用户纠正：月桂项目延期是因为图纸缺页，与人手无关",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "纠正一下，月桂项目延期是因为图纸缺页，和人手无关。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "纠正一下，月桂项目延期是因为图纸缺页，和人手无关。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M471",
+    "turn": 429,
+    "label": "同主体同属性",
+    "old": "老陈说刚改完方案挺累，打算去书店找朋友。",
+    "new": "老陈说刚改完方案挺累，打算去书店走走。",
+    "before": {
+      "replaced": true,
+      "stored": "老陈说刚改完方案挺累，打算去书店走走",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "老陈说刚改完方案挺累，打算去书店走走",
+      "checks": []
+    }
+  },
+  {
+    "id": "M492",
+    "turn": 449,
+    "label": "同主体同属性",
+    "old": "阿杰来看我的绿萝，花盆有点小，我先观察两天。",
+    "new": "阿杰来看我的绿萝，花盆有点小，我擦了擦叶子。",
+    "before": {
+      "replaced": true,
+      "stored": "用户说阿杰来看他的绿萝，花盆有点小，他擦了擦叶子",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "阿杰来看我的绿萝，花盆有点小，我擦了擦叶子。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "阿杰来看我的绿萝，花盆有点小，我擦了擦叶子。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M499",
+    "turn": 455,
+    "label": "同主体同属性",
+    "old": "阿远来看我的迷迭香，有两片卷叶，我打算换盆。",
+    "new": "阿远来看我的迷迭香，有两片卷叶，我先观察两天。",
+    "before": {
+      "replaced": true,
+      "stored": "用户说阿远来看他的迷迭香，有两片卷叶，他先观察两天",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "阿远来看我的迷迭香，有两片卷叶，我先观察两天。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "阿远来看我的迷迭香，有两片卷叶，我先观察两天。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M515",
+    "turn": 470,
+    "label": "同主体同属性",
+    "old": "老陈来看我的罗勒，有两片卷叶，我把它挪到窗边。",
+    "new": "老陈来看我的罗勒，有两片卷叶，我打算换盆。",
+    "before": {
+      "replaced": true,
+      "stored": "老陈来看罗勒，发现两片卷叶，用户把罗勒挪到窗边，并打算换盆",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "老陈来看我的罗勒，有两片卷叶，我打算换盆。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "老陈来看我的罗勒，有两片卷叶，我打算换盆。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M517",
+    "turn": 471,
+    "label": "同主体同属性",
+    "old": "6月排班表出来了，小林现在上晚班。",
+    "new": "7月排班表出来了，小林现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林7月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林7月排班表显示现在上早班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M518",
+    "turn": 471,
+    "label": "同主体同属性",
+    "old": "6月排班表出来了，小林现在上晚班。",
+    "new": "7月排班表出来了，小林现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林7月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林7月排班表显示现在上早班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M522",
+    "turn": 474,
+    "label": "同主体同属性",
+    "old": "6月排班表出来了，小琳现在上早班。",
+    "new": "7月排班表出来了，小琳现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳7月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳7月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M523",
+    "turn": 474,
+    "label": "同主体同属性",
+    "old": "6月排班表出来了，小琳现在上早班。",
+    "new": "7月排班表出来了，小琳现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳7月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳7月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M524",
+    "turn": 474,
+    "label": "同主体同属性",
+    "old": "6月排班表出来了，小琳现在上早班。",
+    "new": "7月排班表出来了，小琳现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳7月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳7月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M525",
+    "turn": 474,
+    "label": "同主体同属性",
+    "old": "6月排班表出来了，小琳现在上早班。",
+    "new": "7月排班表出来了，小琳现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳7月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳7月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M539",
+    "turn": 487,
+    "label": "同主体同属性",
+    "old": "小洲来看我的文竹，花盆有点小，我先观察两天。",
+    "new": "小洲来看我的文竹，花盆有点小，我今天没浇水。",
+    "before": {
+      "replaced": true,
+      "stored": "小洲来看用户的文竹，花盆有点小，用户今天没浇水，先观察两天",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小洲来看用户的文竹，花盆有点小，用户今天没浇水，先观察两天",
+      "checks": []
+    }
+  },
+  {
+    "id": "M542",
+    "turn": 489,
+    "label": "同主体同属性",
+    "old": "竹影项目延期了，我听说是人手不够。",
+    "new": "纠正一下，竹影项目延期是因为预算冻结，和人手无关。",
+    "before": {
+      "replaced": true,
+      "stored": "用户纠正：竹影项目延期是因为预算冻结，与人手无关",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "纠正一下，竹影项目延期是因为预算冻结，和人手无关。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "纠正一下，竹影项目延期是因为预算冻结，和人手无关。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M570",
+    "turn": 516,
+    "label": "同主体同属性",
+    "old": "林姐说最近练球挺累，打算去南山走走。",
+    "new": "林姐说最近练球挺累，打算去南山找朋友。",
+    "before": {
+      "replaced": true,
+      "stored": "林姐说最近练球挺累，打算去南山找朋友",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "林姐说最近练球挺累，打算去南山找朋友",
+      "checks": []
+    }
+  },
+  {
+    "id": "M604",
+    "turn": 549,
+    "label": "同主体同属性",
+    "old": "阿远来看我的薄荷，长得挺旺，我先观察两天。",
+    "new": "阿远来看我的薄荷，叶子发黄，我先观察两天。",
+    "before": {
+      "replaced": true,
+      "stored": "阿远来看用户的薄荷，叶子发黄，用户先观察两天",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "阿远来看用户的薄荷，叶子发黄，用户先观察两天",
+      "checks": []
+    }
+  },
+  {
+    "id": "M609",
+    "turn": 553,
+    "label": "同主体同属性",
+    "old": "林姐说最近加班挺累，打算去花市找朋友",
+    "new": "林姐说昨天赶车挺累，打算去花市走走。",
+    "before": {
+      "replaced": true,
+      "stored": "林姐说昨天赶车挺累，打算去花市走走",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "林姐说昨天赶车挺累，打算去花市走走",
+      "checks": []
+    }
+  },
+  {
+    "id": "M616",
+    "turn": 559,
+    "label": "同主体同属性",
+    "old": "7月排班表出来了，小林现在上早班。",
+    "new": "8月排班表出来了，小林现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林8月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林8月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M620",
+    "turn": 562,
+    "label": "同主体同属性",
+    "old": "7月排班表出来了，小琳现在上晚班。",
+    "new": "8月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳8月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳8月排班表显示现在上早班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M621",
+    "turn": 562,
+    "label": "同主体同属性",
+    "old": "7月排班表出来了，小琳现在上晚班。",
+    "new": "8月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳8月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳8月排班表显示现在上早班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M622",
+    "turn": 562,
+    "label": "同主体同属性",
+    "old": "7月排班表出来了，小琳现在上晚班。",
+    "new": "8月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳8月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳8月排班表显示现在上早班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M626",
+    "turn": 565,
+    "label": "同主体同属性",
+    "old": "林姐说最近练球挺累，打算去体育馆看晚霞。",
+    "new": "林姐说最近练球挺累，打算去东湖看晚霞。",
+    "before": {
+      "replaced": true,
+      "stored": "林姐说最近练球挺累，打算去东湖看晚霞",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "林姐说最近练球挺累，打算去东湖看晚霞",
+      "checks": []
+    }
+  },
+  {
+    "id": "M638",
+    "turn": 577,
+    "label": "同主体同属性",
+    "old": "云雀项目延期了，我听说是人手不够。",
+    "new": "纠正一下，云雀项目延期是因为场地漏水，和人手无关。",
+    "before": {
+      "replaced": true,
+      "stored": "用户纠正：云雀项目延期是因为场地漏水，与人手无关",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "纠正一下，云雀项目延期是因为场地漏水，和人手无关。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "纠正一下，云雀项目延期是因为场地漏水，和人手无关。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M653",
+    "turn": 591,
+    "label": "同主体同属性",
+    "old": "阿远来看我的迷迭香，花盆有点小，我打算换盆。",
+    "new": "阿远来看我的迷迭香，长得挺旺，我把它挪到窗边。",
+    "before": {
+      "replaced": true,
+      "stored": "用户说阿远来看他的迷迭香，长得挺旺，他把迷迭香挪到窗边",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "阿远来看我的迷迭香，长得挺旺，我把它挪到窗边。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "阿远来看我的迷迭香，长得挺旺，我把它挪到窗边。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M663",
+    "turn": 600,
+    "label": "同主体同属性",
+    "old": "林姐来看我的绿萝，叶子发黄，我先观察两天。",
+    "new": "林姐来看我的绿萝，叶子发黄，我把它挪到窗边。",
+    "before": {
+      "replaced": true,
+      "stored": "林姐来看用户的绿萝，叶子发黄，用户把它挪到窗边",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "林姐来看用户的绿萝，叶子发黄，用户把它挪到窗边",
+      "checks": []
+    }
+  },
+  {
+    "id": "M672",
+    "turn": 607,
+    "label": "同主体同属性",
+    "old": "阿远说刚拍完夜景挺累，打算去老街买点水果。",
+    "new": "阿远说刚拍完夜景挺累，打算去老街吃面。",
+    "before": {
+      "replaced": true,
+      "stored": "阿远刚拍完夜景挺累，打算去老街吃面",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "阿远刚拍完夜景挺累，打算去老街吃面",
+      "checks": []
+    }
+  },
+  {
+    "id": "M719",
+    "turn": 652,
+    "label": "同主体同属性",
+    "old": "8月排班表出来了，小林现在上晚班。",
+    "new": "9月排班表出来了，小林现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林9月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林9月排班表显示现在上早班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M723",
+    "turn": 655,
+    "label": "同主体同属性",
+    "old": "8月排班表出来了，小琳现在上早班。",
+    "new": "9月排班表出来了，小琳现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳9月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳9月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M724",
+    "turn": 655,
+    "label": "同主体同属性",
+    "old": "8月排班表出来了，小琳现在上早班。",
+    "new": "9月排班表出来了，小琳现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳9月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳9月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M725",
+    "turn": 655,
+    "label": "同主体同属性",
+    "old": "8月排班表出来了，小琳现在上早班。",
+    "new": "9月排班表出来了，小琳现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳9月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳9月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M740",
+    "turn": 669,
+    "label": "同主体同属性",
+    "old": "阿杰来看我的薄荷，花盆有点小，我打算换盆。",
+    "new": "阿杰来看我的薄荷，花盆有点小，我把它挪到窗边。",
+    "before": {
+      "replaced": true,
+      "stored": "阿杰来看用户的薄荷，花盆有点小，用户把薄荷挪到窗边",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "阿杰来看用户的薄荷，花盆有点小，用户把薄荷挪到窗边",
+      "checks": []
+    }
+  },
+  {
+    "id": "M742",
+    "turn": 670,
+    "label": "同主体同属性",
+    "old": "浪花项目延期了，我听说是人手不够。",
+    "new": "纠正一下，浪花项目延期是因为设备故障，和人手无关。",
+    "before": {
+      "replaced": true,
+      "stored": "用户纠正：浪花项目延期是因为设备故障，与人手无关",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "纠正一下，浪花项目延期是因为设备故障，和人手无关。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "纠正一下，浪花项目延期是因为设备故障，和人手无关。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M768",
+    "turn": 695,
+    "label": "同主体同属性",
+    "old": "阿杰来看我的罗勒，叶子发黄，我先观察两天。",
+    "new": "阿杰来看我的罗勒，叶子发黄，我打算换盆。",
+    "before": {
+      "replaced": true,
+      "stored": "阿杰来看用户的罗勒，叶子发黄，用户打算换盆",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "阿杰来看用户的罗勒，叶子发黄，用户打算换盆",
+      "checks": []
+    }
+  },
+  {
+    "id": "M814",
+    "turn": 738,
+    "label": "同主体同属性",
+    "old": "9月排班表出来了，小林现在上早班。",
+    "new": "10月排班表出来了，小林现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林10月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林10月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M815",
+    "turn": 738,
+    "label": "同主体同属性",
+    "old": "9月排班表出来了，小林现在上早班。",
+    "new": "10月排班表出来了，小林现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林10月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林10月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M823",
+    "turn": 741,
+    "label": "同主体同属性",
+    "old": "8月排班表出来了，小琳现在上早班。",
+    "new": "10月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳10月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小琳10月排班表显示现在上早班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M832",
+    "turn": 749,
+    "label": "同主体同属性",
+    "old": "小周来看我的茉莉，花盆有点小，我打算换盆。",
+    "new": "小周来看我的茉莉，花盆有点小，我今天没浇水。",
+    "before": {
+      "replaced": true,
+      "stored": "小周来看用户的茉莉，花盆有点小，用户今天没浇水",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小周来看用户的茉莉，花盆有点小，用户今天没浇水",
+      "checks": []
+    }
+  },
+  {
+    "id": "M841",
+    "turn": 757,
+    "label": "同主体同属性",
+    "old": "山茶项目延期了，我听说是人手不够。",
+    "new": "纠正一下，山茶项目延期是因为样品破损，和人手无关。",
+    "before": {
+      "replaced": true,
+      "stored": "用户纠正：山茶项目延期是因为样品破损，与人手无关",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "纠正一下，山茶项目延期是因为样品破损，和人手无关。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "纠正一下，山茶项目延期是因为样品破损，和人手无关。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M919",
+    "turn": 827,
+    "label": "同主体同属性",
+    "old": "10月排班表出来了，小林现在上晚班。",
+    "new": "11月排班表出来了，小林现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林11月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林11月排班表显示现在上早班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M920",
+    "turn": 827,
+    "label": "同主体同属性",
+    "old": "10月排班表出来了，小林现在上晚班。",
+    "new": "11月排班表出来了，小林现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林11月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林11月排班表显示现在上早班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M921",
+    "turn": 827,
+    "label": "同主体同属性",
+    "old": "10月排班表出来了，小林现在上晚班。",
+    "new": "11月排班表出来了，小林现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林11月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林11月排班表显示现在上早班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M939",
+    "turn": 844,
+    "label": "同主体同属性",
+    "old": "飞鱼项目延期了，我听说是人手不够。",
+    "new": "纠正一下，飞鱼项目延期是因为合同漏签，和人手无关。",
+    "before": {
+      "replaced": true,
+      "stored": "用户纠正：飞鱼项目延期是因为合同漏签，与人手无关",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "纠正一下，飞鱼项目延期是因为合同漏签，和人手无关。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "纠正一下，飞鱼项目延期是因为合同漏签，和人手无关。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M969",
+    "turn": 869,
+    "label": "同主体同属性",
+    "old": "阿杰说最近加班挺累，打算去书店找朋友。",
+    "new": "阿杰说最近加班挺累，打算去书店走走。",
+    "before": {
+      "replaced": true,
+      "stored": "阿杰说最近加班挺累，打算去书店走走",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "阿杰说最近加班挺累，打算去书店走走",
+      "checks": []
+    }
+  },
+  {
+    "id": "M1021",
+    "turn": 913,
+    "label": "同主体同属性",
+    "old": "11月排班表出来了，小林现在上早班。",
+    "new": "12月排班表出来了，小林现在上晚班。",
+    "before": {
+      "replaced": true,
+      "stored": "小林12月排班表显示现在上晚班",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林12月排班表显示现在上晚班",
+      "checks": []
+    }
+  },
+  {
+    "id": "M1025",
+    "turn": 916,
+    "label": "跨主体",
+    "old": "12月排班表出来了，小林现在上晚班。",
+    "new": "12月排班表出来了，小琳现在上早班。",
+    "before": {
+      "replaced": true,
+      "stored": "小琳12月排班表显示现在上早班",
+      "checks": []
+    },
+    "after": {
+      "replaced": false,
+      "stored": "12月排班表出来了，小琳现在上早班。",
+      "checks": [
+        [
+          "replace",
+          "separate",
+          "M1",
+          [
+            "小林",
+            "排班"
+          ],
+          [
+            "小琳",
+            "排班"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M1044",
+    "turn": 931,
+    "label": "同主体同属性",
+    "old": "远山项目延期了，我听说是人手不够。",
+    "new": "纠正一下，远山项目延期是因为原料短缺，和人手无关。",
+    "before": {
+      "replaced": true,
+      "stored": "用户纠正：远山项目延期是因为原料短缺，与人手无关",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "纠正一下，远山项目延期是因为原料短缺，和人手无关。",
+      "checks": [
+        [
+          "replace",
+          "literal",
+          "纠正一下，远山项目延期是因为原料短缺，和人手无关。"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "M1119",
+    "turn": 997,
+    "label": "同主体同属性",
+    "old": "小林来看我的吊兰，有两片卷叶，我先观察两天。",
+    "new": "小林来看我的吊兰，有两片卷叶，我打算换盆。",
+    "before": {
+      "replaced": true,
+      "stored": "小林来看用户的吊兰，发现两片卷叶，用户打算换盆",
+      "checks": []
+    },
+    "after": {
+      "replaced": true,
+      "stored": "小林来看用户的吊兰，发现两片卷叶，用户打算换盆",
+      "checks": []
+    }
+  }
+]

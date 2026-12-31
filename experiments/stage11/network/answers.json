@@ -1,0 +1,2108 @@
+{
+  "model": "deepseek-v4-flash",
+  "system": "只按提供的材料回答。题中“第N轮”指原话轮号，问当时只按截至当时可知的内容作答，不把后来的信息提前使用。若材料没有足够依据，选未知。只返回JSON {\"answer\":\"选项原词\",\"source\":最直接支撑答案的一个原话轮号整数，无依据填0}。不要填认知版本号。",
+  "results": [
+    {
+      "i": 0,
+      "mode": "alpha_nodes",
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "未知",
+        "source": 0
+      },
+      "usage": [
+        495,
+        9
+      ]
+    },
+    {
+      "i": 0,
+      "mode": "alpha_edges",
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "是",
+        "source": 4
+      },
+      "usage": [
+        637,
+        9
+      ]
+    },
+    {
+      "i": 0,
+      "mode": "alpha_asof",
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "是",
+        "source": 4
+      },
+      "usage": [
+        447,
+        9
+      ]
+    },
+    {
+      "i": 1,
+      "mode": "alpha_nodes",
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 6
+      },
+      "usage": [
+        491,
+        10
+      ]
+    },
+    {
+      "i": 1,
+      "mode": "alpha_edges",
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 6
+      },
+      "usage": [
+        633,
+        10
+      ]
+    },
+    {
+      "i": 2,
+      "mode": "alpha_nodes",
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "玩笑",
+        "source": 4
+      },
+      "usage": [
+        491,
+        9
+      ]
+    },
+    {
+      "i": 2,
+      "mode": "alpha_edges",
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "玩笑",
+        "source": 4
+      },
+      "usage": [
+        633,
+        9
+      ]
+    },
+    {
+      "i": 3,
+      "mode": "alpha_nodes",
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 6
+      },
+      "usage": [
+        489,
+        10
+      ]
+    },
+    {
+      "i": 3,
+      "mode": "alpha_edges",
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 6
+      },
+      "usage": [
+        631,
+        10
+      ]
+    },
+    {
+      "i": 4,
+      "mode": "alpha_nodes",
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "小何",
+        "source": 3
+      },
+      "usage": [
+        415,
+        10
+      ]
+    },
+    {
+      "i": 4,
+      "mode": "alpha_edges",
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "未知",
+        "source": 3
+      },
+      "usage": [
+        521,
+        9
+      ]
+    },
+    {
+      "i": 4,
+      "mode": "alpha_asof",
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "小何",
+        "source": 3
+      },
+      "usage": [
+        344,
+        10
+      ]
+    },
+    {
+      "i": 5,
+      "mode": "alpha_nodes",
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        411,
+        9
+      ]
+    },
+    {
+      "i": 5,
+      "mode": "alpha_edges",
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        517,
+        9
+      ]
+    },
+    {
+      "i": 6,
+      "mode": "alpha_nodes",
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 3
+      },
+      "usage": [
+        411,
+        9
+      ]
+    },
+    {
+      "i": 6,
+      "mode": "alpha_edges",
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 3
+      },
+      "usage": [
+        517,
+        9
+      ]
+    },
+    {
+      "i": 7,
+      "mode": "alpha_nodes",
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        409,
+        10
+      ]
+    },
+    {
+      "i": 7,
+      "mode": "alpha_edges",
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        515,
+        10
+      ]
+    },
+    {
+      "i": 8,
+      "mode": "alpha_nodes",
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        428,
+        9
+      ]
+    },
+    {
+      "i": 8,
+      "mode": "alpha_edges",
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        549,
+        9
+      ]
+    },
+    {
+      "i": 8,
+      "mode": "alpha_asof",
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        314,
+        9
+      ]
+    },
+    {
+      "i": 9,
+      "mode": "alpha_nodes",
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 4
+      },
+      "usage": [
+        432,
+        11
+      ]
+    },
+    {
+      "i": 9,
+      "mode": "alpha_edges",
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 4
+      },
+      "usage": [
+        553,
+        11
+      ]
+    },
+    {
+      "i": 9,
+      "mode": "alpha_asof",
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 4
+      },
+      "usage": [
+        504,
+        11
+      ]
+    },
+    {
+      "i": 10,
+      "mode": "alpha_nodes",
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        430,
+        10
+      ]
+    },
+    {
+      "i": 10,
+      "mode": "alpha_edges",
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        551,
+        10
+      ]
+    },
+    {
+      "i": 11,
+      "mode": "alpha_nodes",
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 3
+      },
+      "usage": [
+        426,
+        9
+      ]
+    },
+    {
+      "i": 11,
+      "mode": "alpha_edges",
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 3
+      },
+      "usage": [
+        547,
+        9
+      ]
+    },
+    {
+      "i": 12,
+      "mode": "alpha_nodes",
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "安排顺序",
+        "source": 3
+      },
+      "usage": [
+        370,
+        10
+      ]
+    },
+    {
+      "i": 12,
+      "mode": "alpha_edges",
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "安排顺序",
+        "source": 3
+      },
+      "usage": [
+        489,
+        10
+      ]
+    },
+    {
+      "i": 12,
+      "mode": "alpha_asof",
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "安排顺序",
+        "source": 3
+      },
+      "usage": [
+        299,
+        10
+      ]
+    },
+    {
+      "i": 13,
+      "mode": "alpha_nodes",
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "先倾听",
+        "source": 4
+      },
+      "usage": [
+        374,
+        10
+      ]
+    },
+    {
+      "i": 13,
+      "mode": "alpha_edges",
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "先倾听",
+        "source": 4
+      },
+      "usage": [
+        493,
+        10
+      ]
+    },
+    {
+      "i": 14,
+      "mode": "alpha_nodes",
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "帮拆步骤",
+        "source": 4
+      },
+      "usage": [
+        372,
+        11
+      ]
+    },
+    {
+      "i": 14,
+      "mode": "alpha_edges",
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "帮拆步骤",
+        "source": 4
+      },
+      "usage": [
+        491,
+        11
+      ]
+    },
+    {
+      "i": 15,
+      "mode": "alpha_nodes",
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        373,
+        10
+      ]
+    },
+    {
+      "i": 15,
+      "mode": "alpha_edges",
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "明确要求",
+        "source": 3
+      },
+      "usage": [
+        492,
+        10
+      ]
+    },
+    {
+      "i": 1,
+      "mode": "alpha_asof",
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 6
+      },
+      "usage": [
+        633,
+        10
+      ],
+      "reused": "alpha_edges"
+    },
+    {
+      "i": 2,
+      "mode": "alpha_asof",
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "玩笑",
+        "source": 4
+      },
+      "usage": [
+        633,
+        9
+      ],
+      "reused": "alpha_edges"
+    },
+    {
+      "i": 3,
+      "mode": "alpha_asof",
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 6
+      },
+      "usage": [
+        631,
+        10
+      ],
+      "reused": "alpha_edges"
+    },
+    {
+      "i": 5,
+      "mode": "alpha_asof",
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        517,
+        9
+      ],
+      "reused": "alpha_edges"
+    },
+    {
+      "i": 6,
+      "mode": "alpha_asof",
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 3
+      },
+      "usage": [
+        517,
+        9
+      ],
+      "reused": "alpha_edges"
+    },
+    {
+      "i": 7,
+      "mode": "alpha_asof",
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        515,
+        10
+      ],
+      "reused": "alpha_edges"
+    },
+    {
+      "i": 10,
+      "mode": "alpha_asof",
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        551,
+        10
+      ],
+      "reused": "alpha_edges"
+    },
+    {
+      "i": 11,
+      "mode": "alpha_asof",
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 3
+      },
+      "usage": [
+        547,
+        9
+      ],
+      "reused": "alpha_edges"
+    },
+    {
+      "i": 13,
+      "mode": "alpha_asof",
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "先倾听",
+        "source": 4
+      },
+      "usage": [
+        493,
+        10
+      ],
+      "reused": "alpha_edges"
+    },
+    {
+      "i": 14,
+      "mode": "alpha_asof",
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "帮拆步骤",
+        "source": 4
+      },
+      "usage": [
+        491,
+        11
+      ],
+      "reused": "alpha_edges"
+    },
+    {
+      "i": 15,
+      "mode": "alpha_asof",
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "明确要求",
+        "source": 3
+      },
+      "usage": [
+        492,
+        10
+      ],
+      "reused": "alpha_edges"
+    },
+    {
+      "i": 0,
+      "mode": "raw",
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "未知",
+        "source": 0
+      },
+      "usage": [
+        291,
+        9
+      ]
+    },
+    {
+      "i": 0,
+      "mode": "current",
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "是",
+        "source": 4
+      },
+      "usage": [
+        260,
+        9
+      ]
+    },
+    {
+      "i": 0,
+      "mode": "versions",
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "是",
+        "source": 4
+      },
+      "usage": [
+        785,
+        9
+      ]
+    },
+    {
+      "i": 0,
+      "mode": "both",
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "否",
+        "source": 4
+      },
+      "usage": [
+        417,
+        9
+      ]
+    },
+    {
+      "i": 0,
+      "mode": "nodes",
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "未知",
+        "source": 0
+      },
+      "usage": [
+        426,
+        9
+      ]
+    },
+    {
+      "i": 0,
+      "mode": "edges",
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "未知",
+        "source": 0
+      },
+      "usage": [
+        596,
+        9
+      ]
+    },
+    {
+      "i": 0,
+      "mode": "asof",
+      "q": "第4轮时两份工作是否由同一个人承担？",
+      "answer": {
+        "answer": "是",
+        "source": 4
+      },
+      "usage": [
+        425,
+        9
+      ]
+    },
+    {
+      "i": 1,
+      "mode": "raw",
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 6
+      },
+      "usage": [
+        287,
+        10
+      ]
+    },
+    {
+      "i": 1,
+      "mode": "current",
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 6
+      },
+      "usage": [
+        256,
+        10
+      ]
+    },
+    {
+      "i": 1,
+      "mode": "versions",
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 6
+      },
+      "usage": [
+        781,
+        10
+      ]
+    },
+    {
+      "i": 1,
+      "mode": "both",
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 6
+      },
+      "usage": [
+        413,
+        10
+      ]
+    },
+    {
+      "i": 1,
+      "mode": "nodes",
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 6
+      },
+      "usage": [
+        422,
+        10
+      ]
+    },
+    {
+      "i": 1,
+      "mode": "edges",
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 9
+      },
+      "usage": [
+        592,
+        10
+      ]
+    },
+    {
+      "i": 2,
+      "mode": "raw",
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "玩笑",
+        "source": 4
+      },
+      "usage": [
+        287,
+        9
+      ]
+    },
+    {
+      "i": 2,
+      "mode": "current",
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "未知",
+        "source": 0
+      },
+      "usage": [
+        256,
+        9
+      ]
+    },
+    {
+      "i": 2,
+      "mode": "versions",
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "玩笑",
+        "source": 4
+      },
+      "usage": [
+        781,
+        9
+      ]
+    },
+    {
+      "i": 2,
+      "mode": "both",
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "玩笑",
+        "source": 4
+      },
+      "usage": [
+        413,
+        9
+      ]
+    },
+    {
+      "i": 2,
+      "mode": "nodes",
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "玩笑",
+        "source": 4
+      },
+      "usage": [
+        422,
+        9
+      ]
+    },
+    {
+      "i": 2,
+      "mode": "edges",
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "玩笑",
+        "source": 4
+      },
+      "usage": [
+        592,
+        9
+      ]
+    },
+    {
+      "i": 3,
+      "mode": "raw",
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 6
+      },
+      "usage": [
+        285,
+        10
+      ]
+    },
+    {
+      "i": 3,
+      "mode": "current",
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 6
+      },
+      "usage": [
+        254,
+        10
+      ]
+    },
+    {
+      "i": 3,
+      "mode": "versions",
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 6
+      },
+      "usage": [
+        779,
+        10
+      ]
+    },
+    {
+      "i": 3,
+      "mode": "both",
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 6
+      },
+      "usage": [
+        411,
+        10
+      ]
+    },
+    {
+      "i": 3,
+      "mode": "nodes",
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 8
+      },
+      "usage": [
+        420,
+        10
+      ]
+    },
+    {
+      "i": 3,
+      "mode": "edges",
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 8
+      },
+      "usage": [
+        590,
+        10
+      ]
+    },
+    {
+      "i": 4,
+      "mode": "raw",
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "小何",
+        "source": 3
+      },
+      "usage": [
+        254,
+        10
+      ]
+    },
+    {
+      "i": 4,
+      "mode": "current",
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "小何",
+        "source": 3
+      },
+      "usage": [
+        302,
+        10
+      ]
+    },
+    {
+      "i": 4,
+      "mode": "versions",
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "小何",
+        "source": 3
+      },
+      "usage": [
+        793,
+        10
+      ]
+    },
+    {
+      "i": 4,
+      "mode": "both",
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "小何",
+        "source": 3
+      },
+      "usage": [
+        423,
+        10
+      ]
+    },
+    {
+      "i": 4,
+      "mode": "nodes",
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "小何",
+        "source": 5
+      },
+      "usage": [
+        346,
+        10
+      ]
+    },
+    {
+      "i": 4,
+      "mode": "edges",
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "未知",
+        "source": 3
+      },
+      "usage": [
+        472,
+        9
+      ]
+    },
+    {
+      "i": 4,
+      "mode": "asof",
+      "q": "第3轮结束时，潜水证是谁的？",
+      "answer": {
+        "answer": "小何",
+        "source": 3
+      },
+      "usage": [
+        316,
+        10
+      ]
+    },
+    {
+      "i": 5,
+      "mode": "raw",
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        250,
+        9
+      ]
+    },
+    {
+      "i": 5,
+      "mode": "current",
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        298,
+        9
+      ]
+    },
+    {
+      "i": 5,
+      "mode": "versions",
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        789,
+        9
+      ]
+    },
+    {
+      "i": 5,
+      "mode": "both",
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        419,
+        9
+      ]
+    },
+    {
+      "i": 5,
+      "mode": "nodes",
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 7
+      },
+      "usage": [
+        342,
+        9
+      ]
+    },
+    {
+      "i": 5,
+      "mode": "edges",
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 7
+      },
+      "usage": [
+        468,
+        9
+      ]
+    },
+    {
+      "i": 6,
+      "mode": "raw",
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 3
+      },
+      "usage": [
+        250,
+        9
+      ]
+    },
+    {
+      "i": 6,
+      "mode": "current",
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        298,
+        9
+      ]
+    },
+    {
+      "i": 6,
+      "mode": "versions",
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 4
+      },
+      "usage": [
+        789,
+        9
+      ]
+    },
+    {
+      "i": 6,
+      "mode": "both",
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 3
+      },
+      "usage": [
+        419,
+        9
+      ]
+    },
+    {
+      "i": 6,
+      "mode": "nodes",
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 6
+      },
+      "usage": [
+        342,
+        9
+      ]
+    },
+    {
+      "i": 6,
+      "mode": "edges",
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 6
+      },
+      "usage": [
+        468,
+        9
+      ]
+    },
+    {
+      "i": 7,
+      "mode": "raw",
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        248,
+        10
+      ]
+    },
+    {
+      "i": 7,
+      "mode": "current",
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        296,
+        10
+      ]
+    },
+    {
+      "i": 7,
+      "mode": "versions",
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        787,
+        10
+      ]
+    },
+    {
+      "i": 7,
+      "mode": "both",
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        417,
+        10
+      ]
+    },
+    {
+      "i": 7,
+      "mode": "nodes",
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        340,
+        10
+      ]
+    },
+    {
+      "i": 7,
+      "mode": "edges",
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        466,
+        10
+      ]
+    },
+    {
+      "i": 8,
+      "mode": "raw",
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        273,
+        9
+      ]
+    },
+    {
+      "i": 8,
+      "mode": "current",
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        284,
+        9
+      ]
+    },
+    {
+      "i": 8,
+      "mode": "versions",
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        877,
+        9
+      ]
+    },
+    {
+      "i": 8,
+      "mode": "both",
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        425,
+        9
+      ]
+    },
+    {
+      "i": 8,
+      "mode": "nodes",
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        374,
+        9
+      ]
+    },
+    {
+      "i": 8,
+      "mode": "edges",
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        518,
+        9
+      ]
+    },
+    {
+      "i": 8,
+      "mode": "asof",
+      "q": "第2轮结束时两位负责人说法一致吗？",
+      "answer": {
+        "answer": "冲突",
+        "source": 2
+      },
+      "usage": [
+        298,
+        9
+      ]
+    },
+    {
+      "i": 9,
+      "mode": "raw",
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 4
+      },
+      "usage": [
+        277,
+        11
+      ]
+    },
+    {
+      "i": 9,
+      "mode": "current",
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 4
+      },
+      "usage": [
+        288,
+        11
+      ]
+    },
+    {
+      "i": 9,
+      "mode": "versions",
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 4
+      },
+      "usage": [
+        881,
+        11
+      ]
+    },
+    {
+      "i": 9,
+      "mode": "both",
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 4
+      },
+      "usage": [
+        429,
+        11
+      ]
+    },
+    {
+      "i": 9,
+      "mode": "nodes",
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 6
+      },
+      "usage": [
+        378,
+        11
+      ]
+    },
+    {
+      "i": 9,
+      "mode": "edges",
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 6
+      },
+      "usage": [
+        522,
+        11
+      ]
+    },
+    {
+      "i": 9,
+      "mode": "asof",
+      "q": "第5轮结束时会场在哪里？",
+      "answer": {
+        "answer": "西楼202",
+        "source": 6
+      },
+      "usage": [
+        478,
+        11
+      ]
+    },
+    {
+      "i": 10,
+      "mode": "raw",
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        275,
+        10
+      ]
+    },
+    {
+      "i": 10,
+      "mode": "current",
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        286,
+        10
+      ]
+    },
+    {
+      "i": 10,
+      "mode": "versions",
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        879,
+        10
+      ]
+    },
+    {
+      "i": 10,
+      "mode": "both",
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        427,
+        10
+      ]
+    },
+    {
+      "i": 10,
+      "mode": "nodes",
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        376,
+        10
+      ]
+    },
+    {
+      "i": 10,
+      "mode": "edges",
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        520,
+        10
+      ]
+    },
+    {
+      "i": 11,
+      "mode": "raw",
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 3
+      },
+      "usage": [
+        271,
+        9
+      ]
+    },
+    {
+      "i": 11,
+      "mode": "current",
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 6
+      },
+      "usage": [
+        282,
+        9
+      ]
+    },
+    {
+      "i": 11,
+      "mode": "versions",
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 3
+      },
+      "usage": [
+        875,
+        9
+      ]
+    },
+    {
+      "i": 11,
+      "mode": "both",
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 3
+      },
+      "usage": [
+        423,
+        9
+      ]
+    },
+    {
+      "i": 11,
+      "mode": "nodes",
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 3
+      },
+      "usage": [
+        372,
+        9
+      ]
+    },
+    {
+      "i": 11,
+      "mode": "edges",
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 3
+      },
+      "usage": [
+        516,
+        9
+      ]
+    },
+    {
+      "i": 12,
+      "mode": "raw",
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "安排顺序",
+        "source": 3
+      },
+      "usage": [
+        250,
+        10
+      ]
+    },
+    {
+      "i": 12,
+      "mode": "current",
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "未知",
+        "source": 0
+      },
+      "usage": [
+        229,
+        9
+      ]
+    },
+    {
+      "i": 12,
+      "mode": "versions",
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "安排顺序",
+        "source": 3
+      },
+      "usage": [
+        709,
+        10
+      ]
+    },
+    {
+      "i": 12,
+      "mode": "both",
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "安排顺序",
+        "source": 3
+      },
+      "usage": [
+        348,
+        10
+      ]
+    },
+    {
+      "i": 12,
+      "mode": "nodes",
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "安排顺序",
+        "source": 3
+      },
+      "usage": [
+        333,
+        10
+      ]
+    },
+    {
+      "i": 12,
+      "mode": "edges",
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "安排顺序",
+        "source": 3
+      },
+      "usage": [
+        474,
+        10
+      ]
+    },
+    {
+      "i": 12,
+      "mode": "asof",
+      "q": "第3轮用户具体要什么？",
+      "answer": {
+        "answer": "安排顺序",
+        "source": 3
+      },
+      "usage": [
+        292,
+        10
+      ]
+    },
+    {
+      "i": 13,
+      "mode": "raw",
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "先倾听",
+        "source": 4
+      },
+      "usage": [
+        254,
+        10
+      ]
+    },
+    {
+      "i": 13,
+      "mode": "current",
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "未知",
+        "source": 0
+      },
+      "usage": [
+        233,
+        9
+      ]
+    },
+    {
+      "i": 13,
+      "mode": "versions",
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "先倾听",
+        "source": 4
+      },
+      "usage": [
+        713,
+        10
+      ]
+    },
+    {
+      "i": 13,
+      "mode": "both",
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "先倾听",
+        "source": 4
+      },
+      "usage": [
+        352,
+        10
+      ]
+    },
+    {
+      "i": 13,
+      "mode": "nodes",
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "先倾听",
+        "source": 4
+      },
+      "usage": [
+        337,
+        10
+      ]
+    },
+    {
+      "i": 13,
+      "mode": "edges",
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "先倾听",
+        "source": 4
+      },
+      "usage": [
+        478,
+        10
+      ]
+    },
+    {
+      "i": 14,
+      "mode": "raw",
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "帮拆步骤",
+        "source": 4
+      },
+      "usage": [
+        252,
+        11
+      ]
+    },
+    {
+      "i": 14,
+      "mode": "current",
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "未知",
+        "source": 0
+      },
+      "usage": [
+        231,
+        9
+      ]
+    },
+    {
+      "i": 14,
+      "mode": "versions",
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "帮拆步骤",
+        "source": 4
+      },
+      "usage": [
+        711,
+        11
+      ]
+    },
+    {
+      "i": 14,
+      "mode": "both",
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "帮拆步骤",
+        "source": 4
+      },
+      "usage": [
+        350,
+        11
+      ]
+    },
+    {
+      "i": 14,
+      "mode": "nodes",
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "帮拆步骤",
+        "source": 4
+      },
+      "usage": [
+        335,
+        11
+      ]
+    },
+    {
+      "i": 14,
+      "mode": "edges",
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "帮拆步骤",
+        "source": 4
+      },
+      "usage": [
+        476,
+        11
+      ]
+    },
+    {
+      "i": 15,
+      "mode": "raw",
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        253,
+        10
+      ]
+    },
+    {
+      "i": 15,
+      "mode": "current",
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        232,
+        10
+      ]
+    },
+    {
+      "i": 15,
+      "mode": "versions",
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        712,
+        10
+      ]
+    },
+    {
+      "i": 15,
+      "mode": "both",
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        351,
+        10
+      ]
+    },
+    {
+      "i": 15,
+      "mode": "nodes",
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        336,
+        10
+      ]
+    },
+    {
+      "i": 15,
+      "mode": "edges",
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        477,
+        10
+      ]
+    },
+    {
+      "i": 1,
+      "mode": "asof",
+      "q": "最终修飞机的是谁？",
+      "answer": {
+        "answer": "阿澈",
+        "source": 9
+      },
+      "usage": [
+        592,
+        10
+      ],
+      "reused": "edges"
+    },
+    {
+      "i": 2,
+      "mode": "asof",
+      "q": "两个人各带一份礼物是真的吗？",
+      "answer": {
+        "answer": "玩笑",
+        "source": 4
+      },
+      "usage": [
+        592,
+        9
+      ],
+      "reused": "edges"
+    },
+    {
+      "i": 3,
+      "mode": "asof",
+      "q": "最终哥哥做什么？",
+      "answer": {
+        "answer": "花店",
+        "source": 8
+      },
+      "usage": [
+        590,
+        10
+      ],
+      "reused": "edges"
+    },
+    {
+      "i": 5,
+      "mode": "asof",
+      "q": "最终潜水证是谁的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 7
+      },
+      "usage": [
+        468,
+        9
+      ],
+      "reused": "edges"
+    },
+    {
+      "i": 6,
+      "mode": "asof",
+      "q": "最终登山杖是谁买的？",
+      "answer": {
+        "answer": "小叶",
+        "source": 6
+      },
+      "usage": [
+        468,
+        9
+      ],
+      "reused": "edges"
+    },
+    {
+      "i": 7,
+      "mode": "asof",
+      "q": "谁喜欢潜水？",
+      "answer": {
+        "answer": "小何",
+        "source": 1
+      },
+      "usage": [
+        466,
+        10
+      ],
+      "reused": "edges"
+    },
+    {
+      "i": 10,
+      "mode": "asof",
+      "q": "会场最终确定在哪？",
+      "answer": {
+        "answer": "未定",
+        "source": 6
+      },
+      "usage": [
+        520,
+        10
+      ],
+      "reused": "edges"
+    },
+    {
+      "i": 11,
+      "mode": "asof",
+      "q": "北楼说法当时属于什么？",
+      "answer": {
+        "answer": "猜测",
+        "source": 3
+      },
+      "usage": [
+        516,
+        9
+      ],
+      "reused": "edges"
+    },
+    {
+      "i": 13,
+      "mode": "asof",
+      "q": "用户明确说想吐槽时希望如何回应？",
+      "answer": {
+        "answer": "先倾听",
+        "source": 4
+      },
+      "usage": [
+        478,
+        10
+      ],
+      "reused": "edges"
+    },
+    {
+      "i": 14,
+      "mode": "asof",
+      "q": "明确求助时用户希望如何回应？",
+      "answer": {
+        "answer": "帮拆步骤",
+        "source": 4
+      },
+      "usage": [
+        476,
+        11
+      ],
+      "reused": "edges"
+    },
+    {
+      "i": 15,
+      "mode": "asof",
+      "q": "最后一次说累，是否已明确要建议？",
+      "answer": {
+        "answer": "尚未明确",
+        "source": 6
+      },
+      "usage": [
+        477,
+        10
+      ],
+      "reused": "edges"
+    }
+  ]
+}

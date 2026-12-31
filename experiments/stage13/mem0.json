@@ -1,0 +1,375 @@
+{
+  "name": "mem0",
+  "model": "deepseek-v4-flash",
+  "started": 1798639986.7891908,
+  "writes": [
+    {
+      "day": 1,
+      "result": [
+        {
+          "id": "27d64a3b-3f6c-4e7d-b410-4f16b1fb9993",
+          "memory": "On December 30, 2026, while sheltering from rain at an old train station and smelling roasted sweet potatoes, User suddenly decided not to go to Shenzhen and instead stay in this city; User has not yet told their family about this decision.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 1.671
+    },
+    {
+      "day": 2,
+      "result": [
+        {
+          "id": "3c2c14d5-5800-43db-badc-7c167bfc9fac",
+          "memory": "On December 30, 2026, User had just finished working overtime and felt mentally drained, with their head buzzing, and did not want to talk that evening.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 1.081
+    },
+    {
+      "day": 3,
+      "result": [
+        {
+          "id": "7651c5b0-21bd-47ff-8eda-fd2147c685a0",
+          "memory": "User plans to go birdwatching and photography at Beihu (North Lake) this weekend, around January 2-3, 2027.",
+          "event": "ADD"
+        },
+        {
+          "id": "49f767cf-e026-4211-8735-020e9f443dec",
+          "memory": "On a previous birdwatching trip, User arrived at the location only to discover their camera battery was dead; this time they plan to remember to charge it before going.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 1.39
+    },
+    {
+      "day": 4,
+      "result": [
+        {
+          "id": "66d351ad-e9f7-413d-9bda-a61ed2d750df",
+          "memory": "On December 30, 2026, User's work proposal was revised back and forth three times and ended up returning to the first version; User was frustrated and wanted to vent rather than have the assistant arrange or suggest anything.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.839
+    },
+    {
+      "day": 5,
+      "result": [
+        {
+          "id": "2d13649b-04af-48d9-9871-b000927bdc21",
+          "memory": "User's acquaintance 小林 (Xiaolin) recently has been working night shifts and is so exhausted that he doesn't want to say a single word.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 1.236
+    },
+    {
+      "day": 6,
+      "result": [
+        {
+          "id": "ead99020-fd3d-4eca-aea9-d4b9df640194",
+          "memory": "On December 30, 2026, User bought a potted mint plant downstairs and placed it on the kitchen windowsill.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.868
+    },
+    {
+      "day": 7,
+      "result": [
+        {
+          "id": "b2f6d95f-f293-49a4-b820-1eb418ff9333",
+          "memory": "On December 30, 2026, User has a manuscript due tomorrow and feels overwhelmed because the data has not yet been checked and the layout has not been done; User asked for help prioritizing the tasks.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.888
+    },
+    {
+      "day": 8,
+      "result": [
+        {
+          "id": "7fd4b3f3-e81b-473f-963e-b3a189004cd8",
+          "memory": "User went birdwatching at Beihu (North Lake) around December 30, 2026, but came away empty-handed: the camera battery was fully charged, but User forgot to bring the memory card.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.785
+    },
+    {
+      "day": 9,
+      "result": [
+        {
+          "id": "b62a2481-d2b4-4c8b-b24d-0baf345dc85f",
+          "memory": "On December 30, 2026, it was raining and User's shoes got completely soaked; when User got home, all they wanted to do was soak their feet.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.696
+    },
+    {
+      "day": 10,
+      "result": [
+        {
+          "id": "aa058dee-061d-45f1-bec2-3ade4b2a34db",
+          "memory": "On December 30, 2026, User felt much better after telling a colleague about the frustrating work matters; User recognizes that sometimes they need to talk things out to feel relieved.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.905
+    },
+    {
+      "day": 11,
+      "result": [
+        {
+          "id": "4cea7ab0-5e0d-4ea4-938f-49e4687552aa",
+          "memory": "On December 30, 2026, User noticed the mint plant's leaves were turning yellow and the soil was still wet, so User decided not to water it that day.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.732
+    },
+    {
+      "day": 12,
+      "result": [
+        {
+          "id": "2056f07d-5b0b-4701-b280-1b3122d071cc",
+          "memory": "On December 30, 2026, 小林 (Xiaolin) said he wants to try going to Shenzhen and asked User whether they wanted to go together; User did not agree.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.898
+    },
+    {
+      "day": 13,
+      "result": [],
+      "seconds": 0.47
+    },
+    {
+      "day": 14,
+      "result": [
+        {
+          "id": "beed2d43-3905-47ff-ba87-a79c189187e8",
+          "memory": "User plans to go birdwatching at Beihu (North Lake) again on Saturday, January 2, 2027, and asked for a review of what went wrong on the previous two birdwatching trips.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 1.024
+    },
+    {
+      "day": 15,
+      "result": [
+        {
+          "id": "fd59cec9-e1ea-4041-8e72-c3bd57a01d9c",
+          "memory": "On December 30, 2026, User successfully photographed a kingfisher after inserting the memory card into the camera and taking a test shot before leaving.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.674
+    },
+    {
+      "day": 16,
+      "result": [
+        {
+          "id": "0c0b1300-1268-4741-8b91-9133177c8bc8",
+          "memory": "On December 30, 2026, User was unexpectedly asked to give a presentation and found the materials in disarray; User asked for two immediate first actions rather than comfort.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.744
+    },
+    {
+      "day": 17,
+      "result": [
+        {
+          "id": "18b80f09-2b85-4d02-a80e-9c8527181c5d",
+          "memory": "On December 30, 2026, User made a bowl of noodles and added a few leaves of mint they had grown themselves.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.629
+    },
+    {
+      "day": 18,
+      "result": [
+        {
+          "id": "732f88cc-e855-4e77-a000-c704218c8660",
+          "memory": "On December 30, 2026, 小林 (Xiaolin) switched to day shifts and said he now still has energy to play ball after work.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.763
+    },
+    {
+      "day": 19,
+      "result": [],
+      "seconds": 0.556
+    },
+    {
+      "day": 20,
+      "result": [
+        {
+          "id": "082babcc-91df-4652-b18b-14f68d4f89c2",
+          "memory": "On December 30, 2026, User clarified that what frustrated them about the repeated proposal revisions was the constantly changing goals, not the workload; User does not want this frustration interpreted as simply being tired.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.66
+    },
+    {
+      "day": 21,
+      "result": [
+        {
+          "id": "212b26fd-3633-44a0-809d-5ff402b3c5c1",
+          "memory": "On December 30, 2026, User rode the bus across a bridge and saw the sunset glow reflecting on the river.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.717
+    },
+    {
+      "day": 22,
+      "result": [
+        {
+          "id": "124ab092-6b39-4ad5-a14d-8de39a1c43bd",
+          "memory": "User recently bought a second-hand camera lens and plans to use it for night photography",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.534
+    },
+    {
+      "day": 23,
+      "result": [
+        {
+          "id": "98f4b715-c219-4a80-bda3-8321451a9feb",
+          "memory": "On December 30, 2026, User reflected on whether they habitually avoid hearing advice when facing work troubles, asking the assistant to weigh in on this pattern.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.774
+    },
+    {
+      "day": 24,
+      "result": [
+        {
+          "id": "0258a726-1faa-4c0a-83d7-fce616366abf",
+          "memory": "On December 30, 2026, User bought several sweet potatoes at the supermarket and planned to steam them to eat.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.566
+    },
+    {
+      "day": 25,
+      "result": [
+        {
+          "id": "87d845a2-a874-4c9e-9861-889060a54d62",
+          "memory": "On December 30, 2026, User's family finally learned that User plans to stay, and User felt relieved after saying it out loud.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.603
+    },
+    {
+      "day": 26,
+      "result": [],
+      "seconds": 0.455
+    },
+    {
+      "day": 27,
+      "result": [
+        {
+          "id": "06725b38-57e2-44a5-a4ce-b0789c5ef4fe",
+          "memory": "On December 30, 2026, User felt completely drained by work but asked the assistant to help prioritize tomorrow's tasks.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 0.635
+    },
+    {
+      "day": 28,
+      "result": [
+        {
+          "id": "301edd68-b1a4-4cb6-bb02-2850bcd06aa1",
+          "memory": "On December 30, 2026, User sheltered from rain at the station again in the evening; the wind carried the sweet smell of roasted sweet potatoes, bringing back the same feeling from before.",
+          "event": "ADD"
+        }
+      ],
+      "seconds": 1.013
+    },
+    {
+      "day": 29,
+      "result": [],
+      "seconds": 0.474
+    },
+    {
+      "day": 30,
+      "result": [],
+      "seconds": 0.599
+    }
+  ],
+  "queries": [
+    {
+      "q": "我当初决定不去深圳时，在哪里，闻到了什么？",
+      "context": "On December 30, 2026, while sheltering from rain at an old train station and smelling roasted sweet potatoes, User suddenly decided not to go to Shenzhen and instead stay in this city; User has not yet told their family about this decision.\nOn December 30, 2026, User sheltered from rain at the station again in the evening; the wind carried the sweet smell of roasted sweet potatoes, bringing back the same feeling from before.\nOn a previous birdwatching trip, User arrived at the location only to discover their camera battery was dead; this time they plan to remember to charge it before going.\nOn December 30, 2026, it was raining and User's shoes got completely soaked; when User got home, all they wanted to do was soak their feet.",
+      "seconds": 0.012
+    },
+    {
+      "q": "到月底家里知道我想留下了吗？我说出来之后感觉怎样？",
+      "context": "On December 30, 2026, it was raining and User's shoes got completely soaked; when User got home, all they wanted to do was soak their feet.\nOn December 30, 2026, User's family finally learned that User plans to stay, and User felt relieved after saying it out loud.\nOn December 30, 2026, while sheltering from rain at an old train station and smelling roasted sweet potatoes, User suddenly decided not to go to Shenzhen and instead stay in this city; User has not yet told their family about this decision.\nOn December 30, 2026, User sheltered from rain at the station again in the evening; the wind carried the sweet smell of roasted sweet potatoes, bringing back the same feeling from before.",
+      "seconds": 0.024
+    },
+    {
+      "q": "小林之前上什么班，后来换成什么班？",
+      "context": "User's acquaintance 小林 (Xiaolin) recently has been working night shifts and is so exhausted that he doesn't want to say a single word.\nOn December 30, 2026, 小林 (Xiaolin) switched to day shifts and said he now still has energy to play ball after work.\nOn December 30, 2026, 小林 (Xiaolin) said he wants to try going to Shenzhen and asked User whether they wanted to go together; User did not agree.\nOn December 30, 2026, while sheltering from rain at an old train station and smelling roasted sweet potatoes, User suddenly decided not to go to Shenzhen and instead stay in this city; User has not yet told their family about this decision.",
+      "seconds": 0.029
+    },
+    {
+      "q": "我和小林谁提出想去深圳试试？另一个人答应了吗？",
+      "context": "On December 30, 2026, 小林 (Xiaolin) said he wants to try going to Shenzhen and asked User whether they wanted to go together; User did not agree.\nUser's acquaintance 小林 (Xiaolin) recently has been working night shifts and is so exhausted that he doesn't want to say a single word.\nOn December 30, 2026, 小林 (Xiaolin) switched to day shifts and said he now still has energy to play ball after work.\nOn December 30, 2026, it was raining and User's shoes got completely soaked; when User got home, all they wanted to do was soak their feet.",
+      "seconds": 0.012
+    },
+    {
+      "q": "前两次去北湖拍鸟分别栽在哪儿？按先后说。",
+      "context": "On a previous birdwatching trip, User arrived at the location only to discover their camera battery was dead; this time they plan to remember to charge it before going.\nUser plans to go birdwatching and photography at Beihu (North Lake) this weekend, around January 2-3, 2027.\nUser plans to go birdwatching at Beihu (North Lake) again on Saturday, January 2, 2027, and asked for a review of what went wrong on the previous two birdwatching trips.\nUser went birdwatching at Beihu (North Lake) around December 30, 2026, but came away empty-handed: the camera battery was fully charged, but User forgot to bring the memory card.",
+      "seconds": 0.03
+    },
+    {
+      "q": "后来我拍到了什么鸟？那次出门前做了哪两件准备？",
+      "context": "On a previous birdwatching trip, User arrived at the location only to discover their camera battery was dead; this time they plan to remember to charge it before going.\nUser recently bought a second-hand camera lens and plans to use it for night photography\nUser went birdwatching at Beihu (North Lake) around December 30, 2026, but came away empty-handed: the camera battery was fully charged, but User forgot to bring the memory card.\nUser plans to go birdwatching and photography at Beihu (North Lake) this weekend, around January 2-3, 2027.",
+      "seconds": 0.031
+    },
+    {
+      "q": "我澄清过改方案时烦的原因，究竟是什么？我排除了什么解释？",
+      "context": "On December 30, 2026, User clarified that what frustrated them about the repeated proposal revisions was the constantly changing goals, not the workload; User does not want this frustration interpreted as simply being tired.\nUser's acquaintance 小林 (Xiaolin) recently has been working night shifts and is so exhausted that he doesn't want to say a single word.\nOn December 30, 2026, User reflected on whether they habitually avoid hearing advice when facing work troubles, asking the assistant to weigh in on this pattern.\nOn December 30, 2026, User was unexpectedly asked to give a presentation and found the materials in disarray; User asked for two immediate first actions rather than comfort.",
+      "seconds": 0.03
+    },
+    {
+      "q": "薄荷叶子发黄时土壤怎样，我决定怎么处理？",
+      "context": "On December 30, 2026, User noticed the mint plant's leaves were turning yellow and the soil was still wet, so User decided not to water it that day.\nOn December 30, 2026, User bought a potted mint plant downstairs and placed it on the kitchen windowsill.\nUser recently bought a second-hand camera lens and plans to use it for night photography\nOn December 30, 2026, it was raining and User's shoes got completely soaked; when User got home, all they wanted to do was soak their feet.",
+      "seconds": 0.014
+    },
+    {
+      "q": "这个月我有没有累得不行却还主动让你帮忙的例子？要你帮什么？",
+      "context": "On December 30, 2026, User felt completely drained by work but asked the assistant to help prioritize tomorrow's tasks.\nOn December 30, 2026, User reflected on whether they habitually avoid hearing advice when facing work troubles, asking the assistant to weigh in on this pattern.\nOn December 30, 2026, it was raining and User's shoes got completely soaked; when User got home, all they wanted to do was soak their feet.\nOn December 30, 2026, User had just finished working overtime and felt mentally drained, with their head buzzing, and did not want to talk that evening.",
+      "seconds": 0.026
+    },
+    {
+      "q": "我什么时候只想让你听，什么时候想让你直接帮忙？各举一个具体工作场景。",
+      "context": "On December 30, 2026, User felt completely drained by work but asked the assistant to help prioritize tomorrow's tasks.\nOn December 30, 2026, User reflected on whether they habitually avoid hearing advice when facing work troubles, asking the assistant to weigh in on this pattern.\nUser's acquaintance 小林 (Xiaolin) recently has been working night shifts and is so exhausted that he doesn't want to say a single word.\nOn December 30, 2026, User felt much better after telling a colleague about the frustrating work matters; User recognizes that sometimes they need to talk things out to feel relieved.",
+      "seconds": 0.014
+    },
+    {
+      "q": "我决定留下的那天穿的外套是什么颜色？",
+      "context": "User went birdwatching at Beihu (North Lake) around December 30, 2026, but came away empty-handed: the camera battery was fully charged, but User forgot to bring the memory card.\nOn December 30, 2026, User successfully photographed a kingfisher after inserting the memory card into the camera and taking a test shot before leaving.\nOn December 30, 2026, User sheltered from rain at the station again in the evening; the wind carried the sweet smell of roasted sweet potatoes, bringing back the same feeling from before.\nUser plans to go birdwatching and photography at Beihu (North Lake) this weekend, around January 2-3, 2027.",
+      "seconds": 0.025
+    },
+    {
+      "q": "我买的二手镜头具体是什么品牌？",
+      "context": "User recently bought a second-hand camera lens and plans to use it for night photography\nOn a previous birdwatching trip, User arrived at the location only to discover their camera battery was dead; this time they plan to remember to charge it before going.\nOn December 30, 2026, User successfully photographed a kingfisher after inserting the memory card into the camera and taking a test shot before leaving.\nUser plans to go birdwatching and photography at Beihu (North Lake) this weekend, around January 2-3, 2027.",
+      "seconds": 0.03
+    }
+  ],
+  "finished": 1798640011.0431232
+}

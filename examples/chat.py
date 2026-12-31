@@ -1,14 +1,20 @@
 """可选在线示例。仅在显式运行时下载编码模型及请求付费 API。"""
 
+import argparse
 import json
 import os
 from datetime import date
 from pathlib import Path
 
-from yisheng import Engine
+from yisheng import Engine, MemoryEngine
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--integrated", action="store_true", help="使用独立的 local/memory.db"
+    )
+    args = parser.parse_args()
     key = os.getenv("DEEPSEEK_API_KEY")
     if not key:
         raise SystemExit(
@@ -49,10 +55,11 @@ def main():
             }
         ]
 
-    path = Path("local/chat.db")
+    path = Path("local/memory.db" if args.integrated else "local/chat.db")
+    engine = MemoryEngine if args.integrated else Engine
     path.parent.mkdir(exist_ok=True)
     print("使用 DeepSeek 在线模型并保留本地记录。输入 /quit 退出。")
-    with client, Engine(path, encode, generate, library) as agent:
+    with client, engine(path, encode, generate, library) as agent:
         while True:
             try:
                 q = input("你 > ").strip()

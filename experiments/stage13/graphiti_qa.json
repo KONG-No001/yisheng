@@ -1,0 +1,230 @@
+[
+  {
+    "q": "我当初决定不去深圳时，在哪里，闻到了什么？",
+    "answer": "候选记忆里没有提到你当时在哪里、闻到什么，说不清楚。",
+    "usage": {
+      "completion_tokens": 15,
+      "prompt_tokens": 116,
+      "total_tokens": 131,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 116
+    },
+    "seconds": 0.537
+  },
+  {
+    "q": "到月底家里知道我想留下了吗？我说出来之后感觉怎样？",
+    "answer": "家里已经知道了；但你说出来之后的感受，记忆里没有提到，我说不清楚。",
+    "usage": {
+      "completion_tokens": 18,
+      "prompt_tokens": 89,
+      "total_tokens": 107,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 89
+    },
+    "seconds": 0.706
+  },
+  {
+    "q": "小林之前上什么班，后来换成什么班？",
+    "answer": "小林之前值夜班，后来换成了白班。",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 104,
+      "total_tokens": 116,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 104
+    },
+    "seconds": 0.635
+  },
+  {
+    "q": "我和小林谁提出想去深圳试试？另一个人答应了吗？",
+    "answer": "是小林提出想去深圳试试的；用户没有答应和他一起去。",
+    "usage": {
+      "completion_tokens": 14,
+      "prompt_tokens": 107,
+      "total_tokens": 121,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 107
+    },
+    "seconds": 0.634
+  },
+  {
+    "q": "前两次去北湖拍鸟分别栽在哪儿？按先后说。",
+    "answer": "候选记忆只提到前两次拍鸟都出了问题、有一次去北湖扑了个空，没有分别说明前两次各自栽在哪儿，按先后顺序说不清楚。",
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 131,
+      "total_tokens": 166,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 131
+    },
+    "seconds": 0.551
+  },
+  {
+    "q": "后来我拍到了什么鸟？那次出门前做了哪两件准备？",
+    "answer": "你后来拍到了翠鸟；出门前只提到用相机试拍了一张，另一件准备不清楚。",
+    "usage": {
+      "completion_tokens": 22,
+      "prompt_tokens": 117,
+      "total_tokens": 139,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 117
+    },
+    "seconds": 0.553
+  },
+  {
+    "q": "我澄清过改方案时烦的原因，究竟是什么？我排除了什么解释？",
+    "answer": "你澄清过，改方案时烦的是目标一直变；你排除了“工作量大、累了”这个解释。",
+    "usage": {
+      "completion_tokens": 25,
+      "prompt_tokens": 148,
+      "total_tokens": 173,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 148
+    },
+    "seconds": 0.441
+  },
+  {
+    "q": "薄荷叶子发黄时土壤怎样，我决定怎么处理？",
+    "answer": "薄荷叶子发黄时土壤还是湿的，你决定今天先不浇薄荷。",
+    "usage": {
+      "completion_tokens": 18,
+      "prompt_tokens": 126,
+      "total_tokens": 144,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 126
+    },
+    "seconds": 0.42
+  },
+  {
+    "q": "这个月我有没有累得不行却还主动让你帮忙的例子？要你帮什么？",
+    "answer": "没有相关记忆，说不清楚这个月是否有这种情况。",
+    "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 87,
+      "total_tokens": 98,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 87
+    },
+    "seconds": 0.493
+  },
+  {
+    "q": "我什么时候只想让你听，什么时候想让你直接帮忙？各举一个具体工作场景。",
+    "answer": "候选记忆只提到你问过“工作上遇到麻烦时是否总是不想听建议”，没有说明你何时只想被倾听、何时想直接帮忙，也没有具体工作场景，因此说不清楚。",
+    "usage": {
+      "completion_tokens": 41,
+      "prompt_tokens": 103,
+      "total_tokens": 144,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 103
+    },
+    "seconds": 0.554
+  },
+  {
+    "q": "我决定留下的那天穿的外套是什么颜色？",
+    "answer": "没有相关记忆，无法判断那天外套的颜色。",
+    "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 78,
+      "total_tokens": 88,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 78
+    },
+    "seconds": 0.392
+  },
+  {
+    "q": "我买的二手镜头具体是什么品牌？",
+    "answer": "候选记忆里没有提到镜头的品牌，具体是什么品牌说不清楚。",
+    "usage": {
+      "completion_tokens": 15,
+      "prompt_tokens": 96,
+      "total_tokens": 111,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 96
+    },
+    "seconds": 0.45
+  }
+]

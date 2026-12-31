@@ -145,12 +145,15 @@ class WindowedEngine(Engine):
             ids = self.recall(q, month=month)
             ctx = {
                 "today": day,
-                "history": {k: self.nodes[k].copy() for k in ids},
+                "history": self._history(ids),
                 "user": q,
                 "work": self.working(day, q),
             }
         else:
             ctx = super().context(day, q)
+        return self._task_context(day, q, ctx)
+
+    def _task_context(self, day, q, ctx):
         ctx["next_task_id"] = "T" + str(
             max([int(k[1:]) for k in self.data if re.fullmatch("T[0-9]+", k)] or [0])
             + 1

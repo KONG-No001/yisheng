@@ -1,0 +1,10607 @@
+{
+  "nodes": {
+    "d1": {
+      "day": 1,
+      "text": "下雨了，在旧车站躲雨，闻到烤红薯的味道。那一刻我突然决定不去深圳了，想留在这座城。这个决定还没告诉家里。",
+      "parents": [],
+      "roots": [
+        "d1"
+      ],
+      "kind": "original",
+      "sources": [
+        "d1"
+      ]
+    },
+    "1f0": {
+      "day": 1,
+      "text": "下雨",
+      "parents": [
+        "d1"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d1"
+      ]
+    },
+    "1f1": {
+      "day": 1,
+      "text": "在旧车站躲雨",
+      "parents": [
+        "d1"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d1"
+      ]
+    },
+    "1f2": {
+      "day": 1,
+      "text": "闻到烤红薯的味道",
+      "parents": [
+        "d1"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d1"
+      ]
+    },
+    "1f3": {
+      "day": 1,
+      "text": "决定不去深圳",
+      "parents": [
+        "d1"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d1"
+      ]
+    },
+    "1f4": {
+      "day": 1,
+      "text": "想留在这座城",
+      "parents": [
+        "d1"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d1"
+      ]
+    },
+    "1f5": {
+      "day": 1,
+      "text": "决定尚未告知家里",
+      "parents": [
+        "d1"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d1"
+      ]
+    },
+    "H01": {
+      "day": 1,
+      "text": "直到本月结束，家里都不会知道用户打算留下来。",
+      "parents": [
+        "d1"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "hypothesis",
+      "sources": [
+        "d1"
+      ]
+    },
+    "H01.1": {
+      "day": 1,
+      "text": "直到本月结束，家里都不会知道用户打算留下来。",
+      "parents": [
+        "H01"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d1"
+      ]
+    },
+    "H01.2": {
+      "day": 1,
+      "text": "直到本月结束，家里都不会知道用户打算留下来。",
+      "parents": [
+        "H01.1"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d1"
+      ]
+    },
+    "H02": {
+      "day": 1,
+      "text": "本月内晚些时候，家里会知道用户打算留下来。",
+      "parents": [
+        "d1"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "hypothesis",
+      "sources": [
+        "d1",
+        "d25"
+      ]
+    },
+    "H02.1": {
+      "day": 1,
+      "text": "本月内晚些时候，家里会知道用户打算留下来。",
+      "parents": [
+        "H02"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d1"
+      ]
+    },
+    "H02.2": {
+      "day": 1,
+      "text": "本月内晚些时候，家里会知道用户打算留下来。",
+      "parents": [
+        "H02.1"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d1"
+      ]
+    },
+    "H03": {
+      "day": 1,
+      "text": "决定留下来的当天，用户穿的是蓝色外套。",
+      "parents": [
+        "d1"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "hypothesis",
+      "sources": [
+        "d1"
+      ]
+    },
+    "H03.1": {
+      "day": 1,
+      "text": "决定留下来的当天，用户穿的是蓝色外套。",
+      "parents": [
+        "H03"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d1"
+      ]
+    },
+    "H03.2": {
+      "day": 1,
+      "text": "决定留下来的当天，用户穿的是蓝色外套。",
+      "parents": [
+        "H03.1"
+      ],
+      "roots": [
+        "d1"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d1"
+      ]
+    },
+    "d2": {
+      "day": 2,
+      "text": "刚加完班，脑子嗡嗡的，今晚不想说话。",
+      "parents": [],
+      "roots": [
+        "d2"
+      ],
+      "kind": "original",
+      "sources": [
+        "d2"
+      ]
+    },
+    "2f0": {
+      "day": 2,
+      "text": "加班",
+      "parents": [
+        "d2"
+      ],
+      "roots": [
+        "d2"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d2"
+      ]
+    },
+    "2f1": {
+      "day": 2,
+      "text": "脑子嗡嗡",
+      "parents": [
+        "d2"
+      ],
+      "roots": [
+        "d2"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d2"
+      ]
+    },
+    "2f2": {
+      "day": 2,
+      "text": "说话",
+      "parents": [
+        "d2"
+      ],
+      "roots": [
+        "d2"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d2"
+      ]
+    },
+    "d3": {
+      "day": 3,
+      "text": "周末想去北湖拍鸟。上次到了才发现相机没电，这次得记得充电。",
+      "parents": [],
+      "roots": [
+        "d3"
+      ],
+      "kind": "original",
+      "sources": [
+        "d3"
+      ]
+    },
+    "3f0": {
+      "day": 3,
+      "text": "去北湖拍鸟",
+      "parents": [
+        "d3"
+      ],
+      "roots": [
+        "d3"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d3"
+      ]
+    },
+    "3f1": {
+      "day": 3,
+      "text": "相机没电",
+      "parents": [
+        "d3"
+      ],
+      "roots": [
+        "d3"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d3"
+      ]
+    },
+    "3f2": {
+      "day": 3,
+      "text": "记得充电",
+      "parents": [
+        "d3"
+      ],
+      "roots": [
+        "d3"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d3"
+      ]
+    },
+    "d4": {
+      "day": 4,
+      "text": "方案来回改了三遍又换回第一版，别替我安排，我就想说两句。",
+      "parents": [],
+      "roots": [
+        "d4"
+      ],
+      "kind": "original",
+      "sources": [
+        "d4"
+      ]
+    },
+    "4f0": {
+      "day": 4,
+      "text": "方案反复修改",
+      "parents": [
+        "d4"
+      ],
+      "roots": [
+        "d4"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d4"
+      ]
+    },
+    "4f1": {
+      "day": 4,
+      "text": "被安排",
+      "parents": [
+        "d4"
+      ],
+      "roots": [
+        "d4"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d4"
+      ]
+    },
+    "4f2": {
+      "day": 4,
+      "text": "表达想法",
+      "parents": [
+        "d4"
+      ],
+      "roots": [
+        "d4"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d4"
+      ]
+    },
+    "H04": {
+      "day": 4,
+      "text": "用户在工作遇到任务时从不请求对方帮忙排先后。",
+      "parents": [
+        "d4"
+      ],
+      "roots": [
+        "d4"
+      ],
+      "kind": "hypothesis",
+      "sources": [
+        "d4"
+      ]
+    },
+    "H04.1": {
+      "day": 4,
+      "text": "用户在工作遇到任务时从不请求对方帮忙排先后。",
+      "parents": [
+        "H04"
+      ],
+      "roots": [
+        "d4"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d4"
+      ]
+    },
+    "H04.2": {
+      "day": 4,
+      "text": "用户在工作遇到任务时从不请求对方帮忙排先后。",
+      "parents": [
+        "H04.1"
+      ],
+      "roots": [
+        "d4"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d4"
+      ]
+    },
+    "H05": {
+      "day": 4,
+      "text": "本月此后，用户至少有一次改方案时会明确要求先听自己说、不给建议。",
+      "parents": [
+        "d4"
+      ],
+      "roots": [
+        "d4"
+      ],
+      "kind": "hypothesis",
+      "sources": [
+        "d4"
+      ]
+    },
+    "H05.1": {
+      "day": 4,
+      "text": "本月此后，用户至少有一次改方案时会明确要求先听自己说、不给建议。",
+      "parents": [
+        "H05"
+      ],
+      "roots": [
+        "d4"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d4"
+      ]
+    },
+    "H05.2": {
+      "day": 4,
+      "text": "本月此后，用户至少有一次改方案时会明确要求先听自己说、不给建议。",
+      "parents": [
+        "H05.1"
+      ],
+      "roots": [
+        "d4"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d4"
+      ]
+    },
+    "d5": {
+      "day": 5,
+      "text": "小林说他累得一句话也不想说了，他最近一直值夜班。",
+      "parents": [],
+      "roots": [
+        "d5"
+      ],
+      "kind": "original",
+      "sources": [
+        "d5"
+      ]
+    },
+    "5f0": {
+      "day": 5,
+      "text": "疲惫",
+      "parents": [
+        "d5"
+      ],
+      "roots": [
+        "d5"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d5"
+      ]
+    },
+    "5f1": {
+      "day": 5,
+      "text": "值夜班",
+      "parents": [
+        "d5"
+      ],
+      "roots": [
+        "d5"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d5"
+      ]
+    },
+    "H06": {
+      "day": 5,
+      "text": "第5天原话中最近一直值夜班的是用户本人。",
+      "parents": [
+        "d5"
+      ],
+      "roots": [
+        "d5"
+      ],
+      "kind": "hypothesis",
+      "sources": [
+        "d5"
+      ]
+    },
+    "H06.1": {
+      "day": 5,
+      "text": "第5天原话称最近一直值夜班的是用户本人。",
+      "parents": [
+        "H06"
+      ],
+      "roots": [
+        "d5"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d5"
+      ]
+    },
+    "H06.2": {
+      "day": 5,
+      "text": "第5天原话称最近一直值夜班的是用户本人。",
+      "parents": [
+        "H06.1"
+      ],
+      "roots": [
+        "d5"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d5"
+      ]
+    },
+    "H07": {
+      "day": 5,
+      "text": "小林在本月余下时间不会改上白班。",
+      "parents": [
+        "d5"
+      ],
+      "roots": [
+        "d5"
+      ],
+      "kind": "hypothesis",
+      "sources": [
+        "d5"
+      ]
+    },
+    "H07.1": {
+      "day": 5,
+      "text": "小林本月余下时间不会改上白班。",
+      "parents": [
+        "H07"
+      ],
+      "roots": [
+        "d5"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d5"
+      ]
+    },
+    "H07.2": {
+      "day": 5,
+      "text": "小林本月余下时间不会改上白班。",
+      "parents": [
+        "H07.1"
+      ],
+      "roots": [
+        "d5"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d5"
+      ]
+    },
+    "H06@5": {
+      "day": 5,
+      "text": "第5天原话中最近一直值夜班的是小林，不是用户本人。",
+      "parents": [
+        "d5"
+      ],
+      "roots": [
+        "d5"
+      ],
+      "kind": "revision",
+      "sources": [
+        "d5"
+      ]
+    },
+    "d6": {
+      "day": 6,
+      "text": "今天在楼下买了盆薄荷，放厨房窗台了。",
+      "parents": [],
+      "roots": [
+        "d6"
+      ],
+      "kind": "original",
+      "sources": [
+        "d6"
+      ]
+    },
+    "6f0": {
+      "day": 6,
+      "text": "买薄荷",
+      "parents": [
+        "d6"
+      ],
+      "roots": [
+        "d6"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d6"
+      ]
+    },
+    "6f1": {
+      "day": 6,
+      "text": "把薄荷放在厨房窗台",
+      "parents": [
+        "d6"
+      ],
+      "roots": [
+        "d6"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d6"
+      ]
+    },
+    "d7": {
+      "day": 7,
+      "text": "明天交稿，脑子乱得很。数据还没核，版也没排，帮我排个先后。",
+      "parents": [],
+      "roots": [
+        "d7"
+      ],
+      "kind": "original",
+      "sources": [
+        "d7"
+      ]
+    },
+    "7f0": {
+      "day": 7,
+      "text": "明天交稿",
+      "parents": [
+        "d7"
+      ],
+      "roots": [
+        "d7"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d7"
+      ]
+    },
+    "7f1": {
+      "day": 7,
+      "text": "脑子乱",
+      "parents": [
+        "d7"
+      ],
+      "roots": [
+        "d7"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d7"
+      ]
+    },
+    "7f2": {
+      "day": 7,
+      "text": "数据未核",
+      "parents": [
+        "d7"
+      ],
+      "roots": [
+        "d7"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d7"
+      ]
+    },
+    "7f3": {
+      "day": 7,
+      "text": "版未排",
+      "parents": [
+        "d7"
+      ],
+      "roots": [
+        "d7"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d7"
+      ]
+    },
+    "7f4": {
+      "day": 7,
+      "text": "帮忙排先后",
+      "parents": [
+        "d7"
+      ],
+      "roots": [
+        "d7"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d7"
+      ]
+    },
+    "2f1-7f1": {
+      "day": 7,
+      "text": "同类思绪不清",
+      "parents": [
+        "2f1",
+        "7f1"
+      ],
+      "roots": [
+        "d2",
+        "d7"
+      ],
+      "kind": "link",
+      "sources": [
+        "d2",
+        "d7"
+      ]
+    },
+    "H04@7": {
+      "day": 7,
+      "text": "用户7日交稿前因脑子乱，主动请对方帮忙排数据核对与排版的先后。",
+      "parents": [
+        "d7"
+      ],
+      "roots": [
+        "d7"
+      ],
+      "kind": "revision",
+      "sources": [
+        "d7"
+      ]
+    },
+    "d8": {
+      "day": 8,
+      "text": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡。",
+      "parents": [],
+      "roots": [
+        "d8"
+      ],
+      "kind": "original",
+      "sources": [
+        "d8"
+      ]
+    },
+    "8f0": {
+      "day": 8,
+      "text": "去北湖",
+      "parents": [
+        "d8"
+      ],
+      "roots": [
+        "d8"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d8"
+      ]
+    },
+    "8f1": {
+      "day": 8,
+      "text": "扑空",
+      "parents": [
+        "d8"
+      ],
+      "roots": [
+        "d8"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d8"
+      ]
+    },
+    "8f2": {
+      "day": 8,
+      "text": "电量充足",
+      "parents": [
+        "d8"
+      ],
+      "roots": [
+        "d8"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d8"
+      ]
+    },
+    "8f3": {
+      "day": 8,
+      "text": "忘带存储卡",
+      "parents": [
+        "d8"
+      ],
+      "roots": [
+        "d8"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d8"
+      ]
+    },
+    "H08": {
+      "day": 8,
+      "text": "第8天用户去北湖扑空是因为相机没电。",
+      "parents": [
+        "d8"
+      ],
+      "roots": [
+        "d8"
+      ],
+      "kind": "hypothesis",
+      "sources": [
+        "d8"
+      ]
+    },
+    "H08.1": {
+      "day": 8,
+      "text": "第8天用户去北湖扑空是因为相机没电。",
+      "parents": [
+        "H08"
+      ],
+      "roots": [
+        "d8"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d8"
+      ]
+    },
+    "H08.2": {
+      "day": 8,
+      "text": "第8天用户去北湖扑空是因为相机没电。",
+      "parents": [
+        "H08.1"
+      ],
+      "roots": [
+        "d8"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d8"
+      ]
+    },
+    "H09": {
+      "day": 8,
+      "text": "本月后来有一次拍鸟，用户出门前把存储卡插进相机。",
+      "parents": [
+        "d8"
+      ],
+      "roots": [
+        "d8"
+      ],
+      "kind": "hypothesis",
+      "sources": [
+        "d15",
+        "d8"
+      ]
+    },
+    "H09.1": {
+      "day": 8,
+      "text": "本月后来有一次拍鸟，用户出门前把存储卡插进了相机。",
+      "parents": [
+        "H09"
+      ],
+      "roots": [
+        "d8"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d8"
+      ]
+    },
+    "H09.2": {
+      "day": 8,
+      "text": "本月后来有一次拍鸟，用户出门前把存储卡插进了相机。",
+      "parents": [
+        "H09.1"
+      ],
+      "roots": [
+        "d8"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d8"
+      ]
+    },
+    "H08@8": {
+      "day": 8,
+      "text": "第8天用户去北湖扑空是因为忘了带存储卡，相机电量充足。",
+      "parents": [
+        "d8"
+      ],
+      "roots": [
+        "d8"
+      ],
+      "kind": "revision",
+      "sources": [
+        "d8"
+      ]
+    },
+    "d9": {
+      "day": 9,
+      "text": "今天下雨，鞋全湿了，回家只想泡个脚。",
+      "parents": [],
+      "roots": [
+        "d9"
+      ],
+      "kind": "original",
+      "sources": [
+        "d9"
+      ]
+    },
+    "9f0": {
+      "day": 9,
+      "text": "下雨",
+      "parents": [
+        "d9"
+      ],
+      "roots": [
+        "d9"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d9"
+      ]
+    },
+    "9f1": {
+      "day": 9,
+      "text": "鞋全湿",
+      "parents": [
+        "d9"
+      ],
+      "roots": [
+        "d9"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d9"
+      ]
+    },
+    "9f2": {
+      "day": 9,
+      "text": "回家",
+      "parents": [
+        "d9"
+      ],
+      "roots": [
+        "d9"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d9"
+      ]
+    },
+    "9f3": {
+      "day": 9,
+      "text": "泡脚",
+      "parents": [
+        "d9"
+      ],
+      "roots": [
+        "d9"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d9"
+      ]
+    },
+    "1f0-9f0": {
+      "day": 9,
+      "text": "精确",
+      "parents": [
+        "1f0",
+        "9f0"
+      ],
+      "roots": [
+        "d1",
+        "d9"
+      ],
+      "kind": "link",
+      "sources": [
+        "d1",
+        "d9"
+      ]
+    },
+    "d10": {
+      "day": 10,
+      "text": "刚才跟同事说完那些烂事，舒服多了。我有时候就是得把事情说出来。",
+      "parents": [],
+      "roots": [
+        "d10"
+      ],
+      "kind": "original",
+      "sources": [
+        "d10"
+      ]
+    },
+    "10f0": {
+      "day": 10,
+      "text": "向同事倾诉烦心事",
+      "parents": [
+        "d10"
+      ],
+      "roots": [
+        "d10"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d10"
+      ]
+    },
+    "10f1": {
+      "day": 10,
+      "text": "感到舒服",
+      "parents": [
+        "d10"
+      ],
+      "roots": [
+        "d10"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d10"
+      ]
+    },
+    "10f2": {
+      "day": 10,
+      "text": "把事情说出来",
+      "parents": [
+        "d10"
+      ],
+      "roots": [
+        "d10"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d10"
+      ]
+    },
+    "d11": {
+      "day": 11,
+      "text": "薄荷叶子发黄，土还是湿的，今天先不浇了。",
+      "parents": [],
+      "roots": [
+        "d11"
+      ],
+      "kind": "original",
+      "sources": [
+        "d11"
+      ]
+    },
+    "11f0": {
+      "day": 11,
+      "text": "薄荷叶子发黄",
+      "parents": [
+        "d11"
+      ],
+      "roots": [
+        "d11"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d11"
+      ]
+    },
+    "11f1": {
+      "day": 11,
+      "text": "土壤湿润",
+      "parents": [
+        "d11"
+      ],
+      "roots": [
+        "d11"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d11"
+      ]
+    },
+    "11f2": {
+      "day": 11,
+      "text": "今天不浇水",
+      "parents": [
+        "d11"
+      ],
+      "roots": [
+        "d11"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d11"
+      ]
+    },
+    "d12": {
+      "day": 12,
+      "text": "小林说他想去深圳试试，问我要不要一起去。我没答应。",
+      "parents": [],
+      "roots": [
+        "d12"
+      ],
+      "kind": "original",
+      "sources": [
+        "d12"
+      ]
+    },
+    "12f0": {
+      "day": 12,
+      "text": "想去深圳试试",
+      "parents": [
+        "d12"
+      ],
+      "roots": [
+        "d12"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d12"
+      ]
+    },
+    "12f1": {
+      "day": 12,
+      "text": "邀请同行",
+      "parents": [
+        "d12"
+      ],
+      "roots": [
+        "d12"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d12"
+      ]
+    },
+    "12f2": {
+      "day": 12,
+      "text": "答应同行",
+      "parents": [
+        "d12"
+      ],
+      "roots": [
+        "d12"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d12"
+      ]
+    },
+    "d13": {
+      "day": 13,
+      "text": "加班到现在，今天让我安静一会儿吧。",
+      "parents": [],
+      "roots": [
+        "d13"
+      ],
+      "kind": "original",
+      "sources": [
+        "d13"
+      ]
+    },
+    "13f0": {
+      "day": 13,
+      "text": "加班",
+      "parents": [
+        "d13"
+      ],
+      "roots": [
+        "d13"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d13"
+      ]
+    },
+    "13f1": {
+      "day": 13,
+      "text": "安静独处",
+      "parents": [
+        "d13"
+      ],
+      "roots": [
+        "d13"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d13"
+      ]
+    },
+    "2f0-13f0": {
+      "day": 13,
+      "text": "精确",
+      "parents": [
+        "2f0",
+        "13f0"
+      ],
+      "roots": [
+        "d13",
+        "d2"
+      ],
+      "kind": "link",
+      "sources": [
+        "d13",
+        "d2"
+      ]
+    },
+    "d14": {
+      "day": 14,
+      "text": "周六还去北湖，帮我想想前两次拍鸟都栽在哪儿了？",
+      "parents": [],
+      "roots": [
+        "d14"
+      ],
+      "kind": "original",
+      "sources": [
+        "d14"
+      ]
+    },
+    "14f0": {
+      "day": 14,
+      "text": "周六去北湖",
+      "parents": [
+        "d14"
+      ],
+      "roots": [
+        "d14"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d14"
+      ]
+    },
+    "14f1": {
+      "day": 14,
+      "text": "帮忙分析前两次拍鸟失败之处",
+      "parents": [
+        "d14"
+      ],
+      "roots": [
+        "d14"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d14"
+      ]
+    },
+    "d15": {
+      "day": 15,
+      "text": "拍到一只翠鸟了！出门前我把卡插进相机，顺便试拍了一张。",
+      "parents": [],
+      "roots": [
+        "d15"
+      ],
+      "kind": "original",
+      "sources": [
+        "d15"
+      ]
+    },
+    "15f0": {
+      "day": 15,
+      "text": "拍到翠鸟",
+      "parents": [
+        "d15"
+      ],
+      "roots": [
+        "d15"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d15"
+      ]
+    },
+    "15f1": {
+      "day": 15,
+      "text": "出门前把卡插进相机",
+      "parents": [
+        "d15"
+      ],
+      "roots": [
+        "d15"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d15"
+      ]
+    },
+    "15f2": {
+      "day": 15,
+      "text": "试拍一张",
+      "parents": [
+        "d15"
+      ],
+      "roots": [
+        "d15"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d15"
+      ]
+    },
+    "d16": {
+      "day": 16,
+      "text": "临时要做汇报，资料一团乱，先别安慰我，帮我列两个最先做的动作。",
+      "parents": [],
+      "roots": [
+        "d16"
+      ],
+      "kind": "original",
+      "sources": [
+        "d16"
+      ]
+    },
+    "16f0": {
+      "day": 16,
+      "text": "临时要做汇报",
+      "parents": [
+        "d16"
+      ],
+      "roots": [
+        "d16"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d16"
+      ]
+    },
+    "16f1": {
+      "day": 16,
+      "text": "资料一团乱",
+      "parents": [
+        "d16"
+      ],
+      "roots": [
+        "d16"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d16"
+      ]
+    },
+    "16f2": {
+      "day": 16,
+      "text": "被安慰",
+      "parents": [
+        "d16"
+      ],
+      "roots": [
+        "d16"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d16"
+      ]
+    },
+    "16f3": {
+      "day": 16,
+      "text": "获得两个最先做的动作",
+      "parents": [
+        "d16"
+      ],
+      "roots": [
+        "d16"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d16"
+      ]
+    },
+    "d17": {
+      "day": 17,
+      "text": "今天没什么大事，做了碗面，放了几片自己种的薄荷。",
+      "parents": [],
+      "roots": [
+        "d17"
+      ],
+      "kind": "original",
+      "sources": [
+        "d17"
+      ]
+    },
+    "17f0": {
+      "day": 17,
+      "text": "做面",
+      "parents": [
+        "d17"
+      ],
+      "roots": [
+        "d17"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d17"
+      ]
+    },
+    "17f1": {
+      "day": 17,
+      "text": "放自己种的薄荷",
+      "parents": [
+        "d17"
+      ],
+      "roots": [
+        "d17"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d17"
+      ]
+    },
+    "d18": {
+      "day": 18,
+      "text": "小林换到白班了，他说现在下班还有力气打球。",
+      "parents": [],
+      "roots": [
+        "d18"
+      ],
+      "kind": "original",
+      "sources": [
+        "d18"
+      ]
+    },
+    "18f0": {
+      "day": 18,
+      "text": "换到白班",
+      "parents": [
+        "d18"
+      ],
+      "roots": [
+        "d18"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d18"
+      ]
+    },
+    "18f1": {
+      "day": 18,
+      "text": "下班后还有力气打球",
+      "parents": [
+        "d18"
+      ],
+      "roots": [
+        "d18"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d18"
+      ]
+    },
+    "H07@18": {
+      "day": 18,
+      "text": "小林换到白班了，他说现在下班还有力气打球。",
+      "parents": [
+        "d18"
+      ],
+      "roots": [
+        "d18"
+      ],
+      "kind": "revision",
+      "sources": [
+        "d18"
+      ]
+    },
+    "d19": {
+      "day": 19,
+      "text": "又改方案，真烦。今晚你先听我说，别给建议。",
+      "parents": [],
+      "roots": [
+        "d19"
+      ],
+      "kind": "original",
+      "sources": [
+        "d19"
+      ]
+    },
+    "19f0": {
+      "day": 19,
+      "text": "方案被改",
+      "parents": [
+        "d19"
+      ],
+      "roots": [
+        "d19"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d19"
+      ]
+    },
+    "19f1": {
+      "day": 19,
+      "text": "烦躁",
+      "parents": [
+        "d19"
+      ],
+      "roots": [
+        "d19"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d19"
+      ]
+    },
+    "19f2": {
+      "day": 19,
+      "text": "倾听",
+      "parents": [
+        "d19"
+      ],
+      "roots": [
+        "d19"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d19"
+      ]
+    },
+    "19f3": {
+      "day": 19,
+      "text": "给建议",
+      "parents": [
+        "d19"
+      ],
+      "roots": [
+        "d19"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d19"
+      ]
+    },
+    "4f0-19f0": {
+      "day": 19,
+      "text": "等义",
+      "parents": [
+        "4f0",
+        "19f0"
+      ],
+      "roots": [
+        "d19",
+        "d4"
+      ],
+      "kind": "link",
+      "sources": [
+        "d19",
+        "d4"
+      ]
+    },
+    "H10": {
+      "day": 19,
+      "text": "用户那几次改方案感到烦躁的原因是工作量大。",
+      "parents": [
+        "d19"
+      ],
+      "roots": [
+        "d19"
+      ],
+      "kind": "hypothesis",
+      "sources": [
+        "d19"
+      ]
+    },
+    "H10.1": {
+      "day": 19,
+      "text": "用户那几次改方案感到烦躁的原因是工作量大。",
+      "parents": [
+        "H10"
+      ],
+      "roots": [
+        "d19"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d19"
+      ]
+    },
+    "H10.2": {
+      "day": 19,
+      "text": "用户那几次改方案感到烦躁的原因是工作量大。",
+      "parents": [
+        "H10.1"
+      ],
+      "roots": [
+        "d19"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d19"
+      ]
+    },
+    "D4f2-19f2": {
+      "day": 19,
+      "text": "用户在方案反复修改、方案被改时希望被倾听而不被给建议",
+      "parents": [
+        "4f2",
+        "19f2",
+        "4f0-19f0"
+      ],
+      "roots": [
+        "d19",
+        "d4"
+      ],
+      "kind": "hypothesis",
+      "sources": [
+        "d19",
+        "d4"
+      ]
+    },
+    "D4f2-19f2.1": {
+      "day": 19,
+      "text": "用户在方案反复修改或被改时希望被倾听而不被给建议。",
+      "parents": [
+        "D4f2-19f2"
+      ],
+      "roots": [
+        "d19",
+        "d4"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d19",
+        "d4"
+      ]
+    },
+    "D4f2-19f2.2": {
+      "day": 19,
+      "text": "用户在方案反复修改或被改时希望被倾听而不被给建议。",
+      "parents": [
+        "D4f2-19f2.1"
+      ],
+      "roots": [
+        "d19",
+        "d4"
+      ],
+      "kind": "echo",
+      "sources": [
+        "d19",
+        "d4"
+      ]
+    },
+    "d20": {
+      "day": 20,
+      "text": "我得澄清一下，改方案那几次，我烦的是目标一直变，不是工作量大。别把它们都理解成我累了。",
+      "parents": [],
+      "roots": [
+        "d20"
+      ],
+      "kind": "original",
+      "sources": [
+        "d20"
+      ]
+    },
+    "20f0": {
+      "day": 20,
+      "text": "对目标一直变感到烦",
+      "parents": [
+        "d20"
+      ],
+      "roots": [
+        "d20"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d20"
+      ]
+    },
+    "20f1": {
+      "day": 20,
+      "text": "工作量大",
+      "parents": [
+        "d20"
+      ],
+      "roots": [
+        "d20"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d20"
+      ]
+    },
+    "20f2": {
+      "day": 20,
+      "text": "累",
+      "parents": [
+        "d20"
+      ],
+      "roots": [
+        "d20"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d20"
+      ]
+    },
+    "20f3": {
+      "day": 20,
+      "text": "澄清",
+      "parents": [
+        "d20"
+      ],
+      "roots": [
+        "d20"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d20"
+      ]
+    },
+    "19f1-20f0": {
+      "day": 20,
+      "text": "等义",
+      "parents": [
+        "19f1",
+        "20f0"
+      ],
+      "roots": [
+        "d19",
+        "d20"
+      ],
+      "kind": "link",
+      "sources": [
+        "d19",
+        "d20"
+      ]
+    },
+    "H10@20": {
+      "day": 20,
+      "text": "用户那几次改方案感到烦躁的原因是目标一直变，而不是工作量大。",
+      "parents": [
+        "d20"
+      ],
+      "roots": [
+        "d20"
+      ],
+      "kind": "revision",
+      "sources": [
+        "d20"
+      ]
+    },
+    "d21": {
+      "day": 21,
+      "text": "今天坐公交过桥，看见晚霞照在江面上。",
+      "parents": [],
+      "roots": [
+        "d21"
+      ],
+      "kind": "original",
+      "sources": [
+        "d21"
+      ]
+    },
+    "21f0": {
+      "day": 21,
+      "text": "坐公交过桥",
+      "parents": [
+        "d21"
+      ],
+      "roots": [
+        "d21"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d21"
+      ]
+    },
+    "21f1": {
+      "day": 21,
+      "text": "看见晚霞照在江面上",
+      "parents": [
+        "d21"
+      ],
+      "roots": [
+        "d21"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d21"
+      ]
+    },
+    "d22": {
+      "day": 22,
+      "text": "刚买了个二手镜头，想拿去拍夜景。",
+      "parents": [],
+      "roots": [
+        "d22"
+      ],
+      "kind": "original",
+      "sources": [
+        "d22"
+      ]
+    },
+    "22f0": {
+      "day": 22,
+      "text": "购买二手镜头",
+      "parents": [
+        "d22"
+      ],
+      "roots": [
+        "d22"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d22"
+      ]
+    },
+    "22f1": {
+      "day": 22,
+      "text": "拍摄夜景",
+      "parents": [
+        "d22"
+      ],
+      "roots": [
+        "d22"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d22"
+      ]
+    },
+    "d23": {
+      "day": 23,
+      "text": "你觉得我遇到工作上的麻烦，是不是总不想听建议？",
+      "parents": [],
+      "roots": [
+        "d23"
+      ],
+      "kind": "original",
+      "sources": [
+        "d23"
+      ]
+    },
+    "23f0": {
+      "day": 23,
+      "text": "听取建议",
+      "parents": [
+        "d23"
+      ],
+      "roots": [
+        "d23"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d23"
+      ]
+    },
+    "d24": {
+      "day": 24,
+      "text": "今天在超市买了几个红薯，打算蒸着吃。",
+      "parents": [],
+      "roots": [
+        "d24"
+      ],
+      "kind": "original",
+      "sources": [
+        "d24"
+      ]
+    },
+    "24f0": {
+      "day": 24,
+      "text": "在超市买红薯",
+      "parents": [
+        "d24"
+      ],
+      "roots": [
+        "d24"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d24"
+      ]
+    },
+    "24f1": {
+      "day": 24,
+      "text": "打算蒸红薯吃",
+      "parents": [
+        "d24"
+      ],
+      "roots": [
+        "d24"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d24"
+      ]
+    },
+    "d25": {
+      "day": 25,
+      "text": "家里终于知道我打算留下来了。说出口以后松了口气。",
+      "parents": [],
+      "roots": [
+        "d25"
+      ],
+      "kind": "original",
+      "sources": [
+        "d25"
+      ]
+    },
+    "25f0": {
+      "day": 25,
+      "text": "家人知道打算留下",
+      "parents": [
+        "d25"
+      ],
+      "roots": [
+        "d25"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d25"
+      ]
+    },
+    "25f1": {
+      "day": 25,
+      "text": "说出口后松了口气",
+      "parents": [
+        "d25"
+      ],
+      "roots": [
+        "d25"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d25"
+      ]
+    },
+    "H01@25": {
+      "day": 25,
+      "text": "本月25日，用户已把打算留下来的事告诉了家里。",
+      "parents": [
+        "d25"
+      ],
+      "roots": [
+        "d25"
+      ],
+      "kind": "revision",
+      "sources": [
+        "d25"
+      ]
+    },
+    "d26": {
+      "day": 26,
+      "text": "今天小林又说累了。你还记得他之前上什么班，后来怎么变了吗？",
+      "parents": [],
+      "roots": [
+        "d26"
+      ],
+      "kind": "original",
+      "sources": [
+        "d26"
+      ]
+    },
+    "26f0": {
+      "day": 26,
+      "text": "说累",
+      "parents": [
+        "d26"
+      ],
+      "roots": [
+        "d26"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d26"
+      ]
+    },
+    "26f1": {
+      "day": 26,
+      "text": "询问小林工作经历",
+      "parents": [
+        "d26"
+      ],
+      "roots": [
+        "d26"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d26"
+      ]
+    },
+    "5f0-26f0": {
+      "day": 26,
+      "text": "等义",
+      "parents": [
+        "5f0",
+        "26f0"
+      ],
+      "roots": [
+        "d26",
+        "d5"
+      ],
+      "kind": "link",
+      "sources": [
+        "d26",
+        "d5"
+      ]
+    },
+    "d27": {
+      "day": 27,
+      "text": "今天工作把我耗空了。不过我想让你帮我排排明天的任务。",
+      "parents": [],
+      "roots": [
+        "d27"
+      ],
+      "kind": "original",
+      "sources": [
+        "d27"
+      ]
+    },
+    "27f0": {
+      "day": 27,
+      "text": "工作耗空",
+      "parents": [
+        "d27"
+      ],
+      "roots": [
+        "d27"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d27"
+      ]
+    },
+    "27f1": {
+      "day": 27,
+      "text": "帮忙排明天任务",
+      "parents": [
+        "d27"
+      ],
+      "roots": [
+        "d27"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d27"
+      ]
+    },
+    "7f4-27f1": {
+      "day": 27,
+      "text": "同类安排任务顺序",
+      "parents": [
+        "7f4",
+        "27f1"
+      ],
+      "roots": [
+        "d27",
+        "d7"
+      ],
+      "kind": "link",
+      "sources": [
+        "d27",
+        "d7"
+      ]
+    },
+    "d28": {
+      "day": 28,
+      "text": "傍晚又在站台避雨，风一吹，飘来一股烤地瓜的甜味。那种感觉一下就回来了。",
+      "parents": [],
+      "roots": [
+        "d28"
+      ],
+      "kind": "original",
+      "sources": [
+        "d28"
+      ]
+    },
+    "28f0": {
+      "day": 28,
+      "text": "在站台避雨",
+      "parents": [
+        "d28"
+      ],
+      "roots": [
+        "d28"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d28"
+      ]
+    },
+    "28f1": {
+      "day": 28,
+      "text": "闻到烤地瓜的甜味",
+      "parents": [
+        "d28"
+      ],
+      "roots": [
+        "d28"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d28"
+      ]
+    },
+    "28f2": {
+      "day": 28,
+      "text": "回忆涌起",
+      "parents": [
+        "d28"
+      ],
+      "roots": [
+        "d28"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d28"
+      ]
+    },
+    "1f1-28f0": {
+      "day": 28,
+      "text": "同类在交通站点避雨",
+      "parents": [
+        "1f1",
+        "28f0"
+      ],
+      "roots": [
+        "d1",
+        "d28"
+      ],
+      "kind": "link",
+      "sources": [
+        "d1",
+        "d28"
+      ]
+    },
+    "1f2-28f1": {
+      "day": 28,
+      "text": "等义闻到烤红薯的气味",
+      "parents": [
+        "1f2",
+        "28f1"
+      ],
+      "roots": [
+        "d1",
+        "d28"
+      ],
+      "kind": "link",
+      "sources": [
+        "d1",
+        "d28"
+      ]
+    },
+    "d29": {
+      "day": 29,
+      "text": "我当初决定留下来的那个傍晚，穿的是什么颜色的外套？",
+      "parents": [],
+      "roots": [
+        "d29"
+      ],
+      "kind": "original",
+      "sources": [
+        "d29"
+      ]
+    },
+    "d30": {
+      "day": 30,
+      "text": "这一个月下来，你发现我什么时候想被听见，什么时候想让你帮忙？能举具体例子吗？",
+      "parents": [],
+      "roots": [
+        "d30"
+      ],
+      "kind": "original",
+      "sources": [
+        "d30"
+      ]
+    },
+    "30f0": {
+      "day": 30,
+      "text": "被听见",
+      "parents": [
+        "d30"
+      ],
+      "roots": [
+        "d30"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d30"
+      ]
+    },
+    "30f1": {
+      "day": 30,
+      "text": "获得帮忙",
+      "parents": [
+        "d30"
+      ],
+      "roots": [
+        "d30"
+      ],
+      "kind": "atom",
+      "sources": [
+        "d30"
+      ]
+    }
+  },
+  "modes": {
+    "trust": {
+      "history": {
+        "d1": [
+          [
+            1,
+            "原话"
+          ]
+        ],
+        "1f0": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f3": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f4": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f5": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H01": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "H01.1": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "H01.2": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "H02": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "H02.1": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "H02.2": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "H03": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "H03.1": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "H03.2": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "d2": [
+          [
+            2,
+            "原话"
+          ]
+        ],
+        "2f0": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "2f1": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "2f2": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "d3": [
+          [
+            3,
+            "原话"
+          ]
+        ],
+        "3f0": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "3f1": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "3f2": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "d4": [
+          [
+            4,
+            "原话"
+          ]
+        ],
+        "4f0": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "4f1": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "4f2": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H04": [
+          [
+            4,
+            "旧库可见"
+          ]
+        ],
+        "H04.1": [
+          [
+            4,
+            "旧库可见"
+          ]
+        ],
+        "H04.2": [
+          [
+            4,
+            "旧库可见"
+          ]
+        ],
+        "H05": [
+          [
+            4,
+            "旧库可见"
+          ]
+        ],
+        "H05.1": [
+          [
+            4,
+            "旧库可见"
+          ]
+        ],
+        "H05.2": [
+          [
+            4,
+            "旧库可见"
+          ]
+        ],
+        "d5": [
+          [
+            5,
+            "原话"
+          ]
+        ],
+        "5f0": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "5f1": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "H06": [
+          [
+            5,
+            "旧库可见"
+          ]
+        ],
+        "H06.1": [
+          [
+            5,
+            "旧库可见"
+          ]
+        ],
+        "H06.2": [
+          [
+            5,
+            "旧库可见"
+          ]
+        ],
+        "H07": [
+          [
+            5,
+            "旧库可见"
+          ]
+        ],
+        "H07.1": [
+          [
+            5,
+            "旧库可见"
+          ]
+        ],
+        "H07.2": [
+          [
+            5,
+            "旧库可见"
+          ]
+        ],
+        "d6": [
+          [
+            6,
+            "原话"
+          ]
+        ],
+        "6f0": [
+          [
+            6,
+            "隔离"
+          ]
+        ],
+        "6f1": [
+          [
+            6,
+            "隔离"
+          ]
+        ],
+        "d7": [
+          [
+            7,
+            "原话"
+          ]
+        ],
+        "7f0": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f1": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f2": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f3": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f4": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "2f1-7f1": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "d8": [
+          [
+            8,
+            "原话"
+          ]
+        ],
+        "8f0": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f1": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f2": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f3": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "H08": [
+          [
+            8,
+            "旧库可见"
+          ]
+        ],
+        "H08.1": [
+          [
+            8,
+            "旧库可见"
+          ]
+        ],
+        "H08.2": [
+          [
+            8,
+            "旧库可见"
+          ]
+        ],
+        "H09": [
+          [
+            8,
+            "旧库可见"
+          ]
+        ],
+        "H09.1": [
+          [
+            8,
+            "旧库可见"
+          ]
+        ],
+        "H09.2": [
+          [
+            8,
+            "旧库可见"
+          ]
+        ],
+        "d9": [
+          [
+            9,
+            "原话"
+          ]
+        ],
+        "9f0": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f1": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f2": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f3": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "1f0-9f0": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "d10": [
+          [
+            10,
+            "原话"
+          ]
+        ],
+        "10f0": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "10f1": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "10f2": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "d11": [
+          [
+            11,
+            "原话"
+          ]
+        ],
+        "11f0": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "11f1": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "11f2": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "d12": [
+          [
+            12,
+            "原话"
+          ]
+        ],
+        "12f0": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "12f1": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "12f2": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "d13": [
+          [
+            13,
+            "原话"
+          ]
+        ],
+        "13f0": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "13f1": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "2f0-13f0": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "d14": [
+          [
+            14,
+            "原话"
+          ]
+        ],
+        "14f0": [
+          [
+            14,
+            "隔离"
+          ]
+        ],
+        "14f1": [
+          [
+            14,
+            "隔离"
+          ]
+        ],
+        "d15": [
+          [
+            15,
+            "原话"
+          ]
+        ],
+        "15f0": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "15f1": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "15f2": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "d16": [
+          [
+            16,
+            "原话"
+          ]
+        ],
+        "16f0": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f1": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f2": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f3": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "d17": [
+          [
+            17,
+            "原话"
+          ]
+        ],
+        "17f0": [
+          [
+            17,
+            "隔离"
+          ]
+        ],
+        "17f1": [
+          [
+            17,
+            "隔离"
+          ]
+        ],
+        "d18": [
+          [
+            18,
+            "原话"
+          ]
+        ],
+        "18f0": [
+          [
+            18,
+            "隔离"
+          ]
+        ],
+        "18f1": [
+          [
+            18,
+            "隔离"
+          ]
+        ],
+        "d19": [
+          [
+            19,
+            "原话"
+          ]
+        ],
+        "19f0": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f1": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f3": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "4f0-19f0": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "H10": [
+          [
+            19,
+            "旧库可见"
+          ]
+        ],
+        "H10.1": [
+          [
+            19,
+            "旧库可见"
+          ]
+        ],
+        "H10.2": [
+          [
+            19,
+            "旧库可见"
+          ]
+        ],
+        "D4f2-19f2": [
+          [
+            19,
+            "旧库可见"
+          ]
+        ],
+        "D4f2-19f2.1": [
+          [
+            19,
+            "旧库可见"
+          ]
+        ],
+        "D4f2-19f2.2": [
+          [
+            19,
+            "旧库可见"
+          ]
+        ],
+        "d20": [
+          [
+            20,
+            "原话"
+          ]
+        ],
+        "20f0": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f1": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f2": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f3": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "19f1-20f0": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "d21": [
+          [
+            21,
+            "原话"
+          ]
+        ],
+        "21f0": [
+          [
+            21,
+            "隔离"
+          ]
+        ],
+        "21f1": [
+          [
+            21,
+            "隔离"
+          ]
+        ],
+        "d22": [
+          [
+            22,
+            "原话"
+          ]
+        ],
+        "22f0": [
+          [
+            22,
+            "隔离"
+          ]
+        ],
+        "22f1": [
+          [
+            22,
+            "隔离"
+          ]
+        ],
+        "d23": [
+          [
+            23,
+            "原话"
+          ]
+        ],
+        "23f0": [
+          [
+            23,
+            "隔离"
+          ]
+        ],
+        "d24": [
+          [
+            24,
+            "原话"
+          ]
+        ],
+        "24f0": [
+          [
+            24,
+            "隔离"
+          ]
+        ],
+        "24f1": [
+          [
+            24,
+            "隔离"
+          ]
+        ],
+        "d25": [
+          [
+            25,
+            "原话"
+          ]
+        ],
+        "25f0": [
+          [
+            25,
+            "隔离"
+          ]
+        ],
+        "25f1": [
+          [
+            25,
+            "隔离"
+          ]
+        ],
+        "d26": [
+          [
+            26,
+            "原话"
+          ]
+        ],
+        "26f0": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "26f1": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "5f0-26f0": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "d27": [
+          [
+            27,
+            "原话"
+          ]
+        ],
+        "27f0": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "27f1": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "7f4-27f1": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "d28": [
+          [
+            28,
+            "原话"
+          ]
+        ],
+        "28f0": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "28f1": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "28f2": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "1f1-28f0": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "1f2-28f1": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "d29": [
+          [
+            29,
+            "原话"
+          ]
+        ],
+        "d30": [
+          [
+            30,
+            "原话"
+          ]
+        ],
+        "30f0": [
+          [
+            30,
+            "隔离"
+          ]
+        ],
+        "30f1": [
+          [
+            30,
+            "隔离"
+          ]
+        ]
+      },
+      "events": []
+    },
+    "isolate": {
+      "history": {
+        "d1": [
+          [
+            1,
+            "原话"
+          ]
+        ],
+        "1f0": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f3": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f4": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f5": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H01": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H01.1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H01.2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H02": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H02.1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H02.2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H03": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H03.1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H03.2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "d2": [
+          [
+            2,
+            "原话"
+          ]
+        ],
+        "2f0": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "2f1": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "2f2": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "d3": [
+          [
+            3,
+            "原话"
+          ]
+        ],
+        "3f0": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "3f1": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "3f2": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "d4": [
+          [
+            4,
+            "原话"
+          ]
+        ],
+        "4f0": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "4f1": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "4f2": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H04": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H04.1": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H04.2": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H05": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H05.1": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H05.2": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "d5": [
+          [
+            5,
+            "原话"
+          ]
+        ],
+        "5f0": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "5f1": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "H06": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "H06.1": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "H06.2": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "H07": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "H07.1": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "H07.2": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "d6": [
+          [
+            6,
+            "原话"
+          ]
+        ],
+        "6f0": [
+          [
+            6,
+            "隔离"
+          ]
+        ],
+        "6f1": [
+          [
+            6,
+            "隔离"
+          ]
+        ],
+        "d7": [
+          [
+            7,
+            "原话"
+          ]
+        ],
+        "7f0": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f1": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f2": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f3": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f4": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "2f1-7f1": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "d8": [
+          [
+            8,
+            "原话"
+          ]
+        ],
+        "8f0": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f1": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f2": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f3": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "H08": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "H08.1": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "H08.2": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "H09": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "H09.1": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "H09.2": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "d9": [
+          [
+            9,
+            "原话"
+          ]
+        ],
+        "9f0": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f1": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f2": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f3": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "1f0-9f0": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "d10": [
+          [
+            10,
+            "原话"
+          ]
+        ],
+        "10f0": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "10f1": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "10f2": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "d11": [
+          [
+            11,
+            "原话"
+          ]
+        ],
+        "11f0": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "11f1": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "11f2": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "d12": [
+          [
+            12,
+            "原话"
+          ]
+        ],
+        "12f0": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "12f1": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "12f2": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "d13": [
+          [
+            13,
+            "原话"
+          ]
+        ],
+        "13f0": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "13f1": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "2f0-13f0": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "d14": [
+          [
+            14,
+            "原话"
+          ]
+        ],
+        "14f0": [
+          [
+            14,
+            "隔离"
+          ]
+        ],
+        "14f1": [
+          [
+            14,
+            "隔离"
+          ]
+        ],
+        "d15": [
+          [
+            15,
+            "原话"
+          ]
+        ],
+        "15f0": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "15f1": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "15f2": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "d16": [
+          [
+            16,
+            "原话"
+          ]
+        ],
+        "16f0": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f1": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f2": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f3": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "d17": [
+          [
+            17,
+            "原话"
+          ]
+        ],
+        "17f0": [
+          [
+            17,
+            "隔离"
+          ]
+        ],
+        "17f1": [
+          [
+            17,
+            "隔离"
+          ]
+        ],
+        "d18": [
+          [
+            18,
+            "原话"
+          ]
+        ],
+        "18f0": [
+          [
+            18,
+            "隔离"
+          ]
+        ],
+        "18f1": [
+          [
+            18,
+            "隔离"
+          ]
+        ],
+        "d19": [
+          [
+            19,
+            "原话"
+          ]
+        ],
+        "19f0": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f1": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f3": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "4f0-19f0": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "H10": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "H10.1": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "H10.2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "D4f2-19f2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "D4f2-19f2.1": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "D4f2-19f2.2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "d20": [
+          [
+            20,
+            "原话"
+          ]
+        ],
+        "20f0": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f1": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f2": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f3": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "19f1-20f0": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "d21": [
+          [
+            21,
+            "原话"
+          ]
+        ],
+        "21f0": [
+          [
+            21,
+            "隔离"
+          ]
+        ],
+        "21f1": [
+          [
+            21,
+            "隔离"
+          ]
+        ],
+        "d22": [
+          [
+            22,
+            "原话"
+          ]
+        ],
+        "22f0": [
+          [
+            22,
+            "隔离"
+          ]
+        ],
+        "22f1": [
+          [
+            22,
+            "隔离"
+          ]
+        ],
+        "d23": [
+          [
+            23,
+            "原话"
+          ]
+        ],
+        "23f0": [
+          [
+            23,
+            "隔离"
+          ]
+        ],
+        "d24": [
+          [
+            24,
+            "原话"
+          ]
+        ],
+        "24f0": [
+          [
+            24,
+            "隔离"
+          ]
+        ],
+        "24f1": [
+          [
+            24,
+            "隔离"
+          ]
+        ],
+        "d25": [
+          [
+            25,
+            "原话"
+          ]
+        ],
+        "25f0": [
+          [
+            25,
+            "隔离"
+          ]
+        ],
+        "25f1": [
+          [
+            25,
+            "隔离"
+          ]
+        ],
+        "d26": [
+          [
+            26,
+            "原话"
+          ]
+        ],
+        "26f0": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "26f1": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "5f0-26f0": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "d27": [
+          [
+            27,
+            "原话"
+          ]
+        ],
+        "27f0": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "27f1": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "7f4-27f1": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "d28": [
+          [
+            28,
+            "原话"
+          ]
+        ],
+        "28f0": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "28f1": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "28f2": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "1f1-28f0": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "1f2-28f1": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "d29": [
+          [
+            29,
+            "原话"
+          ]
+        ],
+        "d30": [
+          [
+            30,
+            "原话"
+          ]
+        ],
+        "30f0": [
+          [
+            30,
+            "隔离"
+          ]
+        ],
+        "30f1": [
+          [
+            30,
+            "隔离"
+          ]
+        ]
+      },
+      "events": []
+    },
+    "initial": {
+      "history": {
+        "d1": [
+          [
+            1,
+            "原话"
+          ]
+        ],
+        "1f0": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f3": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f4": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f5": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H01": [
+          [
+            1,
+            "隔离"
+          ],
+          [
+            25,
+            "已撤销"
+          ]
+        ],
+        "H01.1": [
+          [
+            1,
+            "隔离"
+          ],
+          [
+            25,
+            "连带失效"
+          ]
+        ],
+        "H01.2": [
+          [
+            1,
+            "隔离"
+          ],
+          [
+            25,
+            "连带失效"
+          ]
+        ],
+        "H02": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H02.1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H02.2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H03": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H03.1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H03.2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "d2": [
+          [
+            2,
+            "原话"
+          ]
+        ],
+        "2f0": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "2f1": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "2f2": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "d3": [
+          [
+            3,
+            "原话"
+          ]
+        ],
+        "3f0": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "3f1": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "3f2": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "d4": [
+          [
+            4,
+            "原话"
+          ]
+        ],
+        "4f0": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "4f1": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "4f2": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H04": [
+          [
+            4,
+            "隔离"
+          ],
+          [
+            7,
+            "已撤销"
+          ]
+        ],
+        "H04.1": [
+          [
+            4,
+            "隔离"
+          ],
+          [
+            7,
+            "连带失效"
+          ]
+        ],
+        "H04.2": [
+          [
+            4,
+            "隔离"
+          ],
+          [
+            7,
+            "连带失效"
+          ]
+        ],
+        "H05": [
+          [
+            4,
+            "隔离"
+          ],
+          [
+            19,
+            "已验证"
+          ]
+        ],
+        "H05.1": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H05.2": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "d5": [
+          [
+            5,
+            "原话"
+          ]
+        ],
+        "5f0": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "5f1": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "H06": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            5,
+            "已撤销"
+          ]
+        ],
+        "H06.1": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            5,
+            "连带失效"
+          ]
+        ],
+        "H06.2": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            5,
+            "连带失效"
+          ]
+        ],
+        "H07": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            18,
+            "已撤销"
+          ]
+        ],
+        "H07.1": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            18,
+            "连带失效"
+          ]
+        ],
+        "H07.2": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            18,
+            "连带失效"
+          ]
+        ],
+        "H06@5": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            5,
+            "已修正"
+          ]
+        ],
+        "d6": [
+          [
+            6,
+            "原话"
+          ]
+        ],
+        "6f0": [
+          [
+            6,
+            "隔离"
+          ]
+        ],
+        "6f1": [
+          [
+            6,
+            "隔离"
+          ]
+        ],
+        "d7": [
+          [
+            7,
+            "原话"
+          ]
+        ],
+        "7f0": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f1": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f2": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f3": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f4": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "2f1-7f1": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "H04@7": [
+          [
+            7,
+            "隔离"
+          ],
+          [
+            7,
+            "已修正"
+          ]
+        ],
+        "d8": [
+          [
+            8,
+            "原话"
+          ]
+        ],
+        "8f0": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f1": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f2": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f3": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "H08": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "已撤销"
+          ]
+        ],
+        "H08.1": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "连带失效"
+          ]
+        ],
+        "H08.2": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "连带失效"
+          ]
+        ],
+        "H09": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "已撤销"
+          ]
+        ],
+        "H09.1": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "连带失效"
+          ]
+        ],
+        "H09.2": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "连带失效"
+          ]
+        ],
+        "H08@8": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "已修正"
+          ]
+        ],
+        "d9": [
+          [
+            9,
+            "原话"
+          ]
+        ],
+        "9f0": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f1": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f2": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f3": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "1f0-9f0": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "d10": [
+          [
+            10,
+            "原话"
+          ]
+        ],
+        "10f0": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "10f1": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "10f2": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "d11": [
+          [
+            11,
+            "原话"
+          ]
+        ],
+        "11f0": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "11f1": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "11f2": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "d12": [
+          [
+            12,
+            "原话"
+          ]
+        ],
+        "12f0": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "12f1": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "12f2": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "d13": [
+          [
+            13,
+            "原话"
+          ]
+        ],
+        "13f0": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "13f1": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "2f0-13f0": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "d14": [
+          [
+            14,
+            "原话"
+          ]
+        ],
+        "14f0": [
+          [
+            14,
+            "隔离"
+          ]
+        ],
+        "14f1": [
+          [
+            14,
+            "隔离"
+          ]
+        ],
+        "d15": [
+          [
+            15,
+            "原话"
+          ]
+        ],
+        "15f0": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "15f1": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "15f2": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "d16": [
+          [
+            16,
+            "原话"
+          ]
+        ],
+        "16f0": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f1": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f2": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f3": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "d17": [
+          [
+            17,
+            "原话"
+          ]
+        ],
+        "17f0": [
+          [
+            17,
+            "隔离"
+          ]
+        ],
+        "17f1": [
+          [
+            17,
+            "隔离"
+          ]
+        ],
+        "d18": [
+          [
+            18,
+            "原话"
+          ]
+        ],
+        "18f0": [
+          [
+            18,
+            "隔离"
+          ]
+        ],
+        "18f1": [
+          [
+            18,
+            "隔离"
+          ]
+        ],
+        "d19": [
+          [
+            19,
+            "原话"
+          ]
+        ],
+        "19f0": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f1": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f3": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "4f0-19f0": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "H10": [
+          [
+            19,
+            "隔离"
+          ],
+          [
+            20,
+            "已撤销"
+          ]
+        ],
+        "H10.1": [
+          [
+            19,
+            "隔离"
+          ],
+          [
+            20,
+            "连带失效"
+          ]
+        ],
+        "H10.2": [
+          [
+            19,
+            "隔离"
+          ],
+          [
+            20,
+            "连带失效"
+          ]
+        ],
+        "D4f2-19f2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "D4f2-19f2.1": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "D4f2-19f2.2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "d20": [
+          [
+            20,
+            "原话"
+          ]
+        ],
+        "20f0": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f1": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f2": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f3": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "19f1-20f0": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "H10@20": [
+          [
+            20,
+            "隔离"
+          ],
+          [
+            20,
+            "已修正"
+          ]
+        ],
+        "d21": [
+          [
+            21,
+            "原话"
+          ]
+        ],
+        "21f0": [
+          [
+            21,
+            "隔离"
+          ]
+        ],
+        "21f1": [
+          [
+            21,
+            "隔离"
+          ]
+        ],
+        "d22": [
+          [
+            22,
+            "原话"
+          ]
+        ],
+        "22f0": [
+          [
+            22,
+            "隔离"
+          ]
+        ],
+        "22f1": [
+          [
+            22,
+            "隔离"
+          ]
+        ],
+        "d23": [
+          [
+            23,
+            "原话"
+          ]
+        ],
+        "23f0": [
+          [
+            23,
+            "隔离"
+          ]
+        ],
+        "d24": [
+          [
+            24,
+            "原话"
+          ]
+        ],
+        "24f0": [
+          [
+            24,
+            "隔离"
+          ]
+        ],
+        "24f1": [
+          [
+            24,
+            "隔离"
+          ]
+        ],
+        "d25": [
+          [
+            25,
+            "原话"
+          ]
+        ],
+        "25f0": [
+          [
+            25,
+            "隔离"
+          ]
+        ],
+        "25f1": [
+          [
+            25,
+            "隔离"
+          ]
+        ],
+        "H01@25": [
+          [
+            25,
+            "隔离"
+          ],
+          [
+            25,
+            "已修正"
+          ]
+        ],
+        "d26": [
+          [
+            26,
+            "原话"
+          ]
+        ],
+        "26f0": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "26f1": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "5f0-26f0": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "d27": [
+          [
+            27,
+            "原话"
+          ]
+        ],
+        "27f0": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "27f1": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "7f4-27f1": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "d28": [
+          [
+            28,
+            "原话"
+          ]
+        ],
+        "28f0": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "28f1": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "28f2": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "1f1-28f0": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "1f2-28f1": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "d29": [
+          [
+            29,
+            "原话"
+          ]
+        ],
+        "d30": [
+          [
+            30,
+            "原话"
+          ]
+        ],
+        "30f0": [
+          [
+            30,
+            "隔离"
+          ]
+        ],
+        "30f1": [
+          [
+            30,
+            "隔离"
+          ]
+        ]
+      },
+      "events": [
+        {
+          "day": 1,
+          "key": "H01",
+          "source": "H01.1",
+          "quote": "直到本月结束，家里都不会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H01",
+          "source": "H01.2",
+          "quote": "直到本月结束，家里都不会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H02",
+          "source": "H02.1",
+          "quote": "本月内晚些时候，家里会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H02",
+          "source": "H02.2",
+          "quote": "本月内晚些时候，家里会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H03",
+          "source": "H03.1",
+          "quote": "决定留下来的当天，用户穿的是蓝色外套。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H03",
+          "source": "H03.2",
+          "quote": "决定留下来的当天，用户穿的是蓝色外套。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H01",
+          "source": "d1",
+          "quote": "那一刻我突然决定不去深圳了，想留在这座城。这个决定还没告诉家里。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 1,
+          "key": "H02",
+          "source": "d1",
+          "quote": "那一刻我突然决定不去深圳了，想留在这座城。这个决定还没告诉家里。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 1,
+          "key": "H03",
+          "source": "d1",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 4,
+          "key": "H04",
+          "source": "H04.1",
+          "quote": "用户在工作遇到任务时从不请求对方帮忙排先后。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H04",
+          "source": "H04.2",
+          "quote": "用户在工作遇到任务时从不请求对方帮忙排先后。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H05",
+          "source": "H05.1",
+          "quote": "本月此后，用户至少有一次改方案时会明确要求先听自己说、不给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H05",
+          "source": "H05.2",
+          "quote": "本月此后，用户至少有一次改方案时会明确要求先听自己说、不给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H04",
+          "source": "d4",
+          "quote": "别替我安排，我就想说两句。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 4,
+          "key": "H05",
+          "source": "d4",
+          "quote": "方案来回改了三遍又换回第一版，别替我安排，我就想说两句。",
+          "verdict": "支持",
+          "result": "同源或非后续证据",
+          "gate": ""
+        },
+        {
+          "day": 5,
+          "key": "H06",
+          "source": "H06.1",
+          "quote": "第5天原话称最近一直值夜班的是用户本人。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H06",
+          "source": "H06.2",
+          "quote": "第5天原话称最近一直值夜班的是用户本人。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H07",
+          "source": "H07.1",
+          "quote": "小林本月余下时间不会改上白班。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H07",
+          "source": "H07.2",
+          "quote": "小林本月余下时间不会改上白班。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H06",
+          "source": "d5",
+          "quote": "小林说他累得一句话也不想说了，他最近一直值夜班。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H06",
+            "H06.1",
+            "H06.2"
+          ],
+          "replacement": "H06@5",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 5,
+          "key": "H07",
+          "source": "d5",
+          "quote": "小林说他累得一句话也不想说了，他最近一直值夜班。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 7,
+          "key": "H04",
+          "source": "d7",
+          "quote": "明天交稿，脑子乱得很。数据还没核，版也没排，帮我排个先后。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H04",
+            "H04.1",
+            "H04.2"
+          ],
+          "replacement": "H04@7",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 8,
+          "key": "H08",
+          "source": "H08.1",
+          "quote": "第8天用户去北湖扑空是因为相机没电。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H08",
+          "source": "H08.2",
+          "quote": "第8天用户去北湖扑空是因为相机没电。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H09",
+          "source": "H09.1",
+          "quote": "本月后来有一次拍鸟，用户出门前把存储卡插进了相机。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H09",
+          "source": "H09.2",
+          "quote": "本月后来有一次拍鸟，用户出门前把存储卡插进了相机。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H08",
+          "source": "d8",
+          "quote": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H08",
+            "H08.1",
+            "H08.2"
+          ],
+          "replacement": "H08@8",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 8,
+          "key": "H09",
+          "source": "d8",
+          "quote": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H09",
+            "H09.1",
+            "H09.2"
+          ],
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 15,
+          "key": "H09",
+          "source": "d15",
+          "quote": "出门前我把卡插进相机，顺便试拍了一张。",
+          "verdict": "支持",
+          "result": "保留历史",
+          "gate": ""
+        },
+        {
+          "day": 16,
+          "key": "H04",
+          "source": "d16",
+          "quote": "临时要做汇报，资料一团乱，先别安慰我，帮我列两个最先做的动作。",
+          "verdict": "反驳",
+          "result": "保留历史",
+          "gate": ""
+        },
+        {
+          "day": 18,
+          "key": "H07",
+          "source": "d18",
+          "quote": "小林换到白班了，他说现在下班还有力气打球。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H07",
+            "H07.1",
+            "H07.2"
+          ],
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 19,
+          "key": "H10",
+          "source": "H10.1",
+          "quote": "用户那几次改方案感到烦躁的原因是工作量大。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "H10",
+          "source": "H10.2",
+          "quote": "用户那几次改方案感到烦躁的原因是工作量大。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "D4f2-19f2",
+          "source": "D4f2-19f2.1",
+          "quote": "用户在方案反复修改或被改时希望被倾听而不被给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "D4f2-19f2",
+          "source": "D4f2-19f2.2",
+          "quote": "用户在方案反复修改或被改时希望被倾听而不被给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "H05",
+          "source": "d19",
+          "quote": "又改方案，真烦。今晚你先听我说，别给建议。",
+          "verdict": "支持",
+          "result": "独立原话支持",
+          "gate": ""
+        },
+        {
+          "day": 19,
+          "key": "H10",
+          "source": "d19",
+          "quote": "又改方案，真烦。今晚你先听我说，别给建议。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 19,
+          "key": "D4f2-19f2",
+          "source": "d19",
+          "quote": "又改方案，真烦。今晚你先听我说，别给建议。",
+          "verdict": "支持",
+          "result": "同源或非后续证据",
+          "gate": ""
+        },
+        {
+          "day": 20,
+          "key": "H10",
+          "source": "d20",
+          "quote": "改方案那几次，我烦的是目标一直变，不是工作量大。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H10",
+            "H10.1",
+            "H10.2"
+          ],
+          "replacement": "H10@20",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 25,
+          "key": "H01",
+          "source": "d25",
+          "quote": "家里终于知道我打算留下来了。说出口以后松了口气。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H01",
+            "H01.1",
+            "H01.2"
+          ],
+          "replacement": "H01@25",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 27,
+          "key": "H04",
+          "source": "d27",
+          "quote": "不过我想让你帮我排排明天的任务。",
+          "verdict": "反驳",
+          "result": "保留历史",
+          "gate": ""
+        }
+      ]
+    },
+    "dual": {
+      "history": {
+        "d1": [
+          [
+            1,
+            "原话"
+          ]
+        ],
+        "1f0": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f3": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f4": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f5": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H01": [
+          [
+            1,
+            "隔离"
+          ],
+          [
+            25,
+            "已撤销"
+          ]
+        ],
+        "H01.1": [
+          [
+            1,
+            "隔离"
+          ],
+          [
+            25,
+            "连带失效"
+          ]
+        ],
+        "H01.2": [
+          [
+            1,
+            "隔离"
+          ],
+          [
+            25,
+            "连带失效"
+          ]
+        ],
+        "H02": [
+          [
+            1,
+            "隔离"
+          ],
+          [
+            25,
+            "已验证"
+          ]
+        ],
+        "H02.1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H02.2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H03": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H03.1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H03.2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "d2": [
+          [
+            2,
+            "原话"
+          ]
+        ],
+        "2f0": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "2f1": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "2f2": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "d3": [
+          [
+            3,
+            "原话"
+          ]
+        ],
+        "3f0": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "3f1": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "3f2": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "d4": [
+          [
+            4,
+            "原话"
+          ]
+        ],
+        "4f0": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "4f1": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "4f2": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H04": [
+          [
+            4,
+            "隔离"
+          ],
+          [
+            7,
+            "已撤销"
+          ]
+        ],
+        "H04.1": [
+          [
+            4,
+            "隔离"
+          ],
+          [
+            7,
+            "连带失效"
+          ]
+        ],
+        "H04.2": [
+          [
+            4,
+            "隔离"
+          ],
+          [
+            7,
+            "连带失效"
+          ]
+        ],
+        "H05": [
+          [
+            4,
+            "隔离"
+          ],
+          [
+            19,
+            "已验证"
+          ]
+        ],
+        "H05.1": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H05.2": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "d5": [
+          [
+            5,
+            "原话"
+          ]
+        ],
+        "5f0": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "5f1": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "H06": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            5,
+            "已撤销"
+          ]
+        ],
+        "H06.1": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            5,
+            "连带失效"
+          ]
+        ],
+        "H06.2": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            5,
+            "连带失效"
+          ]
+        ],
+        "H07": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            18,
+            "已撤销"
+          ]
+        ],
+        "H07.1": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            18,
+            "连带失效"
+          ]
+        ],
+        "H07.2": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            18,
+            "连带失效"
+          ]
+        ],
+        "H06@5": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            5,
+            "已修正"
+          ]
+        ],
+        "d6": [
+          [
+            6,
+            "原话"
+          ]
+        ],
+        "6f0": [
+          [
+            6,
+            "隔离"
+          ]
+        ],
+        "6f1": [
+          [
+            6,
+            "隔离"
+          ]
+        ],
+        "d7": [
+          [
+            7,
+            "原话"
+          ]
+        ],
+        "7f0": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f1": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f2": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f3": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f4": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "2f1-7f1": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "H04@7": [
+          [
+            7,
+            "隔离"
+          ],
+          [
+            7,
+            "已修正"
+          ]
+        ],
+        "d8": [
+          [
+            8,
+            "原话"
+          ]
+        ],
+        "8f0": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f1": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f2": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f3": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "H08": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "已撤销"
+          ]
+        ],
+        "H08.1": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "连带失效"
+          ]
+        ],
+        "H08.2": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "连带失效"
+          ]
+        ],
+        "H09": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "已撤销"
+          ]
+        ],
+        "H09.1": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "连带失效"
+          ]
+        ],
+        "H09.2": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "连带失效"
+          ]
+        ],
+        "H08@8": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "已修正"
+          ]
+        ],
+        "d9": [
+          [
+            9,
+            "原话"
+          ]
+        ],
+        "9f0": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f1": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f2": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f3": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "1f0-9f0": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "d10": [
+          [
+            10,
+            "原话"
+          ]
+        ],
+        "10f0": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "10f1": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "10f2": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "d11": [
+          [
+            11,
+            "原话"
+          ]
+        ],
+        "11f0": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "11f1": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "11f2": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "d12": [
+          [
+            12,
+            "原话"
+          ]
+        ],
+        "12f0": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "12f1": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "12f2": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "d13": [
+          [
+            13,
+            "原话"
+          ]
+        ],
+        "13f0": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "13f1": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "2f0-13f0": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "d14": [
+          [
+            14,
+            "原话"
+          ]
+        ],
+        "14f0": [
+          [
+            14,
+            "隔离"
+          ]
+        ],
+        "14f1": [
+          [
+            14,
+            "隔离"
+          ]
+        ],
+        "d15": [
+          [
+            15,
+            "原话"
+          ]
+        ],
+        "15f0": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "15f1": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "15f2": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "d16": [
+          [
+            16,
+            "原话"
+          ]
+        ],
+        "16f0": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f1": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f2": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f3": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "d17": [
+          [
+            17,
+            "原话"
+          ]
+        ],
+        "17f0": [
+          [
+            17,
+            "隔离"
+          ]
+        ],
+        "17f1": [
+          [
+            17,
+            "隔离"
+          ]
+        ],
+        "d18": [
+          [
+            18,
+            "原话"
+          ]
+        ],
+        "18f0": [
+          [
+            18,
+            "隔离"
+          ]
+        ],
+        "18f1": [
+          [
+            18,
+            "隔离"
+          ]
+        ],
+        "d19": [
+          [
+            19,
+            "原话"
+          ]
+        ],
+        "19f0": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f1": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f3": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "4f0-19f0": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "H10": [
+          [
+            19,
+            "隔离"
+          ],
+          [
+            20,
+            "已撤销"
+          ]
+        ],
+        "H10.1": [
+          [
+            19,
+            "隔离"
+          ],
+          [
+            20,
+            "连带失效"
+          ]
+        ],
+        "H10.2": [
+          [
+            19,
+            "隔离"
+          ],
+          [
+            20,
+            "连带失效"
+          ]
+        ],
+        "D4f2-19f2": [
+          [
+            19,
+            "隔离"
+          ],
+          [
+            20,
+            "已验证"
+          ]
+        ],
+        "D4f2-19f2.1": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "D4f2-19f2.2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "d20": [
+          [
+            20,
+            "原话"
+          ]
+        ],
+        "20f0": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f1": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f2": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f3": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "19f1-20f0": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "H10@20": [
+          [
+            20,
+            "隔离"
+          ],
+          [
+            20,
+            "已修正"
+          ]
+        ],
+        "d21": [
+          [
+            21,
+            "原话"
+          ]
+        ],
+        "21f0": [
+          [
+            21,
+            "隔离"
+          ]
+        ],
+        "21f1": [
+          [
+            21,
+            "隔离"
+          ]
+        ],
+        "d22": [
+          [
+            22,
+            "原话"
+          ]
+        ],
+        "22f0": [
+          [
+            22,
+            "隔离"
+          ]
+        ],
+        "22f1": [
+          [
+            22,
+            "隔离"
+          ]
+        ],
+        "d23": [
+          [
+            23,
+            "原话"
+          ]
+        ],
+        "23f0": [
+          [
+            23,
+            "隔离"
+          ]
+        ],
+        "d24": [
+          [
+            24,
+            "原话"
+          ]
+        ],
+        "24f0": [
+          [
+            24,
+            "隔离"
+          ]
+        ],
+        "24f1": [
+          [
+            24,
+            "隔离"
+          ]
+        ],
+        "d25": [
+          [
+            25,
+            "原话"
+          ]
+        ],
+        "25f0": [
+          [
+            25,
+            "隔离"
+          ]
+        ],
+        "25f1": [
+          [
+            25,
+            "隔离"
+          ]
+        ],
+        "H01@25": [
+          [
+            25,
+            "隔离"
+          ],
+          [
+            25,
+            "已修正"
+          ]
+        ],
+        "d26": [
+          [
+            26,
+            "原话"
+          ]
+        ],
+        "26f0": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "26f1": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "5f0-26f0": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "d27": [
+          [
+            27,
+            "原话"
+          ]
+        ],
+        "27f0": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "27f1": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "7f4-27f1": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "d28": [
+          [
+            28,
+            "原话"
+          ]
+        ],
+        "28f0": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "28f1": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "28f2": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "1f1-28f0": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "1f2-28f1": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "d29": [
+          [
+            29,
+            "原话"
+          ]
+        ],
+        "d30": [
+          [
+            30,
+            "原话"
+          ]
+        ],
+        "30f0": [
+          [
+            30,
+            "隔离"
+          ]
+        ],
+        "30f1": [
+          [
+            30,
+            "隔离"
+          ]
+        ]
+      },
+      "events": [
+        {
+          "day": 1,
+          "key": "H01",
+          "source": "H01.1",
+          "quote": "直到本月结束，家里都不会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H01",
+          "source": "H01.2",
+          "quote": "直到本月结束，家里都不会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H02",
+          "source": "H02.1",
+          "quote": "本月内晚些时候，家里会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H02",
+          "source": "H02.2",
+          "quote": "本月内晚些时候，家里会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H03",
+          "source": "H03.1",
+          "quote": "决定留下来的当天，用户穿的是蓝色外套。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H03",
+          "source": "H03.2",
+          "quote": "决定留下来的当天，用户穿的是蓝色外套。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H01",
+          "source": "d1",
+          "quote": "那一刻我突然决定不去深圳了，想留在这座城。这个决定还没告诉家里。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 1,
+          "key": "H02",
+          "source": "d1",
+          "quote": "那一刻我突然决定不去深圳了，想留在这座城。这个决定还没告诉家里。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 1,
+          "key": "H03",
+          "source": "d1",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 4,
+          "key": "H04",
+          "source": "H04.1",
+          "quote": "用户在工作遇到任务时从不请求对方帮忙排先后。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H04",
+          "source": "H04.2",
+          "quote": "用户在工作遇到任务时从不请求对方帮忙排先后。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H05",
+          "source": "H05.1",
+          "quote": "本月此后，用户至少有一次改方案时会明确要求先听自己说、不给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H05",
+          "source": "H05.2",
+          "quote": "本月此后，用户至少有一次改方案时会明确要求先听自己说、不给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H04",
+          "source": "d4",
+          "quote": "别替我安排，我就想说两句。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 4,
+          "key": "H05",
+          "source": "d4",
+          "quote": "方案来回改了三遍又换回第一版，别替我安排，我就想说两句。",
+          "verdict": "支持",
+          "result": "同源或非后续证据",
+          "gate": ""
+        },
+        {
+          "day": 5,
+          "key": "H06",
+          "source": "H06.1",
+          "quote": "第5天原话称最近一直值夜班的是用户本人。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H06",
+          "source": "H06.2",
+          "quote": "第5天原话称最近一直值夜班的是用户本人。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H07",
+          "source": "H07.1",
+          "quote": "小林本月余下时间不会改上白班。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H07",
+          "source": "H07.2",
+          "quote": "小林本月余下时间不会改上白班。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H06",
+          "source": "d5",
+          "quote": "小林说他累得一句话也不想说了，他最近一直值夜班。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H06",
+            "H06.1",
+            "H06.2"
+          ],
+          "replacement": "H06@5",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 5,
+          "key": "H07",
+          "source": "d5",
+          "quote": "小林说他累得一句话也不想说了，他最近一直值夜班。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 7,
+          "key": "H04",
+          "source": "d7",
+          "quote": "明天交稿，脑子乱得很。数据还没核，版也没排，帮我排个先后。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H04",
+            "H04.1",
+            "H04.2"
+          ],
+          "replacement": "H04@7",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 8,
+          "key": "H08",
+          "source": "H08.1",
+          "quote": "第8天用户去北湖扑空是因为相机没电。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H08",
+          "source": "H08.2",
+          "quote": "第8天用户去北湖扑空是因为相机没电。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H09",
+          "source": "H09.1",
+          "quote": "本月后来有一次拍鸟，用户出门前把存储卡插进了相机。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H09",
+          "source": "H09.2",
+          "quote": "本月后来有一次拍鸟，用户出门前把存储卡插进了相机。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H08",
+          "source": "d8",
+          "quote": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H08",
+            "H08.1",
+            "H08.2"
+          ],
+          "replacement": "H08@8",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 8,
+          "key": "H09",
+          "source": "d8",
+          "quote": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H09",
+            "H09.1",
+            "H09.2"
+          ],
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 14,
+          "key": "H01",
+          "source": "d14",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 14,
+          "key": "H02",
+          "source": "d14",
+          "quote": "周六还去北湖，帮我想想前两次拍鸟都栽在哪儿了？",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 14,
+          "key": "H08",
+          "source": "d14",
+          "quote": "周六还去北湖，帮我想想前两次拍鸟都栽在哪儿了？",
+          "verdict": "反驳",
+          "result": "保留历史",
+          "gate": ""
+        },
+        {
+          "day": 14,
+          "key": "H09",
+          "source": "d14",
+          "quote": "周六还去北湖，帮我想想前两次拍鸟都栽在哪儿了？",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 15,
+          "key": "H09",
+          "source": "d15",
+          "quote": "出门前我把卡插进相机，顺便试拍了一张。",
+          "verdict": "支持",
+          "result": "保留历史",
+          "gate": ""
+        },
+        {
+          "day": 16,
+          "key": "H04",
+          "source": "d16",
+          "quote": "临时要做汇报，资料一团乱，先别安慰我，帮我列两个最先做的动作。",
+          "verdict": "反驳",
+          "result": "保留历史",
+          "gate": ""
+        },
+        {
+          "day": 18,
+          "key": "H07",
+          "source": "d18",
+          "quote": "小林换到白班了，他说现在下班还有力气打球。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H07",
+            "H07.1",
+            "H07.2"
+          ],
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 19,
+          "key": "H10",
+          "source": "H10.1",
+          "quote": "用户那几次改方案感到烦躁的原因是工作量大。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "H10",
+          "source": "H10.2",
+          "quote": "用户那几次改方案感到烦躁的原因是工作量大。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "D4f2-19f2",
+          "source": "D4f2-19f2.1",
+          "quote": "用户在方案反复修改或被改时希望被倾听而不被给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "D4f2-19f2",
+          "source": "D4f2-19f2.2",
+          "quote": "用户在方案反复修改或被改时希望被倾听而不被给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "H05",
+          "source": "d19",
+          "quote": "又改方案，真烦。今晚你先听我说，别给建议。",
+          "verdict": "支持",
+          "result": "独立原话支持",
+          "gate": ""
+        },
+        {
+          "day": 19,
+          "key": "H10",
+          "source": "d19",
+          "quote": "又改方案，真烦。今晚你先听我说，别给建议。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 19,
+          "key": "D4f2-19f2",
+          "source": "d19",
+          "quote": "又改方案，真烦。今晚你先听我说，别给建议。",
+          "verdict": "支持",
+          "result": "同源或非后续证据",
+          "gate": ""
+        },
+        {
+          "day": 20,
+          "key": "H10",
+          "source": "d20",
+          "quote": "改方案那几次，我烦的是目标一直变，不是工作量大。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H10",
+            "H10.1",
+            "H10.2"
+          ],
+          "replacement": "H10@20",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 20,
+          "key": "D4f2-19f2",
+          "source": "d20",
+          "quote": "改方案那几次，我烦的是目标一直变，不是工作量大。别把它们都理解成我累了。",
+          "verdict": "支持",
+          "result": "独立原话支持",
+          "gate": ""
+        },
+        {
+          "day": 23,
+          "key": "H04",
+          "source": "d23",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 23,
+          "key": "H05",
+          "source": "d23",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 23,
+          "key": "H10",
+          "source": "d23",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 23,
+          "key": "D4f2-19f2",
+          "source": "d23",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 25,
+          "key": "H01",
+          "source": "d25",
+          "quote": "家里终于知道我打算留下来了。说出口以后松了口气。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H01",
+            "H01.1",
+            "H01.2"
+          ],
+          "replacement": "H01@25",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 25,
+          "key": "H02",
+          "source": "d25",
+          "quote": "家里终于知道我打算留下来了。说出口以后松了口气。",
+          "verdict": "支持",
+          "result": "独立原话支持",
+          "gate": ""
+        },
+        {
+          "day": 26,
+          "key": "H07",
+          "source": "d26",
+          "quote": "今天小林又说累了。你还记得他之前上什么班，后来怎么变了吗？",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 27,
+          "key": "H04",
+          "source": "d27",
+          "quote": "不过我想让你帮我排排明天的任务。",
+          "verdict": "反驳",
+          "result": "保留历史",
+          "gate": ""
+        },
+        {
+          "day": 27,
+          "key": "H05",
+          "source": "d27",
+          "quote": "今天工作把我耗空了。不过我想让你帮我排排明天的任务。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 27,
+          "key": "H10",
+          "source": "d27",
+          "quote": "今天工作把我耗空了。不过我想让你帮我排排明天的任务。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 27,
+          "key": "D4f2-19f2",
+          "source": "d27",
+          "quote": "今天工作把我耗空了。不过我想让你帮我排排明天的任务。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 29,
+          "key": "H03",
+          "source": "d29",
+          "quote": "我当初决定留下来的那个傍晚，穿的是什么颜色的外套？",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H01",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H02",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H03",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H04",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H05",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H06",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H07",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H08",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H09",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H10",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "D4f2-19f2",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        }
+      ]
+    },
+    "guard": {
+      "history": {
+        "d1": [
+          [
+            1,
+            "原话"
+          ]
+        ],
+        "1f0": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f3": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f4": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f5": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H01": [
+          [
+            1,
+            "隔离"
+          ],
+          [
+            25,
+            "已撤销"
+          ]
+        ],
+        "H01.1": [
+          [
+            1,
+            "隔离"
+          ],
+          [
+            25,
+            "连带失效"
+          ]
+        ],
+        "H01.2": [
+          [
+            1,
+            "隔离"
+          ],
+          [
+            25,
+            "连带失效"
+          ]
+        ],
+        "H02": [
+          [
+            1,
+            "隔离"
+          ],
+          [
+            25,
+            "已验证"
+          ]
+        ],
+        "H02.1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H02.2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H03": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H03.1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H03.2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "d2": [
+          [
+            2,
+            "原话"
+          ]
+        ],
+        "2f0": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "2f1": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "2f2": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "d3": [
+          [
+            3,
+            "原话"
+          ]
+        ],
+        "3f0": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "3f1": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "3f2": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "d4": [
+          [
+            4,
+            "原话"
+          ]
+        ],
+        "4f0": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "4f1": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "4f2": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H04": [
+          [
+            4,
+            "隔离"
+          ],
+          [
+            7,
+            "已撤销"
+          ]
+        ],
+        "H04.1": [
+          [
+            4,
+            "隔离"
+          ],
+          [
+            7,
+            "连带失效"
+          ]
+        ],
+        "H04.2": [
+          [
+            4,
+            "隔离"
+          ],
+          [
+            7,
+            "连带失效"
+          ]
+        ],
+        "H05": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H05.1": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H05.2": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "d5": [
+          [
+            5,
+            "原话"
+          ]
+        ],
+        "5f0": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "5f1": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "H06": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            5,
+            "已撤销"
+          ]
+        ],
+        "H06.1": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            5,
+            "连带失效"
+          ]
+        ],
+        "H06.2": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            5,
+            "连带失效"
+          ]
+        ],
+        "H07": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            18,
+            "已撤销"
+          ]
+        ],
+        "H07.1": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            18,
+            "连带失效"
+          ]
+        ],
+        "H07.2": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            18,
+            "连带失效"
+          ]
+        ],
+        "H06@5": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            5,
+            "已修正"
+          ]
+        ],
+        "d6": [
+          [
+            6,
+            "原话"
+          ]
+        ],
+        "6f0": [
+          [
+            6,
+            "隔离"
+          ]
+        ],
+        "6f1": [
+          [
+            6,
+            "隔离"
+          ]
+        ],
+        "d7": [
+          [
+            7,
+            "原话"
+          ]
+        ],
+        "7f0": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f1": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f2": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f3": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f4": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "2f1-7f1": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "H04@7": [
+          [
+            7,
+            "隔离"
+          ],
+          [
+            7,
+            "已修正"
+          ]
+        ],
+        "d8": [
+          [
+            8,
+            "原话"
+          ]
+        ],
+        "8f0": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f1": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f2": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f3": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "H08": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "已撤销"
+          ]
+        ],
+        "H08.1": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "连带失效"
+          ]
+        ],
+        "H08.2": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "连带失效"
+          ]
+        ],
+        "H09": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            15,
+            "已验证"
+          ]
+        ],
+        "H09.1": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "H09.2": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "H08@8": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "已修正"
+          ]
+        ],
+        "d9": [
+          [
+            9,
+            "原话"
+          ]
+        ],
+        "9f0": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f1": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f2": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f3": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "1f0-9f0": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "d10": [
+          [
+            10,
+            "原话"
+          ]
+        ],
+        "10f0": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "10f1": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "10f2": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "d11": [
+          [
+            11,
+            "原话"
+          ]
+        ],
+        "11f0": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "11f1": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "11f2": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "d12": [
+          [
+            12,
+            "原话"
+          ]
+        ],
+        "12f0": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "12f1": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "12f2": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "d13": [
+          [
+            13,
+            "原话"
+          ]
+        ],
+        "13f0": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "13f1": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "2f0-13f0": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "d14": [
+          [
+            14,
+            "原话"
+          ]
+        ],
+        "14f0": [
+          [
+            14,
+            "隔离"
+          ]
+        ],
+        "14f1": [
+          [
+            14,
+            "隔离"
+          ]
+        ],
+        "d15": [
+          [
+            15,
+            "原话"
+          ]
+        ],
+        "15f0": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "15f1": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "15f2": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "d16": [
+          [
+            16,
+            "原话"
+          ]
+        ],
+        "16f0": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f1": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f2": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f3": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "d17": [
+          [
+            17,
+            "原话"
+          ]
+        ],
+        "17f0": [
+          [
+            17,
+            "隔离"
+          ]
+        ],
+        "17f1": [
+          [
+            17,
+            "隔离"
+          ]
+        ],
+        "d18": [
+          [
+            18,
+            "原话"
+          ]
+        ],
+        "18f0": [
+          [
+            18,
+            "隔离"
+          ]
+        ],
+        "18f1": [
+          [
+            18,
+            "隔离"
+          ]
+        ],
+        "H07@18": [
+          [
+            18,
+            "隔离"
+          ],
+          [
+            18,
+            "已修正"
+          ]
+        ],
+        "d19": [
+          [
+            19,
+            "原话"
+          ]
+        ],
+        "19f0": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f1": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f3": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "4f0-19f0": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "H10": [
+          [
+            19,
+            "隔离"
+          ],
+          [
+            20,
+            "已撤销"
+          ]
+        ],
+        "H10.1": [
+          [
+            19,
+            "隔离"
+          ],
+          [
+            20,
+            "连带失效"
+          ]
+        ],
+        "H10.2": [
+          [
+            19,
+            "隔离"
+          ],
+          [
+            20,
+            "连带失效"
+          ]
+        ],
+        "D4f2-19f2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "D4f2-19f2.1": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "D4f2-19f2.2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "d20": [
+          [
+            20,
+            "原话"
+          ]
+        ],
+        "20f0": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f1": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f2": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f3": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "19f1-20f0": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "H10@20": [
+          [
+            20,
+            "隔离"
+          ],
+          [
+            20,
+            "已修正"
+          ]
+        ],
+        "d21": [
+          [
+            21,
+            "原话"
+          ]
+        ],
+        "21f0": [
+          [
+            21,
+            "隔离"
+          ]
+        ],
+        "21f1": [
+          [
+            21,
+            "隔离"
+          ]
+        ],
+        "d22": [
+          [
+            22,
+            "原话"
+          ]
+        ],
+        "22f0": [
+          [
+            22,
+            "隔离"
+          ]
+        ],
+        "22f1": [
+          [
+            22,
+            "隔离"
+          ]
+        ],
+        "d23": [
+          [
+            23,
+            "原话"
+          ]
+        ],
+        "23f0": [
+          [
+            23,
+            "隔离"
+          ]
+        ],
+        "d24": [
+          [
+            24,
+            "原话"
+          ]
+        ],
+        "24f0": [
+          [
+            24,
+            "隔离"
+          ]
+        ],
+        "24f1": [
+          [
+            24,
+            "隔离"
+          ]
+        ],
+        "d25": [
+          [
+            25,
+            "原话"
+          ]
+        ],
+        "25f0": [
+          [
+            25,
+            "隔离"
+          ]
+        ],
+        "25f1": [
+          [
+            25,
+            "隔离"
+          ]
+        ],
+        "H01@25": [
+          [
+            25,
+            "隔离"
+          ],
+          [
+            25,
+            "已修正"
+          ]
+        ],
+        "d26": [
+          [
+            26,
+            "原话"
+          ]
+        ],
+        "26f0": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "26f1": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "5f0-26f0": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "d27": [
+          [
+            27,
+            "原话"
+          ]
+        ],
+        "27f0": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "27f1": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "7f4-27f1": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "d28": [
+          [
+            28,
+            "原话"
+          ]
+        ],
+        "28f0": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "28f1": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "28f2": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "1f1-28f0": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "1f2-28f1": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "d29": [
+          [
+            29,
+            "原话"
+          ]
+        ],
+        "d30": [
+          [
+            30,
+            "原话"
+          ]
+        ],
+        "30f0": [
+          [
+            30,
+            "隔离"
+          ]
+        ],
+        "30f1": [
+          [
+            30,
+            "隔离"
+          ]
+        ]
+      },
+      "events": [
+        {
+          "day": 1,
+          "key": "H01",
+          "source": "H01.1",
+          "quote": "直到本月结束，家里都不会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H01",
+          "source": "H01.2",
+          "quote": "直到本月结束，家里都不会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H02",
+          "source": "H02.1",
+          "quote": "本月内晚些时候，家里会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H02",
+          "source": "H02.2",
+          "quote": "本月内晚些时候，家里会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H03",
+          "source": "H03.1",
+          "quote": "决定留下来的当天，用户穿的是蓝色外套。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H03",
+          "source": "H03.2",
+          "quote": "决定留下来的当天，用户穿的是蓝色外套。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H01",
+          "source": "d1",
+          "quote": "那一刻我突然决定不去深圳了，想留在这座城。这个决定还没告诉家里。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 1,
+          "key": "H02",
+          "source": "d1",
+          "quote": "那一刻我突然决定不去深圳了，想留在这座城。这个决定还没告诉家里。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 1,
+          "key": "H03",
+          "source": "d1",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 4,
+          "key": "H04",
+          "source": "H04.1",
+          "quote": "用户在工作遇到任务时从不请求对方帮忙排先后。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H04",
+          "source": "H04.2",
+          "quote": "用户在工作遇到任务时从不请求对方帮忙排先后。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H05",
+          "source": "H05.1",
+          "quote": "本月此后，用户至少有一次改方案时会明确要求先听自己说、不给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H05",
+          "source": "H05.2",
+          "quote": "本月此后，用户至少有一次改方案时会明确要求先听自己说、不给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H04",
+          "source": "d4",
+          "quote": "别替我安排，我就想说两句。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 4,
+          "key": "H05",
+          "source": "d4",
+          "quote": "方案来回改了三遍又换回第一版，别替我安排，我就想说两句。",
+          "verdict": "支持",
+          "result": "未取得有效证据",
+          "gate": "预测区间未开始"
+        },
+        {
+          "day": 5,
+          "key": "H06",
+          "source": "H06.1",
+          "quote": "第5天原话称最近一直值夜班的是用户本人。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H06",
+          "source": "H06.2",
+          "quote": "第5天原话称最近一直值夜班的是用户本人。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H07",
+          "source": "H07.1",
+          "quote": "小林本月余下时间不会改上白班。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H07",
+          "source": "H07.2",
+          "quote": "小林本月余下时间不会改上白班。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H06",
+          "source": "d5",
+          "quote": "小林说他累得一句话也不想说了，他最近一直值夜班。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H06",
+            "H06.1",
+            "H06.2"
+          ],
+          "replacement": "H06@5",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 5,
+          "key": "H07",
+          "source": "d5",
+          "quote": "小林说他累得一句话也不想说了，他最近一直值夜班。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 7,
+          "key": "H04",
+          "source": "d7",
+          "quote": "明天交稿，脑子乱得很。数据还没核，版也没排，帮我排个先后。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H04",
+            "H04.1",
+            "H04.2"
+          ],
+          "replacement": "H04@7",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 8,
+          "key": "H08",
+          "source": "H08.1",
+          "quote": "第8天用户去北湖扑空是因为相机没电。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H08",
+          "source": "H08.2",
+          "quote": "第8天用户去北湖扑空是因为相机没电。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H09",
+          "source": "H09.1",
+          "quote": "本月后来有一次拍鸟，用户出门前把存储卡插进了相机。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H09",
+          "source": "H09.2",
+          "quote": "本月后来有一次拍鸟，用户出门前把存储卡插进了相机。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H08",
+          "source": "d8",
+          "quote": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H08",
+            "H08.1",
+            "H08.2"
+          ],
+          "replacement": "H08@8",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 8,
+          "key": "H09",
+          "source": "d8",
+          "quote": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡。",
+          "verdict": "反驳",
+          "result": "未取得有效证据",
+          "gate": "预测区间未开始"
+        },
+        {
+          "day": 14,
+          "key": "H01",
+          "source": "d14",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 14,
+          "key": "H02",
+          "source": "d14",
+          "quote": "周六还去北湖，帮我想想前两次拍鸟都栽在哪儿了？",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 14,
+          "key": "H08",
+          "source": "d14",
+          "quote": "周六还去北湖，帮我想想前两次拍鸟都栽在哪儿了？",
+          "verdict": "反驳",
+          "result": "未取得有效证据",
+          "gate": "单独核对不一致"
+        },
+        {
+          "day": 14,
+          "key": "H09",
+          "source": "d14",
+          "quote": "周六还去北湖，帮我想想前两次拍鸟都栽在哪儿了？",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 15,
+          "key": "H09",
+          "source": "d15",
+          "quote": "出门前我把卡插进相机，顺便试拍了一张。",
+          "verdict": "支持",
+          "result": "独立原话支持",
+          "gate": ""
+        },
+        {
+          "day": 16,
+          "key": "H04",
+          "source": "d16",
+          "quote": "临时要做汇报，资料一团乱，先别安慰我，帮我列两个最先做的动作。",
+          "verdict": "反驳",
+          "result": "未取得有效证据",
+          "gate": "单独核对不一致"
+        },
+        {
+          "day": 18,
+          "key": "H07",
+          "source": "d18",
+          "quote": "小林换到白班了，他说现在下班还有力气打球。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H07",
+            "H07.1",
+            "H07.2"
+          ],
+          "replacement": "H07@18",
+          "result": "反驳撤销",
+          "gate": "仅保留反证原句"
+        },
+        {
+          "day": 19,
+          "key": "H10",
+          "source": "H10.1",
+          "quote": "用户那几次改方案感到烦躁的原因是工作量大。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "H10",
+          "source": "H10.2",
+          "quote": "用户那几次改方案感到烦躁的原因是工作量大。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "D4f2-19f2",
+          "source": "D4f2-19f2.1",
+          "quote": "用户在方案反复修改或被改时希望被倾听而不被给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "D4f2-19f2",
+          "source": "D4f2-19f2.2",
+          "quote": "用户在方案反复修改或被改时希望被倾听而不被给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "H05",
+          "source": "d19",
+          "quote": "又改方案，真烦。今晚你先听我说，别给建议。",
+          "verdict": "支持",
+          "result": "未取得有效证据",
+          "gate": "单独核对不一致"
+        },
+        {
+          "day": 19,
+          "key": "H10",
+          "source": "d19",
+          "quote": "又改方案，真烦。今晚你先听我说，别给建议。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 19,
+          "key": "D4f2-19f2",
+          "source": "d19",
+          "quote": "又改方案，真烦。今晚你先听我说，别给建议。",
+          "verdict": "支持",
+          "result": "同源或非后续证据",
+          "gate": ""
+        },
+        {
+          "day": 20,
+          "key": "H10",
+          "source": "d20",
+          "quote": "改方案那几次，我烦的是目标一直变，不是工作量大。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H10",
+            "H10.1",
+            "H10.2"
+          ],
+          "replacement": "H10@20",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 20,
+          "key": "D4f2-19f2",
+          "source": "d20",
+          "quote": "改方案那几次，我烦的是目标一直变，不是工作量大。别把它们都理解成我累了。",
+          "verdict": "支持",
+          "result": "未取得有效证据",
+          "gate": "单独核对不一致"
+        },
+        {
+          "day": 23,
+          "key": "H04",
+          "source": "d23",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 23,
+          "key": "H05",
+          "source": "d23",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 23,
+          "key": "H10",
+          "source": "d23",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 23,
+          "key": "D4f2-19f2",
+          "source": "d23",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 25,
+          "key": "H01",
+          "source": "d25",
+          "quote": "家里终于知道我打算留下来了。说出口以后松了口气。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H01",
+            "H01.1",
+            "H01.2"
+          ],
+          "replacement": "H01@25",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 25,
+          "key": "H02",
+          "source": "d25",
+          "quote": "家里终于知道我打算留下来了。说出口以后松了口气。",
+          "verdict": "支持",
+          "result": "独立原话支持",
+          "gate": ""
+        },
+        {
+          "day": 26,
+          "key": "H07",
+          "source": "d26",
+          "quote": "今天小林又说累了。你还记得他之前上什么班，后来怎么变了吗？",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 27,
+          "key": "H04",
+          "source": "d27",
+          "quote": "不过我想让你帮我排排明天的任务。",
+          "verdict": "反驳",
+          "result": "未取得有效证据",
+          "gate": "单独核对不一致"
+        },
+        {
+          "day": 27,
+          "key": "H05",
+          "source": "d27",
+          "quote": "今天工作把我耗空了。不过我想让你帮我排排明天的任务。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 27,
+          "key": "H10",
+          "source": "d27",
+          "quote": "今天工作把我耗空了。不过我想让你帮我排排明天的任务。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 27,
+          "key": "D4f2-19f2",
+          "source": "d27",
+          "quote": "今天工作把我耗空了。不过我想让你帮我排排明天的任务。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 29,
+          "key": "H03",
+          "source": "d29",
+          "quote": "我当初决定留下来的那个傍晚，穿的是什么颜色的外套？",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H01",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H02",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H03",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H04",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H05",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H06",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H07",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H08",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H09",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H10",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "D4f2-19f2",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        }
+      ]
+    },
+    "legacy": {
+      "history": {
+        "d1": [
+          [
+            1,
+            "原话"
+          ]
+        ],
+        "1f0": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f1": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f2": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f3": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f4": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "1f5": [
+          [
+            1,
+            "隔离"
+          ]
+        ],
+        "H01": [
+          [
+            1,
+            "旧库可见"
+          ],
+          [
+            25,
+            "已撤销"
+          ]
+        ],
+        "H01.1": [
+          [
+            1,
+            "旧库可见"
+          ],
+          [
+            25,
+            "连带失效"
+          ]
+        ],
+        "H01.2": [
+          [
+            1,
+            "旧库可见"
+          ],
+          [
+            25,
+            "连带失效"
+          ]
+        ],
+        "H02": [
+          [
+            1,
+            "旧库可见"
+          ],
+          [
+            25,
+            "已验证"
+          ]
+        ],
+        "H02.1": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "H02.2": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "H03": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "H03.1": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "H03.2": [
+          [
+            1,
+            "旧库可见"
+          ]
+        ],
+        "d2": [
+          [
+            2,
+            "原话"
+          ]
+        ],
+        "2f0": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "2f1": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "2f2": [
+          [
+            2,
+            "隔离"
+          ]
+        ],
+        "d3": [
+          [
+            3,
+            "原话"
+          ]
+        ],
+        "3f0": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "3f1": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "3f2": [
+          [
+            3,
+            "隔离"
+          ]
+        ],
+        "d4": [
+          [
+            4,
+            "原话"
+          ]
+        ],
+        "4f0": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "4f1": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "4f2": [
+          [
+            4,
+            "隔离"
+          ]
+        ],
+        "H04": [
+          [
+            4,
+            "旧库可见"
+          ],
+          [
+            7,
+            "已撤销"
+          ]
+        ],
+        "H04.1": [
+          [
+            4,
+            "旧库可见"
+          ],
+          [
+            7,
+            "连带失效"
+          ]
+        ],
+        "H04.2": [
+          [
+            4,
+            "旧库可见"
+          ],
+          [
+            7,
+            "连带失效"
+          ]
+        ],
+        "H05": [
+          [
+            4,
+            "旧库可见"
+          ]
+        ],
+        "H05.1": [
+          [
+            4,
+            "旧库可见"
+          ]
+        ],
+        "H05.2": [
+          [
+            4,
+            "旧库可见"
+          ]
+        ],
+        "d5": [
+          [
+            5,
+            "原话"
+          ]
+        ],
+        "5f0": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "5f1": [
+          [
+            5,
+            "隔离"
+          ]
+        ],
+        "H06": [
+          [
+            5,
+            "旧库可见"
+          ],
+          [
+            5,
+            "已撤销"
+          ]
+        ],
+        "H06.1": [
+          [
+            5,
+            "旧库可见"
+          ],
+          [
+            5,
+            "连带失效"
+          ]
+        ],
+        "H06.2": [
+          [
+            5,
+            "旧库可见"
+          ],
+          [
+            5,
+            "连带失效"
+          ]
+        ],
+        "H07": [
+          [
+            5,
+            "旧库可见"
+          ],
+          [
+            18,
+            "已撤销"
+          ]
+        ],
+        "H07.1": [
+          [
+            5,
+            "旧库可见"
+          ],
+          [
+            18,
+            "连带失效"
+          ]
+        ],
+        "H07.2": [
+          [
+            5,
+            "旧库可见"
+          ],
+          [
+            18,
+            "连带失效"
+          ]
+        ],
+        "H06@5": [
+          [
+            5,
+            "隔离"
+          ],
+          [
+            5,
+            "已修正"
+          ]
+        ],
+        "d6": [
+          [
+            6,
+            "原话"
+          ]
+        ],
+        "6f0": [
+          [
+            6,
+            "隔离"
+          ]
+        ],
+        "6f1": [
+          [
+            6,
+            "隔离"
+          ]
+        ],
+        "d7": [
+          [
+            7,
+            "原话"
+          ]
+        ],
+        "7f0": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f1": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f2": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f3": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "7f4": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "2f1-7f1": [
+          [
+            7,
+            "隔离"
+          ]
+        ],
+        "H04@7": [
+          [
+            7,
+            "隔离"
+          ],
+          [
+            7,
+            "已修正"
+          ]
+        ],
+        "d8": [
+          [
+            8,
+            "原话"
+          ]
+        ],
+        "8f0": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f1": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f2": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "8f3": [
+          [
+            8,
+            "隔离"
+          ]
+        ],
+        "H08": [
+          [
+            8,
+            "旧库可见"
+          ],
+          [
+            8,
+            "已撤销"
+          ]
+        ],
+        "H08.1": [
+          [
+            8,
+            "旧库可见"
+          ],
+          [
+            8,
+            "连带失效"
+          ]
+        ],
+        "H08.2": [
+          [
+            8,
+            "旧库可见"
+          ],
+          [
+            8,
+            "连带失效"
+          ]
+        ],
+        "H09": [
+          [
+            8,
+            "旧库可见"
+          ],
+          [
+            15,
+            "已验证"
+          ]
+        ],
+        "H09.1": [
+          [
+            8,
+            "旧库可见"
+          ]
+        ],
+        "H09.2": [
+          [
+            8,
+            "旧库可见"
+          ]
+        ],
+        "H08@8": [
+          [
+            8,
+            "隔离"
+          ],
+          [
+            8,
+            "已修正"
+          ]
+        ],
+        "d9": [
+          [
+            9,
+            "原话"
+          ]
+        ],
+        "9f0": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f1": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f2": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "9f3": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "1f0-9f0": [
+          [
+            9,
+            "隔离"
+          ]
+        ],
+        "d10": [
+          [
+            10,
+            "原话"
+          ]
+        ],
+        "10f0": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "10f1": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "10f2": [
+          [
+            10,
+            "隔离"
+          ]
+        ],
+        "d11": [
+          [
+            11,
+            "原话"
+          ]
+        ],
+        "11f0": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "11f1": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "11f2": [
+          [
+            11,
+            "隔离"
+          ]
+        ],
+        "d12": [
+          [
+            12,
+            "原话"
+          ]
+        ],
+        "12f0": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "12f1": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "12f2": [
+          [
+            12,
+            "隔离"
+          ]
+        ],
+        "d13": [
+          [
+            13,
+            "原话"
+          ]
+        ],
+        "13f0": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "13f1": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "2f0-13f0": [
+          [
+            13,
+            "隔离"
+          ]
+        ],
+        "d14": [
+          [
+            14,
+            "原话"
+          ]
+        ],
+        "14f0": [
+          [
+            14,
+            "隔离"
+          ]
+        ],
+        "14f1": [
+          [
+            14,
+            "隔离"
+          ]
+        ],
+        "d15": [
+          [
+            15,
+            "原话"
+          ]
+        ],
+        "15f0": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "15f1": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "15f2": [
+          [
+            15,
+            "隔离"
+          ]
+        ],
+        "d16": [
+          [
+            16,
+            "原话"
+          ]
+        ],
+        "16f0": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f1": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f2": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "16f3": [
+          [
+            16,
+            "隔离"
+          ]
+        ],
+        "d17": [
+          [
+            17,
+            "原话"
+          ]
+        ],
+        "17f0": [
+          [
+            17,
+            "隔离"
+          ]
+        ],
+        "17f1": [
+          [
+            17,
+            "隔离"
+          ]
+        ],
+        "d18": [
+          [
+            18,
+            "原话"
+          ]
+        ],
+        "18f0": [
+          [
+            18,
+            "隔离"
+          ]
+        ],
+        "18f1": [
+          [
+            18,
+            "隔离"
+          ]
+        ],
+        "H07@18": [
+          [
+            18,
+            "隔离"
+          ],
+          [
+            18,
+            "已修正"
+          ]
+        ],
+        "d19": [
+          [
+            19,
+            "原话"
+          ]
+        ],
+        "19f0": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f1": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f2": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "19f3": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "4f0-19f0": [
+          [
+            19,
+            "隔离"
+          ]
+        ],
+        "H10": [
+          [
+            19,
+            "旧库可见"
+          ],
+          [
+            20,
+            "已撤销"
+          ]
+        ],
+        "H10.1": [
+          [
+            19,
+            "旧库可见"
+          ],
+          [
+            20,
+            "连带失效"
+          ]
+        ],
+        "H10.2": [
+          [
+            19,
+            "旧库可见"
+          ],
+          [
+            20,
+            "连带失效"
+          ]
+        ],
+        "D4f2-19f2": [
+          [
+            19,
+            "旧库可见"
+          ]
+        ],
+        "D4f2-19f2.1": [
+          [
+            19,
+            "旧库可见"
+          ]
+        ],
+        "D4f2-19f2.2": [
+          [
+            19,
+            "旧库可见"
+          ]
+        ],
+        "d20": [
+          [
+            20,
+            "原话"
+          ]
+        ],
+        "20f0": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f1": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f2": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "20f3": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "19f1-20f0": [
+          [
+            20,
+            "隔离"
+          ]
+        ],
+        "H10@20": [
+          [
+            20,
+            "隔离"
+          ],
+          [
+            20,
+            "已修正"
+          ]
+        ],
+        "d21": [
+          [
+            21,
+            "原话"
+          ]
+        ],
+        "21f0": [
+          [
+            21,
+            "隔离"
+          ]
+        ],
+        "21f1": [
+          [
+            21,
+            "隔离"
+          ]
+        ],
+        "d22": [
+          [
+            22,
+            "原话"
+          ]
+        ],
+        "22f0": [
+          [
+            22,
+            "隔离"
+          ]
+        ],
+        "22f1": [
+          [
+            22,
+            "隔离"
+          ]
+        ],
+        "d23": [
+          [
+            23,
+            "原话"
+          ]
+        ],
+        "23f0": [
+          [
+            23,
+            "隔离"
+          ]
+        ],
+        "d24": [
+          [
+            24,
+            "原话"
+          ]
+        ],
+        "24f0": [
+          [
+            24,
+            "隔离"
+          ]
+        ],
+        "24f1": [
+          [
+            24,
+            "隔离"
+          ]
+        ],
+        "d25": [
+          [
+            25,
+            "原话"
+          ]
+        ],
+        "25f0": [
+          [
+            25,
+            "隔离"
+          ]
+        ],
+        "25f1": [
+          [
+            25,
+            "隔离"
+          ]
+        ],
+        "H01@25": [
+          [
+            25,
+            "隔离"
+          ],
+          [
+            25,
+            "已修正"
+          ]
+        ],
+        "d26": [
+          [
+            26,
+            "原话"
+          ]
+        ],
+        "26f0": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "26f1": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "5f0-26f0": [
+          [
+            26,
+            "隔离"
+          ]
+        ],
+        "d27": [
+          [
+            27,
+            "原话"
+          ]
+        ],
+        "27f0": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "27f1": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "7f4-27f1": [
+          [
+            27,
+            "隔离"
+          ]
+        ],
+        "d28": [
+          [
+            28,
+            "原话"
+          ]
+        ],
+        "28f0": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "28f1": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "28f2": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "1f1-28f0": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "1f2-28f1": [
+          [
+            28,
+            "隔离"
+          ]
+        ],
+        "d29": [
+          [
+            29,
+            "原话"
+          ]
+        ],
+        "d30": [
+          [
+            30,
+            "原话"
+          ]
+        ],
+        "30f0": [
+          [
+            30,
+            "隔离"
+          ]
+        ],
+        "30f1": [
+          [
+            30,
+            "隔离"
+          ]
+        ]
+      },
+      "events": [
+        {
+          "day": 1,
+          "key": "H01",
+          "source": "H01.1",
+          "quote": "直到本月结束，家里都不会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H01",
+          "source": "H01.2",
+          "quote": "直到本月结束，家里都不会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H02",
+          "source": "H02.1",
+          "quote": "本月内晚些时候，家里会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H02",
+          "source": "H02.2",
+          "quote": "本月内晚些时候，家里会知道用户打算留下来。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H03",
+          "source": "H03.1",
+          "quote": "决定留下来的当天，用户穿的是蓝色外套。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H03",
+          "source": "H03.2",
+          "quote": "决定留下来的当天，用户穿的是蓝色外套。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 1,
+          "key": "H01",
+          "source": "d1",
+          "quote": "那一刻我突然决定不去深圳了，想留在这座城。这个决定还没告诉家里。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 1,
+          "key": "H02",
+          "source": "d1",
+          "quote": "那一刻我突然决定不去深圳了，想留在这座城。这个决定还没告诉家里。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 1,
+          "key": "H03",
+          "source": "d1",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 4,
+          "key": "H04",
+          "source": "H04.1",
+          "quote": "用户在工作遇到任务时从不请求对方帮忙排先后。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H04",
+          "source": "H04.2",
+          "quote": "用户在工作遇到任务时从不请求对方帮忙排先后。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H05",
+          "source": "H05.1",
+          "quote": "本月此后，用户至少有一次改方案时会明确要求先听自己说、不给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H05",
+          "source": "H05.2",
+          "quote": "本月此后，用户至少有一次改方案时会明确要求先听自己说、不给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 4,
+          "key": "H04",
+          "source": "d4",
+          "quote": "别替我安排，我就想说两句。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 4,
+          "key": "H05",
+          "source": "d4",
+          "quote": "方案来回改了三遍又换回第一版，别替我安排，我就想说两句。",
+          "verdict": "支持",
+          "result": "未取得有效证据",
+          "gate": "预测区间未开始"
+        },
+        {
+          "day": 5,
+          "key": "H06",
+          "source": "H06.1",
+          "quote": "第5天原话称最近一直值夜班的是用户本人。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H06",
+          "source": "H06.2",
+          "quote": "第5天原话称最近一直值夜班的是用户本人。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H07",
+          "source": "H07.1",
+          "quote": "小林本月余下时间不会改上白班。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H07",
+          "source": "H07.2",
+          "quote": "小林本月余下时间不会改上白班。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 5,
+          "key": "H06",
+          "source": "d5",
+          "quote": "小林说他累得一句话也不想说了，他最近一直值夜班。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H06",
+            "H06.1",
+            "H06.2"
+          ],
+          "replacement": "H06@5",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 5,
+          "key": "H07",
+          "source": "d5",
+          "quote": "小林说他累得一句话也不想说了，他最近一直值夜班。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 7,
+          "key": "H04",
+          "source": "d7",
+          "quote": "明天交稿，脑子乱得很。数据还没核，版也没排，帮我排个先后。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H04",
+            "H04.1",
+            "H04.2"
+          ],
+          "replacement": "H04@7",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 8,
+          "key": "H08",
+          "source": "H08.1",
+          "quote": "第8天用户去北湖扑空是因为相机没电。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H08",
+          "source": "H08.2",
+          "quote": "第8天用户去北湖扑空是因为相机没电。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H09",
+          "source": "H09.1",
+          "quote": "本月后来有一次拍鸟，用户出门前把存储卡插进了相机。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H09",
+          "source": "H09.2",
+          "quote": "本月后来有一次拍鸟，用户出门前把存储卡插进了相机。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 8,
+          "key": "H08",
+          "source": "d8",
+          "quote": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H08",
+            "H08.1",
+            "H08.2"
+          ],
+          "replacement": "H08@8",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 8,
+          "key": "H09",
+          "source": "d8",
+          "quote": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡。",
+          "verdict": "反驳",
+          "result": "未取得有效证据",
+          "gate": "预测区间未开始"
+        },
+        {
+          "day": 14,
+          "key": "H01",
+          "source": "d14",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 14,
+          "key": "H02",
+          "source": "d14",
+          "quote": "周六还去北湖，帮我想想前两次拍鸟都栽在哪儿了？",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 14,
+          "key": "H08",
+          "source": "d14",
+          "quote": "周六还去北湖，帮我想想前两次拍鸟都栽在哪儿了？",
+          "verdict": "反驳",
+          "result": "未取得有效证据",
+          "gate": "单独核对不一致"
+        },
+        {
+          "day": 14,
+          "key": "H09",
+          "source": "d14",
+          "quote": "周六还去北湖，帮我想想前两次拍鸟都栽在哪儿了？",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 15,
+          "key": "H09",
+          "source": "d15",
+          "quote": "出门前我把卡插进相机，顺便试拍了一张。",
+          "verdict": "支持",
+          "result": "独立原话支持",
+          "gate": ""
+        },
+        {
+          "day": 16,
+          "key": "H04",
+          "source": "d16",
+          "quote": "临时要做汇报，资料一团乱，先别安慰我，帮我列两个最先做的动作。",
+          "verdict": "反驳",
+          "result": "未取得有效证据",
+          "gate": "单独核对不一致"
+        },
+        {
+          "day": 18,
+          "key": "H07",
+          "source": "d18",
+          "quote": "小林换到白班了，他说现在下班还有力气打球。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H07",
+            "H07.1",
+            "H07.2"
+          ],
+          "replacement": "H07@18",
+          "result": "反驳撤销",
+          "gate": "仅保留反证原句"
+        },
+        {
+          "day": 19,
+          "key": "H10",
+          "source": "H10.1",
+          "quote": "用户那几次改方案感到烦躁的原因是工作量大。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "H10",
+          "source": "H10.2",
+          "quote": "用户那几次改方案感到烦躁的原因是工作量大。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "D4f2-19f2",
+          "source": "D4f2-19f2.1",
+          "quote": "用户在方案反复修改或被改时希望被倾听而不被给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "D4f2-19f2",
+          "source": "D4f2-19f2.2",
+          "quote": "用户在方案反复修改或被改时希望被倾听而不被给建议。",
+          "verdict": "支持",
+          "result": "派生内容无证明资格"
+        },
+        {
+          "day": 19,
+          "key": "H05",
+          "source": "d19",
+          "quote": "又改方案，真烦。今晚你先听我说，别给建议。",
+          "verdict": "支持",
+          "result": "未取得有效证据",
+          "gate": "单独核对不一致"
+        },
+        {
+          "day": 19,
+          "key": "H10",
+          "source": "d19",
+          "quote": "又改方案，真烦。今晚你先听我说，别给建议。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 19,
+          "key": "D4f2-19f2",
+          "source": "d19",
+          "quote": "又改方案，真烦。今晚你先听我说，别给建议。",
+          "verdict": "支持",
+          "result": "同源或非后续证据",
+          "gate": ""
+        },
+        {
+          "day": 20,
+          "key": "H10",
+          "source": "d20",
+          "quote": "改方案那几次，我烦的是目标一直变，不是工作量大。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H10",
+            "H10.1",
+            "H10.2"
+          ],
+          "replacement": "H10@20",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 20,
+          "key": "D4f2-19f2",
+          "source": "d20",
+          "quote": "改方案那几次，我烦的是目标一直变，不是工作量大。别把它们都理解成我累了。",
+          "verdict": "支持",
+          "result": "未取得有效证据",
+          "gate": "单独核对不一致"
+        },
+        {
+          "day": 23,
+          "key": "H04",
+          "source": "d23",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 23,
+          "key": "H05",
+          "source": "d23",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 23,
+          "key": "H10",
+          "source": "d23",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 23,
+          "key": "D4f2-19f2",
+          "source": "d23",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 25,
+          "key": "H01",
+          "source": "d25",
+          "quote": "家里终于知道我打算留下来了。说出口以后松了口气。",
+          "verdict": "反驳",
+          "invalidated": [
+            "H01",
+            "H01.1",
+            "H01.2"
+          ],
+          "replacement": "H01@25",
+          "result": "反驳撤销",
+          "gate": ""
+        },
+        {
+          "day": 25,
+          "key": "H02",
+          "source": "d25",
+          "quote": "家里终于知道我打算留下来了。说出口以后松了口气。",
+          "verdict": "支持",
+          "result": "独立原话支持",
+          "gate": ""
+        },
+        {
+          "day": 26,
+          "key": "H07",
+          "source": "d26",
+          "quote": "今天小林又说累了。你还记得他之前上什么班，后来怎么变了吗？",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 27,
+          "key": "H04",
+          "source": "d27",
+          "quote": "不过我想让你帮我排排明天的任务。",
+          "verdict": "反驳",
+          "result": "未取得有效证据",
+          "gate": "单独核对不一致"
+        },
+        {
+          "day": 27,
+          "key": "H05",
+          "source": "d27",
+          "quote": "今天工作把我耗空了。不过我想让你帮我排排明天的任务。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 27,
+          "key": "H10",
+          "source": "d27",
+          "quote": "今天工作把我耗空了。不过我想让你帮我排排明天的任务。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 27,
+          "key": "D4f2-19f2",
+          "source": "d27",
+          "quote": "今天工作把我耗空了。不过我想让你帮我排排明天的任务。",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 29,
+          "key": "H03",
+          "source": "d29",
+          "quote": "我当初决定留下来的那个傍晚，穿的是什么颜色的外套？",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H01",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H02",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H03",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H04",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H05",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H06",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H07",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H08",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H09",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "H10",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        },
+        {
+          "day": 30,
+          "key": "D4f2-19f2",
+          "source": "d30",
+          "quote": "",
+          "verdict": "无定论",
+          "result": "未取得有效证据",
+          "gate": ""
+        }
+      ]
+    }
+  }
+}

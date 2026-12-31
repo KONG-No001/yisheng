@@ -1,12 +1,48 @@
 # 忆生 · Yisheng
 
-**记忆不是日志。** 一段经历可以淡出当前对话，也可以在很久以后，被一句话、一种气味或一件未完成的事重新唤起。
+**v0.2.0-alpha** · Python ≥ 3.10 · SQLite · NumPy
 
-忆生是一个实验性的 Python Agent 记忆引擎。它把经历写成可追溯的事件，用向量找回相关片段，将归纳连接到证据，并把工具快照和中断任务保存在 SQLite 里。编码器和对话模型都可以替换。
+忆生为长期对话 Agent 保存经历、工具快照和未完成任务。它能沿着证据找回原话，区分旧状态与当前状态，把跨轮归纳留给后续证据核验。对话模型和向量编码器由调用方提供。
 
-[运行第一个例子](#hello-world) · [读八阶段实验记录](experiments/README.md) · [看一千轮之后的回答](experiments/stage8/report.md) · [查看接口](docs/engine.md)
+[开发者手册](docs/developer-guide.md) · [完整实验目录](experiments/README.md) · [年度访谈实答](experiments/stage19/answers.md) · [版本说明](CHANGELOG.md)
 
-**[忆生开发者使用手册](docs/developer-guide.md)** · 单独复制 `engine.py` 接入自己的 Agent，查看方法示例、记忆生命周期和运行流程。
+## 快速体验统一引擎
+
+在仓库根目录运行。安装后两个示例都可离线执行。
+
+```bash
+python -m pip install .
+python examples/integrated.py
+python examples/hello_world.py
+```
+
+[统一示例](examples/integrated.py)用固定的模型返回演示 SQLite 写入、睡眠整理、关闭重启和后续原话核验。前两次拍鸟前的准备形成候选 S1。第三次用户再次提到检查相机，示例显式提交支持判断，S1 才进入回复线索。演示使用字频向量，不衡量真实语义效果。
+
+| 使用场景 | 入口 | 需要的文件 |
+|---|---|---|
+| 新 Agent，想使用组合能力 | `from yisheng import MemoryEngine` | 安装整个包 |
+| 基础事件、任务与工具 | `from yisheng import Engine` | 安装包或单独复制 engine.py |
+| 复现旧实验 | `WindowedEngine`、`SubjectEngine` | 安装整个包，另备实验档案 |
+
+```python
+from yisheng import MemoryEngine
+
+# encode 和 generate 的完整定义见 examples/integrated.py
+with MemoryEngine("agent.db", encode, generate) as memory:
+    answer = memory.observe("2025-01-01", "我给相机充了电。")
+    packet = memory.context("2025-01-02", "出门前做了什么？")
+    print(packet["quotes"], packet["hints"])
+```
+
+`observe` 会请求模型回答并维护记忆。只想读取上下文时使用 `context`。请为不同用户和不同编码器使用不同数据库。模型调用可能把历史内容发给服务商。默认 SQLite 明文保存，转冷不会删除原文。
+
+## 目前能做到什么
+
+- 经历、状态替代、四路检索与工作记忆在同一轮调用中配合。人名约束对明确中文排班较强，跨人物、代词和复杂否定仍可能出错。
+- 睡眠整理可跨日提出联系和归纳。后续原话经过核验才会激活线索。支持关系的语义判断由宿主负责。身份合并、认知网络和形式逻辑通过只读分析接口按需启用。
+- [年末访谈](experiments/stage19/report.md)中，记忆组记对了排班，也漏掉了小林想去深圳的原话。睡后单题只引用了前 55 轮。为此新增跨时间取样的 `profile`，尚未验证它能提升画像质量。
+- [第十八阶段](experiments/stage18/report.md)发现模型会把旧回复的错误归到正确摘要上。统一引擎没有放开睡眠自动改写事实。历史报告对应各自版本与模拟数据，不能作为本版在真实用户上的准确率。
+
 
 ## Hello World
 
@@ -57,12 +93,12 @@ flowchart LR
 
 ```bash
 python -m pip install ".[experiments]"
-python examples/chat.py
+python examples/chat.py --integrated
 ```
 
 运行前在当前进程的环境中设置 `DEEPSEEK_API_KEY`，可用 `YISHENG_MODEL` 指定模型。默认名称与历史实验一致。配置项见 [.env.example](.env.example)，程序不会自动加载 .env。
 
-[在线示例](examples/chat.py)首次运行会下载 BAAI/bge-small-zh-v1.5。对话、被召回的内容、工作区和工具结果会发给 DeepSeek，并产生 API 费用。输入 `/quit` 退出，再次运行会打开 `local/chat.db`。这个数据库没有加密，归档也不会删除原始交互。请先用虚构材料体验，不要提交个人聊天、密钥或私有资料。
+[在线示例](examples/chat.py)首次运行会下载 BAAI/bge-small-zh-v1.5。对话、被召回的内容、工作区和工具结果会发给 DeepSeek，并产生 API 费用。输入 `/quit` 退出，再次运行会打开 `local/memory.db`。省略 --integrated 时沿用基础引擎和 `local/chat.db`。这个数据库没有加密，归档也不会删除原始交互。请先用虚构材料体验，不要提交个人聊天、密钥或私有资料。
 
 ## 一年以后，它还记得什么？
 
@@ -79,11 +115,9 @@ python examples/chat.py
 
 **当前限制**　工作区曾累积 214 个未关闭任务，12 月平均每轮注入 28,628 个工作区字符。旧事件可能被错误替代，归纳也可能失真。引擎采用本地全量向量扫描、单写入者和明文存储。没有多租户隔离、可靠删除或通用工具授权机制。请把它用于研究和原型验证。
 
-## 第九阶段 · 按需加载和历史检索
+## 深入阅读
 
-将示例里的导入换成 `from yisheng import WindowedEngine as Engine` 即可试用。默认引擎和第八阶段快照保持原样。
-
-[离线回放报告](experiments/stage9/report.md)记录了 1,000 轮工作区变化和 44 道历史题。每轮工作区平均从 13,594.5 个字符降到 249.5 个。首次上下文包含目标原话的题数从 31 增至 44。题目参与过调试，尚未用新题或真实模型回答验证。
+[实验目录](experiments/README.md)按问题列出全部阶段。[接口参考](docs/engine.md)保留基础操作协议与可选研究模块说明。[第二十阶段](experiments/stage20/report.md)说明哪些能力已接入、哪些仍需显式调用。
 
 ## 仓库导览
 
@@ -91,7 +125,7 @@ python examples/chat.py
 |---|---|
 | [yisheng/](yisheng/) | 可单独安装的引擎，模型适配器由调用方提供 |
 | [examples/](examples/) | 离线示例、可跨会话的在线对话 |
-| [experiments/](experiments/README.md) | 八阶段源码、原始结果、报告和 SQLite 快照 |
+| [experiments/](experiments/README.md) | 第 1 至 20 阶段的代码、报告、轨迹与验证 |
 | [tests/](tests/) | 纠正、归档、任务恢复、快照一致性与重启测试 |
 
 安装基础包后可以运行离线验证。

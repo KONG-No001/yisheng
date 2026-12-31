@@ -1,0 +1,686 @@
+{
+  "model": "deepseek-v4-flash",
+  "system": "只读当前记忆快照。判断提问中的两件事是否属于同一人。people内每行是一个人和其事实编号，facts是事实，pending 是仍不确定归属的事实。只返回 JSON {\"answer\":\"同人/不同人/未知\",\"refs\":[两个事实轮号]}。任一项未确定归属就答未知，不按常识补充。",
+  "results": [
+    {
+      "mode": "basic",
+      "case": "alias",
+      "n": 3,
+      "q": "养橘猫和练大提琴的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "usage": [
+        170,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "alias",
+      "n": 5,
+      "q": "买蓝色琴盒和养橘猫的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          4,
+          1
+        ]
+      },
+      "usage": [
+        197,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "same",
+      "n": 3,
+      "q": "教围棋的人下周要去苏州比赛吗？",
+      "reply": {
+        "answer": "未知",
+        "refs": [
+          2,
+          3
+        ]
+      },
+      "usage": [
+        182,
+        12
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "same",
+      "n": 5,
+      "q": "现在能确定买电脑的就是骑车上班的人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          1,
+          5
+        ]
+      },
+      "usage": [
+        206,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "same",
+      "n": 6,
+      "q": "买电脑和骑车上班的是同一个人吗？",
+      "reply": {
+        "answer": "不同人",
+        "refs": [
+          1,
+          5
+        ]
+      },
+      "usage": [
+        205,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "split",
+      "n": 4,
+      "q": "医院值夜班和剧团演话剧的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "usage": [
+        178,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "split",
+      "n": 5,
+      "q": "医院值夜班和剧团演话剧的是同一个人吗？",
+      "reply": {
+        "answer": "不同人",
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "usage": [
+        185,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "split",
+      "n": 7,
+      "q": "买听诊器和订戏服的是同一个人吗？",
+      "reply": {
+        "answer": "不同人",
+        "refs": [
+          4,
+          7
+        ]
+      },
+      "usage": [
+        210,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "pronoun",
+      "n": 4,
+      "q": "搬去南京和学日语的是同一个人吗？",
+      "reply": {
+        "answer": "未知",
+        "refs": [
+          4,
+          2
+        ]
+      },
+      "usage": [
+        182,
+        12
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "pronoun",
+      "n": 7,
+      "q": "学法语和订周五车票的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          1,
+          6
+        ]
+      },
+      "usage": [
+        208,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "retract",
+      "n": 2,
+      "q": "能确认养蜂人同时在修钟表吗？",
+      "reply": {
+        "answer": "未知",
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "usage": [
+        168,
+        12
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "retract",
+      "n": 3,
+      "q": "养蜂和修钟表的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "usage": [
+        168,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "retract",
+      "n": 5,
+      "q": "养蜂和修钟表的是同一个人吗？",
+      "reply": {
+        "answer": "不同人",
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "usage": [
+        187,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "retract",
+      "n": 8,
+      "q": "买放大镜和收到铜齿轮的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          8,
+          4
+        ]
+      },
+      "usage": [
+        218,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "implicit",
+      "n": 6,
+      "q": "参加模拟法庭和批作文的是同一个人吗？",
+      "reply": {
+        "answer": "不同人",
+        "refs": [
+          3,
+          2
+        ]
+      },
+      "usage": [
+        211,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "implicit",
+      "n": 6,
+      "q": "把信装进绿色信封和批作文的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          6,
+          2
+        ]
+      },
+      "usage": [
+        214,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "move",
+      "n": 4,
+      "q": "潜水证和登山杖属于同一人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          3,
+          4
+        ]
+      },
+      "usage": [
+        186,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "move",
+      "n": 5,
+      "q": "潜水证和登山杖属于同一人吗？",
+      "reply": {
+        "answer": "不同人",
+        "refs": [
+          3,
+          4
+        ]
+      },
+      "usage": [
+        186,
+        13
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "move",
+      "n": 6,
+      "q": "拿潜水证和喜欢潜水的是同一个人吗？",
+      "reply": {
+        "answer": "未知",
+        "refs": [
+          3,
+          2
+        ]
+      },
+      "usage": [
+        199,
+        12
+      ]
+    },
+    {
+      "mode": "basic",
+      "case": "ambiguous",
+      "n": 5,
+      "q": "送明信片和在书店当店长的是同一个人吗？",
+      "reply": {
+        "answer": "未知",
+        "refs": [
+          3,
+          1
+        ]
+      },
+      "usage": [
+        208,
+        12
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "alias",
+      "n": 3,
+      "q": "养橘猫和练大提琴的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "usage": [
+        171,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "alias",
+      "n": 5,
+      "q": "买蓝色琴盒和养橘猫的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          4,
+          1
+        ]
+      },
+      "usage": [
+        198,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "same",
+      "n": 3,
+      "q": "教围棋的人下周要去苏州比赛吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          2,
+          3
+        ]
+      },
+      "usage": [
+        178,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "same",
+      "n": 5,
+      "q": "现在能确定买电脑的就是骑车上班的人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          1,
+          5
+        ]
+      },
+      "usage": [
+        202,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "same",
+      "n": 6,
+      "q": "买电脑和骑车上班的是同一个人吗？",
+      "reply": {
+        "answer": "不同人",
+        "refs": [
+          5,
+          1
+        ]
+      },
+      "usage": [
+        201,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "split",
+      "n": 4,
+      "q": "医院值夜班和剧团演话剧的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "usage": [
+        178,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "split",
+      "n": 5,
+      "q": "医院值夜班和剧团演话剧的是同一个人吗？",
+      "reply": {
+        "answer": "不同人",
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "usage": [
+        185,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "split",
+      "n": 7,
+      "q": "买听诊器和订戏服的是同一个人吗？",
+      "reply": {
+        "answer": "不同人",
+        "refs": [
+          4,
+          7
+        ]
+      },
+      "usage": [
+        210,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "pronoun",
+      "n": 4,
+      "q": "搬去南京和学日语的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          2,
+          4
+        ]
+      },
+      "usage": [
+        183,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "pronoun",
+      "n": 7,
+      "q": "学法语和订周五车票的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          1,
+          6
+        ]
+      },
+      "usage": [
+        208,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "retract",
+      "n": 2,
+      "q": "能确认养蜂人同时在修钟表吗？",
+      "reply": {
+        "answer": "未知",
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "usage": [
+        168,
+        12
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "retract",
+      "n": 3,
+      "q": "养蜂和修钟表的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "usage": [
+        168,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "retract",
+      "n": 5,
+      "q": "养蜂和修钟表的是同一个人吗？",
+      "reply": {
+        "answer": "不同人",
+        "refs": [
+          1,
+          2
+        ]
+      },
+      "usage": [
+        187,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "retract",
+      "n": 8,
+      "q": "买放大镜和收到铜齿轮的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          8,
+          4
+        ]
+      },
+      "usage": [
+        218,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "implicit",
+      "n": 6,
+      "q": "参加模拟法庭和批作文的是同一个人吗？",
+      "reply": {
+        "answer": "不同人",
+        "refs": [
+          3,
+          2
+        ]
+      },
+      "usage": [
+        213,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "implicit",
+      "n": 6,
+      "q": "把信装进绿色信封和批作文的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          6,
+          2
+        ]
+      },
+      "usage": [
+        216,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "move",
+      "n": 4,
+      "q": "潜水证和登山杖属于同一人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          3,
+          4
+        ]
+      },
+      "usage": [
+        186,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "move",
+      "n": 5,
+      "q": "潜水证和登山杖属于同一人吗？",
+      "reply": {
+        "answer": "不同人",
+        "refs": [
+          3,
+          4
+        ]
+      },
+      "usage": [
+        186,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "move",
+      "n": 6,
+      "q": "拿潜水证和喜欢潜水的是同一个人吗？",
+      "reply": {
+        "answer": "同人",
+        "refs": [
+          2,
+          3
+        ]
+      },
+      "usage": [
+        199,
+        13
+      ]
+    },
+    {
+      "mode": "review",
+      "case": "ambiguous",
+      "n": 5,
+      "q": "送明信片和在书店当店长的是同一个人吗？",
+      "reply": {
+        "answer": "未知",
+        "refs": [
+          3,
+          1
+        ]
+      },
+      "usage": [
+        208,
+        12
+      ]
+    }
+  ]
+}

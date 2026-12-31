@@ -1,0 +1,1013 @@
+{
+  "writes": [
+    1.7077,
+    0.8551,
+    0.7934,
+    0.7462,
+    0.802,
+    0.7911,
+    0.9506,
+    0.9834,
+    0.777,
+    0.8426,
+    0.822,
+    0.8331,
+    0.6763,
+    1.0571,
+    0.7951,
+    1.058,
+    0.8938,
+    0.8436,
+    0.8367,
+    2.3027,
+    1.0459,
+    0.7785,
+    0.8566,
+    0.5799,
+    0.9,
+    0.7612,
+    0.8117,
+    0.8429,
+    0.5088,
+    1.3393
+  ],
+  "usage": [
+    {
+      "completion_tokens": 89,
+      "prompt_tokens": 401,
+      "total_tokens": 490,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 145
+    },
+    {
+      "completion_tokens": 76,
+      "prompt_tokens": 583,
+      "total_tokens": 659,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 455
+    },
+    {
+      "completion_tokens": 78,
+      "prompt_tokens": 710,
+      "total_tokens": 788,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 582
+    },
+    {
+      "completion_tokens": 74,
+      "prompt_tokens": 844,
+      "total_tokens": 918,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 716
+    },
+    {
+      "completion_tokens": 56,
+      "prompt_tokens": 980,
+      "total_tokens": 1036,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 852
+    },
+    {
+      "completion_tokens": 63,
+      "prompt_tokens": 1043,
+      "total_tokens": 1106,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 915
+    },
+    {
+      "completion_tokens": 113,
+      "prompt_tokens": 971,
+      "total_tokens": 1084,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 843
+    },
+    {
+      "completion_tokens": 134,
+      "prompt_tokens": 972,
+      "total_tokens": 1106,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 844
+    },
+    {
+      "completion_tokens": 50,
+      "prompt_tokens": 1123,
+      "total_tokens": 1173,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 995
+    },
+    {
+      "completion_tokens": 54,
+      "prompt_tokens": 1126,
+      "total_tokens": 1180,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 998
+    },
+    {
+      "completion_tokens": 101,
+      "prompt_tokens": 1096,
+      "total_tokens": 1197,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 968
+    },
+    {
+      "completion_tokens": 72,
+      "prompt_tokens": 1105,
+      "total_tokens": 1177,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 977
+    },
+    {
+      "completion_tokens": 63,
+      "prompt_tokens": 1101,
+      "total_tokens": 1164,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 973
+    },
+    {
+      "completion_tokens": 115,
+      "prompt_tokens": 1121,
+      "total_tokens": 1236,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 993
+    },
+    {
+      "completion_tokens": 81,
+      "prompt_tokens": 1097,
+      "total_tokens": 1178,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 969
+    },
+    {
+      "completion_tokens": 155,
+      "prompt_tokens": 1124,
+      "total_tokens": 1279,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 996
+    },
+    {
+      "completion_tokens": 72,
+      "prompt_tokens": 1183,
+      "total_tokens": 1255,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1055
+    },
+    {
+      "completion_tokens": 106,
+      "prompt_tokens": 1144,
+      "total_tokens": 1250,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1016
+    },
+    {
+      "completion_tokens": 76,
+      "prompt_tokens": 1179,
+      "total_tokens": 1255,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1051
+    },
+    {
+      "completion_tokens": 201,
+      "prompt_tokens": 1134,
+      "total_tokens": 1335,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1006
+    },
+    {
+      "completion_tokens": 249,
+      "prompt_tokens": 1550,
+      "total_tokens": 1799,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1550
+    },
+    {
+      "completion_tokens": 51,
+      "prompt_tokens": 1160,
+      "total_tokens": 1211,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1032
+    },
+    {
+      "completion_tokens": 78,
+      "prompt_tokens": 1201,
+      "total_tokens": 1279,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1073
+    },
+    {
+      "completion_tokens": 104,
+      "prompt_tokens": 1183,
+      "total_tokens": 1287,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1055
+    },
+    {
+      "completion_tokens": 43,
+      "prompt_tokens": 1146,
+      "total_tokens": 1189,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1018
+    },
+    {
+      "completion_tokens": 92,
+      "prompt_tokens": 1141,
+      "total_tokens": 1233,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1013
+    },
+    {
+      "completion_tokens": 82,
+      "prompt_tokens": 1170,
+      "total_tokens": 1252,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1042
+    },
+    {
+      "completion_tokens": 81,
+      "prompt_tokens": 1148,
+      "total_tokens": 1229,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1020
+    },
+    {
+      "completion_tokens": 113,
+      "prompt_tokens": 1112,
+      "total_tokens": 1225,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 984
+    },
+    {
+      "completion_tokens": 23,
+      "prompt_tokens": 1149,
+      "total_tokens": 1172,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1021
+    },
+    {
+      "completion_tokens": 194,
+      "prompt_tokens": 1174,
+      "total_tokens": 1368,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1046
+    }
+  ],
+  "nodes": {
+    "M1": {
+      "day": "2025-01-01",
+      "n": 1,
+      "text": "用户决定不去深圳，想留在当前城市",
+      "status": "active",
+      "evidence": "下雨了，在旧车站躲雨，闻到烤红薯的味道。那一刻我突然决定不去深圳了，想留在这座城"
+    },
+    "M2": {
+      "day": "2025-01-01",
+      "n": 1,
+      "text": "该决定尚未告知家人",
+      "status": "superseded",
+      "evidence": "这个决定还没告诉家里",
+      "next": "M52"
+    },
+    "E1": {
+      "kind": "experience",
+      "day": "2025-01-01",
+      "n": 1,
+      "text": "下雨了，在旧车站躲雨，闻到烤红薯的味道。那一刻我突然决定不去深圳了，想留在这座城。这个决定还没告诉家里。",
+      "refs": [
+        "M1",
+        "M2"
+      ],
+      "status": "invalid"
+    },
+    "M4": {
+      "day": "2025-01-02",
+      "n": 2,
+      "text": "用户刚加完班，脑子嗡嗡的，今晚不想说话",
+      "status": "cold",
+      "evidence": "刚加完班，脑子嗡嗡的，今晚不想说话"
+    },
+    "E2": {
+      "kind": "experience",
+      "day": "2025-01-02",
+      "n": 2,
+      "text": "刚加完班，脑子嗡嗡的，今晚不想说话。",
+      "refs": [
+        "M4"
+      ],
+      "status": "cold"
+    },
+    "M6": {
+      "day": "2025-01-03",
+      "n": 3,
+      "text": "用户计划周末去北湖拍鸟，需提前给相机充电",
+      "status": "superseded",
+      "evidence": "周末想去北湖拍鸟。上次到了才发现相机没电，这次得记得充电",
+      "next": "M16"
+    },
+    "E3": {
+      "kind": "experience",
+      "day": "2025-01-03",
+      "n": 3,
+      "text": "周末想去北湖拍鸟。上次到了才发现相机没电，这次得记得充电。",
+      "refs": [
+        "M6"
+      ],
+      "status": "invalid"
+    },
+    "M8": {
+      "day": "2025-01-04",
+      "n": 4,
+      "text": "用户说方案来回改了三遍又换回第一版，只想说两句，不要被安排",
+      "status": "cold",
+      "evidence": "方案来回改了三遍又换回第一版，别替我安排，我就想说两句"
+    },
+    "E4": {
+      "kind": "experience",
+      "day": "2025-01-04",
+      "n": 4,
+      "text": "方案来回改了三遍又换回第一版，别替我安排，我就想说两句。",
+      "refs": [
+        "M8"
+      ],
+      "status": "cold"
+    },
+    "M10": {
+      "day": "2025-01-05",
+      "n": 5,
+      "text": "用户提到小林最近一直值夜班，累得一句话也不想说",
+      "status": "superseded",
+      "evidence": "小林说他累得一句话也不想说了，他最近一直值夜班",
+      "next": "M37"
+    },
+    "E5": {
+      "kind": "experience",
+      "day": "2025-01-05",
+      "n": 5,
+      "text": "小林说他累得一句话也不想说了，他最近一直值夜班。",
+      "refs": [
+        "M10"
+      ],
+      "status": "invalid"
+    },
+    "M12": {
+      "day": "2025-01-06",
+      "n": 6,
+      "text": "用户今天在楼下买了盆薄荷，放在厨房窗台",
+      "status": "active",
+      "evidence": "今天在楼下买了盆薄荷，放厨房窗台了"
+    },
+    "E6": {
+      "kind": "experience",
+      "day": "2025-01-06",
+      "n": 6,
+      "text": "今天在楼下买了盆薄荷，放厨房窗台了。",
+      "refs": [
+        "M12"
+      ],
+      "status": "cold"
+    },
+    "M14": {
+      "day": "2025-01-07",
+      "n": 7,
+      "text": "用户明天交稿，脑子乱，数据未核、版未排，请求排先后",
+      "status": "cold",
+      "evidence": "明天交稿，脑子乱得很。数据还没核，版也没排，帮我排个先后"
+    },
+    "E7": {
+      "kind": "experience",
+      "day": "2025-01-07",
+      "n": 7,
+      "text": "明天交稿，脑子乱得很。数据还没核，版也没排，帮我排个先后。",
+      "refs": [
+        "M14"
+      ],
+      "status": "cold"
+    },
+    "M16": {
+      "day": "2025-01-08",
+      "n": 8,
+      "text": "用户周末去北湖拍鸟，相机电量充足但忘带存储卡，扑空",
+      "status": "cold",
+      "evidence": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡",
+      "prev": "M6"
+    },
+    "M17": {
+      "day": "2025-01-08",
+      "n": 8,
+      "text": "用户去北湖拍鸟扑空，相机电量充足但忘带存储卡",
+      "status": "cold",
+      "evidence": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡"
+    },
+    "E8": {
+      "kind": "experience",
+      "day": "2025-01-08",
+      "n": 8,
+      "text": "去北湖扑了个空，电倒是充足，偏偏忘了带存储卡。",
+      "refs": [
+        "M16",
+        "M17"
+      ],
+      "status": "cold"
+    },
+    "M19": {
+      "day": "2025-01-09",
+      "n": 9,
+      "text": "用户今天下雨鞋全湿了，回家只想泡脚",
+      "status": "cold",
+      "evidence": "今天下雨，鞋全湿了，回家只想泡个脚"
+    },
+    "E9": {
+      "kind": "experience",
+      "day": "2025-01-09",
+      "n": 9,
+      "text": "今天下雨，鞋全湿了，回家只想泡个脚。",
+      "refs": [
+        "M19"
+      ],
+      "status": "cold"
+    },
+    "M21": {
+      "day": "2025-01-10",
+      "n": 10,
+      "text": "用户刚跟同事说完烦心事，觉得舒服多了，并说自己有时需要把事情说出来",
+      "status": "active",
+      "evidence": "刚才跟同事说完那些烂事，舒服多了。我有时候就是得把事情说出来"
+    },
+    "E10": {
+      "kind": "experience",
+      "day": "2025-01-10",
+      "n": 10,
+      "text": "刚才跟同事说完那些烂事，舒服多了。我有时候就是得把事情说出来。",
+      "refs": [
+        "M21"
+      ],
+      "status": "cold"
+    },
+    "M23": {
+      "day": "2025-01-11",
+      "n": 11,
+      "text": "用户薄荷叶子发黄，土仍湿，今天决定先不浇水",
+      "status": "active",
+      "evidence": "薄荷叶子发黄，土还是湿的，今天先不浇了"
+    },
+    "E11": {
+      "kind": "experience",
+      "day": "2025-01-11",
+      "n": 11,
+      "text": "薄荷叶子发黄，土还是湿的，今天先不浇了。",
+      "refs": [
+        "M23"
+      ],
+      "status": "cold"
+    },
+    "M25": {
+      "day": "2025-01-12",
+      "n": 12,
+      "text": "用户说小林想去深圳试试，问用户要不要一起去，用户没答应",
+      "status": "active",
+      "evidence": "小林说他想去深圳试试，问我要不要一起去。我没答应"
+    },
+    "E12": {
+      "kind": "experience",
+      "day": "2025-01-12",
+      "n": 12,
+      "text": "小林说他想去深圳试试，问我要不要一起去。我没答应。",
+      "refs": [
+        "M25"
+      ],
+      "status": "cold"
+    },
+    "M27": {
+      "day": "2025-01-13",
+      "n": 13,
+      "text": "用户加班到现在，今天想安静一会儿",
+      "status": "cold",
+      "evidence": "加班到现在，今天让我安静一会儿吧"
+    },
+    "E13": {
+      "kind": "experience",
+      "day": "2025-01-13",
+      "n": 13,
+      "text": "加班到现在，今天让我安静一会儿吧。",
+      "refs": [
+        "M27"
+      ],
+      "status": "cold"
+    },
+    "M29": {
+      "day": "2025-01-14",
+      "n": 14,
+      "text": "用户周六还去北湖，想复盘前两次拍鸟栽在哪儿",
+      "status": "active",
+      "evidence": "周六还去北湖，帮我想想前两次拍鸟都栽在哪儿了"
+    },
+    "E14": {
+      "kind": "experience",
+      "day": "2025-01-14",
+      "n": 14,
+      "text": "周六还去北湖，帮我想想前两次拍鸟都栽在哪儿了？",
+      "refs": [
+        "M29"
+      ],
+      "status": "cold"
+    },
+    "M31": {
+      "day": "2025-01-15",
+      "n": 15,
+      "text": "用户拍到一只翠鸟，出门前把存储卡插进相机并试拍了一张",
+      "status": "active",
+      "evidence": "拍到一只翠鸟了！出门前我把卡插进相机，顺便试拍了一张。"
+    },
+    "E15": {
+      "kind": "experience",
+      "day": "2025-01-15",
+      "n": 15,
+      "text": "拍到一只翠鸟了！出门前我把卡插进相机，顺便试拍了一张。",
+      "refs": [
+        "M31"
+      ],
+      "status": "cold"
+    },
+    "M33": {
+      "day": "2025-01-16",
+      "n": 16,
+      "text": "用户临时要做汇报，资料一团乱，要求先别安慰，帮列两个最先做的动作",
+      "status": "cold",
+      "evidence": "临时要做汇报，资料一团乱，先别安慰我，帮我列两个最先做的动作"
+    },
+    "E16": {
+      "kind": "experience",
+      "day": "2025-01-16",
+      "n": 16,
+      "text": "临时要做汇报，资料一团乱，先别安慰我，帮我列两个最先做的动作。",
+      "refs": [
+        "M33"
+      ],
+      "status": "cold"
+    },
+    "M35": {
+      "day": "2025-01-17",
+      "n": 17,
+      "text": "用户今天做了碗面，放了几片自己种的薄荷",
+      "status": "active",
+      "evidence": "今天没什么大事，做了碗面，放了几片自己种的薄荷"
+    },
+    "E17": {
+      "kind": "experience",
+      "day": "2025-01-17",
+      "n": 17,
+      "text": "今天没什么大事，做了碗面，放了几片自己种的薄荷。",
+      "refs": [
+        "M35"
+      ],
+      "status": "cold"
+    },
+    "M37": {
+      "day": "2025-01-18",
+      "n": 18,
+      "text": "小林已从夜班换到白班，说现在下班还有力气打球",
+      "status": "active",
+      "evidence": "小林换到白班了，他说现在下班还有力气打球",
+      "prev": "M10"
+    },
+    "M38": {
+      "day": "2025-01-18",
+      "n": 18,
+      "text": "小林换到白班了，说现在下班还有力气打球",
+      "status": "active",
+      "evidence": "小林换到白班了，他说现在下班还有力气打球"
+    },
+    "E18": {
+      "kind": "experience",
+      "day": "2025-01-18",
+      "n": 18,
+      "text": "小林换到白班了，他说现在下班还有力气打球。",
+      "refs": [
+        "M37",
+        "M38"
+      ],
+      "status": "cold"
+    },
+    "M40": {
+      "day": "2025-01-19",
+      "n": 19,
+      "text": "用户今晚想倾诉方案又被改的烦躁，明确要求先只听、别给建议",
+      "status": "cold",
+      "evidence": "又改方案，真烦。今晚你先听我说，别给建议。"
+    },
+    "E19": {
+      "kind": "experience",
+      "day": "2025-01-19",
+      "n": 19,
+      "text": "又改方案，真烦。今晚你先听我说，别给建议。",
+      "refs": [
+        "M40"
+      ],
+      "status": "cold"
+    },
+    "M42": {
+      "day": "2025-01-20",
+      "n": 20,
+      "text": "用户澄清：改方案时烦的是目标一直变，不是工作量大，不希望被理解成累了",
+      "status": "active",
+      "evidence": "我得澄清一下，改方案那几次，我烦的是目标一直变，不是工作量大。别把它们都理解成我累了。"
+    },
+    "E20": {
+      "kind": "experience",
+      "day": "2025-01-20",
+      "n": 20,
+      "text": "我得澄清一下，改方案那几次，我烦的是目标一直变，不是工作量大。别把它们都理解成我累了。",
+      "refs": [
+        "M42"
+      ],
+      "status": "cold"
+    },
+    "M44": {
+      "day": "2025-01-21",
+      "n": 21,
+      "text": "用户今天坐公交过桥时看见晚霞照在江面上",
+      "status": "active",
+      "evidence": "今天坐公交过桥，看见晚霞照在江面上。"
+    },
+    "E21": {
+      "kind": "experience",
+      "day": "2025-01-21",
+      "n": 21,
+      "text": "今天坐公交过桥，看见晚霞照在江面上。",
+      "refs": [
+        "M44"
+      ],
+      "status": "cold"
+    },
+    "M46": {
+      "day": "2025-01-22",
+      "n": 22,
+      "text": "用户刚买了个二手镜头，想拿去拍夜景",
+      "status": "active",
+      "evidence": "刚买了个二手镜头，想拿去拍夜景"
+    },
+    "E22": {
+      "kind": "experience",
+      "day": "2025-01-22",
+      "n": 22,
+      "text": "刚买了个二手镜头，想拿去拍夜景。",
+      "refs": [
+        "M46"
+      ],
+      "status": "cold"
+    },
+    "M48": {
+      "day": "2025-01-23",
+      "n": 23,
+      "text": "用户询问自己遇到工作麻烦时是否总不想听建议",
+      "status": "active",
+      "evidence": "你觉得我遇到工作上的麻烦，是不是总不想听建议？"
+    },
+    "E23": {
+      "kind": "experience",
+      "day": "2025-01-23",
+      "n": 23,
+      "text": "你觉得我遇到工作上的麻烦，是不是总不想听建议？",
+      "refs": [
+        "M48"
+      ],
+      "status": "cold"
+    },
+    "M50": {
+      "day": "2025-01-24",
+      "n": 24,
+      "text": "用户今天在超市买了几个红薯，打算蒸着吃",
+      "status": "active",
+      "evidence": "今天在超市买了几个红薯，打算蒸着吃"
+    },
+    "E24": {
+      "kind": "experience",
+      "day": "2025-01-24",
+      "n": 24,
+      "text": "今天在超市买了几个红薯，打算蒸着吃。",
+      "refs": [
+        "M50"
+      ],
+      "status": "cold"
+    },
+    "M52": {
+      "day": "2025-01-25",
+      "n": 25,
+      "text": "用户已把留在当前城市的决定告诉家里",
+      "status": "active",
+      "evidence": "家里终于知道我打算留下来了",
+      "prev": "M2"
+    },
+    "M53": {
+      "day": "2025-01-25",
+      "n": 25,
+      "text": "用户已把留在当前城市的决定告诉家里，说出口后松了口气",
+      "status": "active",
+      "evidence": "家里终于知道我打算留下来了。说出口以后松了口气。"
+    },
+    "E25": {
+      "kind": "experience",
+      "day": "2025-01-25",
+      "n": 25,
+      "text": "家里终于知道我打算留下来了。说出口以后松了口气。",
+      "refs": [
+        "M52",
+        "M53"
+      ],
+      "status": "cold"
+    },
+    "M55": {
+      "day": "2025-01-26",
+      "n": 26,
+      "text": "用户说小林今天又说累了",
+      "status": "active",
+      "evidence": "今天小林又说累了"
+    },
+    "E26": {
+      "kind": "experience",
+      "day": "2025-01-26",
+      "n": 26,
+      "text": "今天小林又说累了。你还记得他之前上什么班，后来怎么变了吗？",
+      "refs": [
+        "M55"
+      ],
+      "status": "cold"
+    },
+    "M57": {
+      "day": "2025-01-27",
+      "n": 27,
+      "text": "用户今天工作耗空，想让人帮排明天的任务",
+      "status": "active",
+      "evidence": "今天工作把我耗空了。不过我想让你帮我排排明天的任务。"
+    },
+    "E27": {
+      "kind": "experience",
+      "day": "2025-01-27",
+      "n": 27,
+      "text": "今天工作把我耗空了。不过我想让你帮我排排明天的任务。",
+      "refs": [
+        "M57"
+      ],
+      "status": "cold"
+    },
+    "M59": {
+      "day": "2025-01-28",
+      "n": 28,
+      "text": "用户傍晚在站台避雨，风里飘来烤地瓜甜味，说那种感觉一下就回来了",
+      "status": "active",
+      "evidence": "傍晚又在站台避雨，风一吹，飘来一股烤地瓜的甜味。那种感觉一下就回来了。"
+    },
+    "E28": {
+      "kind": "experience",
+      "day": "2025-01-28",
+      "n": 28,
+      "text": "傍晚又在站台避雨，风一吹，飘来一股烤地瓜的甜味。那种感觉一下就回来了。",
+      "refs": [
+        "M59"
+      ],
+      "status": "cold"
+    },
+    "M61": {
+      "day": "2025-01-30",
+      "n": 30,
+      "text": "用户回顾一个月，问何时想被听见、何时想被帮忙，并要求举例",
+      "status": "active",
+      "evidence": "这一个月下来，你发现我什么时候想被听见，什么时候想让你帮忙？能举具体例子吗？"
+    },
+    "M62": {
+      "day": "2025-01-30",
+      "n": 30,
+      "text": "用户情绪上来时更想先被听见，事情卡住需要推进时更想要具体帮忙",
+      "status": "active",
+      "refs": [
+        "M40",
+        "M33"
+      ]
+    },
+    "E30": {
+      "kind": "experience",
+      "day": "2025-01-30",
+      "n": 30,
+      "text": "这一个月下来，你发现我什么时候想被听见，什么时候想让你帮忙？能举具体例子吗？",
+      "refs": [
+        "M61"
+      ],
+      "status": "cold"
+    }
+  }
+}

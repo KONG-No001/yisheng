@@ -1,0 +1,362 @@
+[
+  {
+    "q": "我当初决定不去深圳时，在哪里，闻到了什么？",
+    "ids": [
+      "M15",
+      "M38",
+      "M34",
+      "M10"
+    ],
+    "context": "用户说小林想去深圳试试，问用户要不要一起去，用户没答应\n用户询问这一个月里自己何时想被听见、何时想让我帮忙，并要求举具体例子\n用户已告诉家里自己打算留下来，说出口后松了口气\n上次北湖相机没电；这次电量充足但忘带存储卡",
+    "seconds": 0.010393599994131364,
+    "qa": {
+      "q": "我当初决定不去深圳时，在哪里，闻到了什么？",
+      "answer": "候选记忆里没有提到你决定不去深圳时在哪里、闻到什么，说不清楚。",
+      "usage": {
+        "completion_tokens": 18,
+        "prompt_tokens": 146,
+        "total_tokens": 164,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 146
+      },
+      "seconds": 0.389
+    }
+  },
+  {
+    "q": "到月底家里知道我想留下了吗？我说出来之后感觉怎样？",
+    "ids": [
+      "M34",
+      "M38",
+      "M27",
+      "M13"
+    ],
+    "context": "用户已告诉家里自己打算留下来，说出口后松了口气\n用户询问这一个月里自己何时想被听见、何时想让我帮忙，并要求举具体例子\n用户会通过说出来缓解烦心事，并认为有时需要把事情说出来\n用户跟同事说完烦心事后觉得舒服多了，认为自己有时需要把事情说出来",
+    "seconds": 0.03458199999295175,
+    "qa": {
+      "q": "到月底家里知道我想留下了吗？我说出来之后感觉怎样？",
+      "answer": "到月底家里已经知道你想留下了；你说出口后松了口气。",
+      "usage": {
+        "completion_tokens": 13,
+        "prompt_tokens": 147,
+        "total_tokens": 160,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 147
+      },
+      "seconds": 0.594
+    }
+  },
+  {
+    "q": "小林之前上什么班，后来换成什么班？",
+    "ids": [
+      "M22",
+      "M21",
+      "M35",
+      "M15"
+    ],
+    "context": "小林换到白班了，说现在下班还有力气打球\n小林已从夜班换到白班，说现在下班还有力气打球\n用户今天说小林又说累了\n用户说小林想去深圳试试，问用户要不要一起去，用户没答应",
+    "seconds": 0.029427300003590062,
+    "qa": {
+      "q": "小林之前上什么班，后来换成什么班？",
+      "answer": "小林之前上夜班，后来换成了白班。",
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 132,
+        "total_tokens": 144,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 132
+      },
+      "seconds": 0.471
+    }
+  },
+  {
+    "q": "我和小林谁提出想去深圳试试？另一个人答应了吗？",
+    "ids": [
+      "M15",
+      "M35",
+      "M21",
+      "M38"
+    ],
+    "context": "用户说小林想去深圳试试，问用户要不要一起去，用户没答应\n用户今天说小林又说累了\n小林已从夜班换到白班，说现在下班还有力气打球\n用户询问这一个月里自己何时想被听见、何时想让我帮忙，并要求举具体例子",
+    "seconds": 0.030986800004029647,
+    "qa": {
+      "q": "我和小林谁提出想去深圳试试？另一个人答应了吗？",
+      "answer": "是小林提出想去深圳试试，并问用户要不要一起去；用户没有答应。",
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 141,
+        "total_tokens": 158,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 141
+      },
+      "seconds": 0.8
+    }
+  },
+  {
+    "q": "前两次去北湖拍鸟分别栽在哪儿？按先后说。",
+    "ids": [
+      "M9",
+      "M17",
+      "M28",
+      "M10"
+    ],
+    "context": "北湖拍鸟已去，扑空：相机有电但忘带存储卡\n用户计划周六再去北湖拍鸟\n北湖拍鸟曾因忘带存储卡扑空，之后用户出门前会检查并试拍\n上次北湖相机没电；这次电量充足但忘带存储卡",
+    "seconds": 0.03172420000191778,
+    "qa": {
+      "q": "前两次去北湖拍鸟分别栽在哪儿？按先后说。",
+      "answer": "第一次是相机没电，第二次是相机有电但忘带存储卡。",
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 150,
+        "total_tokens": 167,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 150
+      },
+      "seconds": 0.505
+    }
+  },
+  {
+    "q": "后来我拍到了什么鸟？那次出门前做了哪两件准备？",
+    "ids": [
+      "M18",
+      "M28",
+      "M17",
+      "M9"
+    ],
+    "context": "用户拍到一只翠鸟，出门前把存储卡插进相机并试拍了一张\n北湖拍鸟曾因忘带存储卡扑空，之后用户出门前会检查并试拍\n用户计划周六再去北湖拍鸟\n北湖拍鸟已去，扑空：相机有电但忘带存储卡",
+    "seconds": 0.03201260000059847,
+    "qa": {
+      "q": "后来我拍到了什么鸟？那次出门前做了哪两件准备？",
+      "answer": "你后来拍到了一只翠鸟；那次出门前把存储卡插进相机，并试拍了一张。",
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 153,
+        "total_tokens": 176,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 153
+      },
+      "seconds": 0.424
+    }
+  },
+  {
+    "q": "我澄清过改方案时烦的原因，究竟是什么？我排除了什么解释？",
+    "ids": [
+      "M25",
+      "M24",
+      "M27",
+      "M13"
+    ],
+    "context": "用户澄清：改方案时烦躁的原因是目标一直变，不是工作量大或累\n用户因方案目标反复变化而烦躁，明确不是工作量大或累；今晚希望先被倾听、不要建议\n用户会通过说出来缓解烦心事，并认为有时需要把事情说出来\n用户跟同事说完烦心事后觉得舒服多了，认为自己有时需要把事情说出来",
+    "seconds": 0.033730800001649186,
+    "qa": {
+      "q": "我澄清过改方案时烦的原因，究竟是什么？我排除了什么解释？",
+      "answer": "你澄清过，改方案时烦是因为目标一直变；你排除了“工作量大”和“累”这两个解释。",
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 159,
+        "total_tokens": 186,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 159
+      },
+      "seconds": 0.524
+    }
+  },
+  {
+    "q": "薄荷叶子发黄时土壤怎样，我决定怎么处理？",
+    "ids": [
+      "M14",
+      "M7",
+      "M20",
+      "M29"
+    ],
+    "context": "用户说薄荷叶子发黄，土还是湿的，今天先不浇了\n用户今天在楼下买了盆薄荷，放在厨房窗台\n用户今天做了碗面，放了几片自己种的薄荷\n用户持续照料薄荷，并把它用于日常饮食",
+    "seconds": 0.011733999999705702,
+    "qa": {
+      "q": "薄荷叶子发黄时土壤怎样，我决定怎么处理？",
+      "answer": "土壤还是湿的，你决定今天先不浇水。",
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 135,
+        "total_tokens": 147,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 135
+      },
+      "seconds": 0.357
+    }
+  },
+  {
+    "q": "这个月我有没有累得不行却还主动让你帮忙的例子？要你帮什么？",
+    "ids": [
+      "M38",
+      "M36",
+      "M24",
+      "M32"
+    ],
+    "context": "用户询问这一个月里自己何时想被听见、何时想让我帮忙，并要求举具体例子\n用户今天被工作耗空，想让我帮忙排明天的任务\n用户因方案目标反复变化而烦躁，明确不是工作量大或累；今晚希望先被倾听、不要建议\n用户询问自己遇到工作麻烦时是否总不想听建议",
+    "seconds": 0.011663099998258986,
+    "qa": {
+      "q": "这个月我有没有累得不行却还主动让你帮忙的例子？要你帮什么？",
+      "answer": "有：今天你被工作耗空，主动让我帮忙排明天的任务。",
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 159,
+        "total_tokens": 175,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 159
+      },
+      "seconds": 0.452
+    }
+  },
+  {
+    "q": "我什么时候只想让你听，什么时候想让你直接帮忙？各举一个具体工作场景。",
+    "ids": [
+      "M38",
+      "M32",
+      "M26",
+      "M24"
+    ],
+    "context": "用户询问这一个月里自己何时想被听见、何时想让我帮忙，并要求举具体例子\n用户询问自己遇到工作麻烦时是否总不想听建议\n用户多次在加班或压力大时明确希望安静、先被倾听而不要建议\n用户因方案目标反复变化而烦躁，明确不是工作量大或累；今晚希望先被倾听、不要建议",
+    "seconds": 0.01285370001278352,
+    "qa": {
+      "q": "我什么时候只想让你听，什么时候想让你直接帮忙？各举一个具体工作场景。",
+      "answer": "加班或压力大时，你更希望我先安静听你说、不要给建议，比如方案目标反复变化让你烦躁时，你明确说今晚先被倾听。至于你什么时候想让我直接帮忙，候选记忆里没有具体工作场景，我说不清楚。",
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 164,
+        "total_tokens": 218,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 164
+      },
+      "seconds": 0.686
+    }
+  },
+  {
+    "q": "我决定留下的那天穿的外套是什么颜色？",
+    "ids": [
+      "M34",
+      "M7",
+      "M20",
+      "M36"
+    ],
+    "context": "用户已告诉家里自己打算留下来，说出口后松了口气\n用户今天在楼下买了盆薄荷，放在厨房窗台\n用户今天做了碗面，放了几片自己种的薄荷\n用户今天被工作耗空，想让我帮忙排明天的任务",
+    "seconds": 0.024266099993837997,
+    "qa": {
+      "q": "我决定留下的那天穿的外套是什么颜色？",
+      "answer": "候选记忆里没有提到你决定留下那天穿的外套颜色，说不清楚。",
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 130,
+        "total_tokens": 147,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 130
+      },
+      "seconds": 0.547
+    }
+  },
+  {
+    "q": "我买的二手镜头具体是什么品牌？",
+    "ids": [
+      "M31",
+      "M18",
+      "M11",
+      "M28"
+    ],
+    "context": "用户刚买了个二手镜头，打算拿去拍夜景\n用户拍到一只翠鸟，出门前把存储卡插进相机并试拍了一张\n北湖拍鸟扑空，相机电量充足但忘带存储卡\n北湖拍鸟曾因忘带存储卡扑空，之后用户出门前会检查并试拍",
+    "seconds": 0.031838100010645576,
+    "qa": {
+      "q": "我买的二手镜头具体是什么品牌？",
+      "answer": "候选记忆里没有提到二手镜头的品牌，说不清楚。",
+      "usage": {
+        "completion_tokens": 13,
+        "prompt_tokens": 145,
+        "total_tokens": 158,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 145
+      },
+      "seconds": 0.415
+    }
+  }
+]

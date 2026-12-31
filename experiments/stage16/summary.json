@@ -1,0 +1,179 @@
+{
+  "day": {
+    "unique": 230,
+    "ceiling": 230,
+    "top1_top4": {
+      "current_only": [
+        230,
+        230
+      ],
+      "hybrid": [
+        230,
+        230
+      ],
+      "semantic": [
+        41,
+        122
+      ],
+      "keyword": [
+        59,
+        195
+      ],
+      "graph": [
+        49,
+        162
+      ],
+      "time": [
+        6,
+        218
+      ],
+      "text": [
+        56,
+        171
+      ],
+      "no_time": [
+        60,
+        175
+      ],
+      "loose": [
+        230,
+        230
+      ],
+      "date_sem": [
+        226,
+        230
+      ],
+      "date_keyword": [
+        230,
+        230
+      ],
+      "no_graph": [
+        226,
+        230
+      ]
+    }
+  },
+  "month": {
+    "unique": 201,
+    "ceiling": 230,
+    "top1_top4": {
+      "current_only": [
+        197,
+        230
+      ],
+      "hybrid": [
+        197,
+        230
+      ],
+      "semantic": [
+        44,
+        138
+      ],
+      "keyword": [
+        59,
+        195
+      ],
+      "graph": [
+        46,
+        174
+      ],
+      "time": [
+        0,
+        9
+      ],
+      "text": [
+        53,
+        177
+      ],
+      "no_time": [
+        56,
+        179
+      ],
+      "loose": [
+        136,
+        207
+      ],
+      "date_sem": [
+        169,
+        229
+      ],
+      "date_keyword": [
+        201,
+        230
+      ],
+      "no_graph": [
+        183,
+        230
+      ]
+    }
+  },
+  "undated": {
+    "unique": 59,
+    "ceiling": 195,
+    "top1_top4": {
+      "current_only": [
+        58,
+        188
+      ],
+      "hybrid": [
+        58,
+        188
+      ],
+      "semantic": [
+        53,
+        163
+      ],
+      "keyword": [
+        59,
+        195
+      ],
+      "graph": [
+        44,
+        174
+      ],
+      "text": [
+        58,
+        186
+      ],
+      "no_time": [
+        58,
+        188
+      ]
+    }
+  },
+  "anchors": {
+    "semantic": 7,
+    "current_only": 7,
+    "hybrid": 7
+  },
+  "historical": {
+    "semantic": 15,
+    "current_only": 15,
+    "hybrid": 22
+  },
+  "current": {
+    "semantic": 2,
+    "current_only": 2,
+    "hybrid": 2
+  },
+  "projects": {
+    "semantic": 11,
+    "current_only": 11,
+    "hybrid": 11
+  },
+  "gifts": {
+    "semantic": 11,
+    "current_only": 11,
+    "hybrid": 11
+  },
+  "semantic_qa": {
+    "both": 122,
+    "supported": 122
+  },
+  "hybrid_qa": {
+    "both": 230,
+    "supported": 230
+  },
+  "shift_terms": 22,
+  "qa_tokens": 107898
+}
